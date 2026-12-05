@@ -29,7 +29,7 @@ from html import unescape
 from pathlib import Path
 from typing import Any
 
-from config import COUNTRY_NAMES, NORDIC_SALARY_REFERENCE, TRACK_1_KEYWORDS
+from config import COUNTRY_NAMES, NORDIC_SALARY_REFERENCE, TRACKS
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = ROOT_DIR / "docs" / "data" / "positions.json"
@@ -117,29 +117,23 @@ def make_id(source: str, url: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Unified Structured Extraction & Track 1 Scoring
+# Unified Structured Extraction & 4-Track Scoring
 # ---------------------------------------------------------------------------
 
 
-def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
-    """Extract structured Nordic PhD fields and compute Track 1 match score."""
-    title = pos.get("title", "")
-    dept = pos.get("department", "")
-    combined_lower = f"{title} {dept} {full_text}".lower()
-    title_lower = title.lower()
-
+def score_track(track_cfg: dict[str, Any], title_lower: str, combined_lower: str) -> dict[str, Any]:
     matched_high: list[str] = []
     matched_med: list[str] = []
     score = 0
 
-    for kw in TRACK_1_KEYWORDS["high"]:
+    for kw in track_cfg["high"]:
         k = kw.strip()
         pat = re.compile(rf"\b{re.escape(k)}\b", re.IGNORECASE)
         if pat.search(combined_lower):
             matched_high.append(k)
             score += 24 if pat.search(title_lower) else 14
 
-    for kw in TRACK_1_KEYWORDS["medium"]:
+    for kw in track_cfg["medium"]:
         k = kw.strip()
         pat = re.compile(rf"\b{re.escape(k)}\b", re.IGNORECASE)
         if pat.search(combined_lower):
@@ -147,8 +141,38 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
             score += 14 if pat.search(title_lower) else 7
 
     score = min(100, score)
-    matched_keywords = list(dict.fromkeys(matched_high + matched_med))[:8]
-    is_track1 = score >= 20 or len(matched_high) >= 1
+    keywords = list(dict.fromkeys(matched_high + matched_med))[:8]
+    # Require at least one high-signal keyword OR strong multi-keyword hit
+    matched = len(matched_high) >= 1 or (score >= 24 and len(keywords) >= 2)
+    return {"score": score, "matched": matched, "keywords": keywords}
+
+
+def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
+    """Extract structured Nordic PhD fields and compute 4-track match scores."""
+    title = pos.get("title", "")
+    dept = pos.get("department", "")
+    combined_lower = f"{title} {dept} {full_text}".lower()
+    title_lower = title.lower()
+
+    tracks_result: dict[str, dict[str, Any]] = {}
+    for tid, tcfg in TRACKS.items():
+        tracks_result[tid] = score_track(tcfg, title_lower, combined_lower)
+
+    matched_tracks = [
+        tid for tid, res in sorted(tracks_result.items(), key=lambda kv: -kv[1]["score"]) if res["matched"]
+    ]
+    best_track = matched_tracks[0] if matched_tracks else None
+    best_score = max((r["score"] for r in tracks_result.values()), default=0)
+
+    # Combine top matched keywords across matched tracks (or best track)
+    all_kws: list[str] = []
+    for tid in matched_tracks or list(tracks_result.keys()):
+        all_kws.extend(tracks_result[tid]["keywords"])
+    matched_keywords = list(dict.fromkeys(all_kws))[:8]
+
+    t1 = tracks_result["track1"]
+    score = t1["score"]
+    is_track1 = t1["matched"]
 
     country = pos["country_code"]
     contract_type = "salaried_employment"
@@ -237,6 +261,10 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
 
     pos.update(
         {
+            "tracks": tracks_result,
+            "matched_tracks": matched_tracks,
+            "best_track": best_track,
+            "best_score": best_score,
             "track1_score": score,
             "is_track1": is_track1,
             "matched_keywords": matched_keywords,
@@ -870,8 +898,8 @@ def main() -> int:
         print(f"[collect] Fetching {name} ({country_en})...", flush=True)
         try:
             items = fn()
-            t1_count = sum(1 for x in items if x.get("is_track1"))
-            print(f"  -> OK: {len(items)} PhD positions ({t1_count} Track 1 matches)", flush=True)
+            matched_any = sum(1 for x in items if x.get("matched_tracks"))
+            print(f"  -> OK: {len(items)} PhD positions ({matched_any} matched 4 tracks)", flush=True)
             all_positions.extend(items)
             source_stats.append(
                 {
@@ -879,7 +907,7 @@ def main() -> int:
                     "country": country_en,
                     "status": "ok",
                     "total_phd": len(items),
-                    "track1_matches": t1_count,
+                    "matched_any": matched_any,
                 }
             )
         except Exception as exc:
@@ -891,7 +919,7 @@ def main() -> int:
                     "status": "error",
                     "error": str(exc),
                     "total_phd": 0,
-                    "track1_matches": 0,
+                    "matched_any": 0,
                 }
             )
 
@@ -902,30 +930,41 @@ def main() -> int:
 
     positions.sort(
         key=lambda x: (
-            -x.get("track1_score", 0),
+            -x.get("best_score", 0),
             x.get("deadline") or "9999-12-31",
             x.get("university", ""),
         )
     )
 
+    tracks_meta = [
+        {
+            "id": tid,
+            "short_name": tcfg["short_name"],
+            "name": tcfg["name"],
+            "icon": tcfg["icon"],
+            "count": sum(1 for p in positions if tid in (p.get("matched_tracks") or [])),
+        }
+        for tid, tcfg in TRACKS.items()
+    ]
+
+    matched_any_count = sum(1 for p in positions if p.get("matched_tracks"))
+
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "phase": "Phase 1.5 (12 Nordic Universities)",
-        "primary_track": {
-            "id": "track1",
-            "name": "方向一：AI Systems / AI Infra / 边缘智能与软硬件协同",
-            "description": "优先匹配系统、边缘推理、加速器、软硬件协同、嵌入式智能、通信与实时系统等方向。",
-        },
+        "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
+        "tracks_meta": tracks_meta,
         "sources": source_stats,
         "total_count": len(positions),
+        "matched_any_count": matched_any_count,
         "track1_count": sum(1 for p in positions if p.get("is_track1")),
         "positions": positions,
     }
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    summary_str = ", ".join(f"{t['id']}={t['count']}" for t in tracks_meta)
     print(
-        f"[collect] Wrote {len(positions)} positions ({payload['track1_count']} Track 1) across {len(sources_spec)} universities to {OUTPUT_PATH}",
+        f"[collect] Wrote {len(positions)} positions ({matched_any_count} matched: {summary_str}) to {OUTPUT_PATH}",
         flush=True,
     )
     return 0

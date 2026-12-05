@@ -7,6 +7,13 @@ const FLAGS = {
   NO: "🇳🇴",
 };
 
+const TRACK_LABELS = {
+  track1: { icon: "⚡", short: "AI Infra / Edge", full: "方向一：AI Infra / Edge" },
+  track2: { icon: "🩺", short: "AI × 医疗健康", full: "方向二：AI × 医疗健康" },
+  track3: { icon: "📡", short: "6G / 通信 / CPS", full: "方向三：6G / 通信 / CPS" },
+  track4: { icon: "🧩", short: "LLM4SE / HCI", full: "方向四：LLM4SE / HCI / 管理" },
+};
+
 const STATUS_LABELS = {
   none: "未标记",
   evaluating: "待评估",
@@ -15,24 +22,24 @@ const STATUS_LABELS = {
   applied: "已投递",
 };
 
-let dataset = { positions: [], sources: [], updated_at: null };
+let dataset = { positions: [], sources: [], tracks_meta: [], updated_at: null };
 let userState = loadUserState();
 let activeCountry = "ALL";
+let activeTrack = "MATCHED"; // "MATCHED" | "track1" | "track2" | "track3" | "track4" | "ALL"
 let activeJobId = null;
 
-// DOM refs
 const els = {
   syncMeta: document.getElementById("sync-meta"),
   sourcePills: document.getElementById("source-pills"),
-  statTrack1: document.getElementById("stat-track1"),
+  statMatched: document.getElementById("stat-matched"),
   statTotal: document.getElementById("stat-total"),
   statUrgent: document.getElementById("stat-urgent"),
   statSaved: document.getElementById("stat-saved"),
+  trackTabs: document.getElementById("track-tabs"),
   searchInput: document.getElementById("search-input"),
   uniSelect: document.getElementById("uni-select"),
   sortSelect: document.getElementById("sort-select"),
   countryTabs: document.getElementById("country-tabs"),
-  toggleTrack1: document.getElementById("toggle-track1"),
   toggleSalaried: document.getElementById("toggle-salaried"),
   toggleSaved: document.getElementById("toggle-saved"),
   resultsCount: document.getElementById("results-count"),
@@ -93,6 +100,20 @@ function formatUpdatedAt(iso) {
   return `上次采集：${d.toLocaleString("zh-CN", { hour12: false })}`;
 }
 
+function getActiveScore(job) {
+  if (activeTrack.startsWith("track") && job.tracks && job.tracks[activeTrack]) {
+    return job.tracks[activeTrack].score || 0;
+  }
+  return job.best_score ?? job.track1_score ?? 0;
+}
+
+function getActiveScoreLabel() {
+  if (activeTrack.startsWith("track") && TRACK_LABELS[activeTrack]) {
+    return `${TRACK_LABELS[activeTrack].short} 匹配度`;
+  }
+  return "综合赛道匹配度";
+}
+
 function renderSources() {
   els.sourcePills.innerHTML = (dataset.sources || [])
     .map((s) => {
@@ -103,15 +124,47 @@ function renderSources() {
     .join("");
 }
 
+function renderTrackTabs() {
+  const positions = dataset.positions || [];
+  const matchedAny = positions.filter((p) => (p.matched_tracks || []).length > 0).length;
+  const counts = {
+    MATCHED: matchedAny,
+    ALL: positions.length,
+  };
+  for (const tid of Object.keys(TRACK_LABELS)) {
+    counts[tid] = positions.filter((p) => (p.matched_tracks || []).includes(tid)).length;
+  }
+
+  const tabs = [
+    { id: "MATCHED", label: "🎯 全部四大方向" },
+    { id: "track1", label: "⚡ 方向一：AI Infra / Edge" },
+    { id: "track2", label: "🩺 方向二：AI × 医疗健康" },
+    { id: "track3", label: "📡 方向三：6G / 通信 / CPS" },
+    { id: "track4", label: "🧩 方向四：LLM4SE / HCI / 管理" },
+    { id: "ALL", label: "🌐 全部理工 PhD" },
+  ];
+
+  els.trackTabs.innerHTML = tabs
+    .map(
+      (t) => `
+      <button type="button" class="track-btn ${activeTrack === t.id ? "active" : ""}" data-track="${t.id}">
+        <span>${t.label}</span>
+        <span class="track-count">${counts[t.id] ?? 0}</span>
+      </button>
+    `
+    )
+    .join("");
+}
+
 function updateStats() {
   const positions = dataset.positions || [];
-  const track1 = positions.filter((p) => p.is_track1).length;
+  const matched = positions.filter((p) => (p.matched_tracks || []).length > 0).length;
   const urgent = positions.filter((p) => {
     const d = daysUntil(p.deadline);
     return d !== null && d >= 0 && d <= 14;
   }).length;
 
-  els.statTrack1.textContent = String(track1);
+  els.statMatched.textContent = String(matched);
   els.statTotal.textContent = String(positions.length);
   els.statUrgent.textContent = String(urgent);
   updateSavedStat();
@@ -134,7 +187,6 @@ function populateUniversities() {
 function getFilteredPositions() {
   const q = els.searchInput.value.trim().toLowerCase();
   const selectedUni = els.uniSelect.value;
-  const onlyTrack1 = els.toggleTrack1.checked;
   const onlySalaried = els.toggleSalaried.checked;
   const onlySaved = els.toggleSaved.checked;
   const sortBy = els.sortSelect.value;
@@ -142,7 +194,11 @@ function getFilteredPositions() {
   let list = (dataset.positions || []).filter((p) => {
     if (activeCountry !== "ALL" && p.country_code !== activeCountry) return false;
     if (selectedUni !== "ALL" && p.university !== selectedUni) return false;
-    if (onlyTrack1 && !p.is_track1) return false;
+
+    const matchedTracks = p.matched_tracks || [];
+    if (activeTrack === "MATCHED" && matchedTracks.length === 0) return false;
+    if (activeTrack.startsWith("track") && !matchedTracks.includes(activeTrack)) return false;
+
     if (onlySalaried && p.contract_type !== "salaried_employment") return false;
     if (onlySaved) {
       const meta = getJobUserMeta(p.id);
@@ -159,13 +215,13 @@ function getFilteredPositions() {
     if (sortBy === "deadline") {
       const da = a.deadline || "9999-12-31";
       const db = b.deadline || "9999-12-31";
-      return da.localeCompare(db) || (b.track1_score || 0) - (a.track1_score || 0);
+      return da.localeCompare(db) || getActiveScore(b) - getActiveScore(a);
     }
     if (sortBy === "university") {
-      return (a.university || "").localeCompare(b.university || "") || (b.track1_score || 0) - (a.track1_score || 0);
+      return (a.university || "").localeCompare(b.university || "") || getActiveScore(b) - getActiveScore(a);
     }
     return (
-      (b.track1_score || 0) - (a.track1_score || 0) ||
+      getActiveScore(b) - getActiveScore(a) ||
       (a.deadline || "9999-12-31").localeCompare(b.deadline || "9999-12-31")
     );
   });
@@ -181,11 +237,13 @@ function renderList() {
     els.jobList.innerHTML = `
       <div class="empty-state">
         <p style="margin:0 0 6px;font-weight:600;color:var(--text-primary)">暂无符合当前筛选条件的岗位</p>
-        <p style="margin:0;font-size:12.5px">可以尝试取消勾选“仅看方向一”或清空搜索关键词，查看全部已采集的北欧理工 PhD。</p>
+        <p style="margin:0;font-size:12.5px">可以尝试切换到“全部四大方向”或“全部理工 PhD”，或放宽国家/院校筛选条件。</p>
       </div>
     `;
     return;
   }
+
+  const scoreLabel = getActiveScoreLabel();
 
   els.jobList.innerHTML = list
     .map((p) => {
@@ -204,7 +262,20 @@ function renderList() {
         }
       }
 
-      const kwChips = (p.matched_keywords || [])
+      const trackChips = (p.matched_tracks || [])
+        .map((tid) => {
+          const info = TRACK_LABELS[tid];
+          if (!info) return "";
+          return `<span class="chip chip-${tid}">${info.icon} ${escapeHtml(info.short)}</span>`;
+        })
+        .join("");
+
+      const activeKws =
+        activeTrack.startsWith("track") && p.tracks && p.tracks[activeTrack]
+          ? p.tracks[activeTrack].keywords || []
+          : p.matched_keywords || [];
+
+      const kwChips = activeKws
         .slice(0, 4)
         .map((k) => `<span class="chip chip-kw">${escapeHtml(k)}</span>`)
         .join("");
@@ -223,7 +294,7 @@ function renderList() {
           ? `<span class="chip chip-salaried">✓ 带薪雇员</span>`
           : `<span class="chip chip-warning">需核实合同性质</span>`;
 
-      const score = p.track1_score || 0;
+      const score = getActiveScore(p);
 
       return `
         <article class="job-card" data-job-id="${escapeHtml(p.id)}">
@@ -238,6 +309,7 @@ function renderList() {
             <h3 class="job-title">${escapeHtml(p.title)}</h3>
             <p class="job-summary">${escapeHtml(p.summary)}</p>
             <div class="badge-row">
+              ${trackChips}
               ${contractChip}
               ${ectsChip}
               ${statusChip}
@@ -253,7 +325,7 @@ function renderList() {
 
             <div class="score-block">
               <div class="score-label">
-                <span>方向一匹配度</span>
+                <span>${escapeHtml(scoreLabel)}</span>
                 <span class="score-num">${score}</span>
               </div>
               <div class="score-bar-track">
@@ -288,6 +360,23 @@ function openDrawer(jobId) {
   els.drawerApplyLink.href = job.url;
   els.drawerStarBtn.textContent = meta.starred ? "★ 取消收藏" : "☆ 收藏岗位";
 
+  const breakdownHtml = Object.entries(TRACK_LABELS)
+    .map(([tid, info]) => {
+      const tdata = (job.tracks && job.tracks[tid]) || { score: 0, matched: false };
+      return `
+        <div class="track-meter">
+          <div class="score-label" style="margin-bottom:5px">
+            <span>${info.icon} ${escapeHtml(info.short)}</span>
+            <span class="score-num">${tdata.score}</span>
+          </div>
+          <div class="score-bar-track">
+            <div class="score-bar-fill" style="width:${tdata.score}%"></div>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
   const aiBlock = job.ai_analysis
     ? `
       <div class="drawer-section">
@@ -303,7 +392,7 @@ function openDrawer(jobId) {
 
   const kwHtml = (job.matched_keywords || []).length
     ? job.matched_keywords.map((k) => `<span class="chip chip-kw">${escapeHtml(k)}</span>`).join(" ")
-    : `<span class="chip chip-neutral">暂无方向一高频词</span>`;
+    : `<span class="chip chip-neutral">暂无目标方向高频词</span>`;
 
   els.drawerBody.innerHTML = `
     <div class="info-grid">
@@ -320,9 +409,14 @@ function openDrawer(jobId) {
         <div class="info-cell-val">${escapeHtml(job.duration)}</div>
       </div>
       <div class="info-cell">
-        <div class="info-cell-label">方向一匹配评分</div>
-        <div class="info-cell-val" style="font-family:var(--font-mono)">${job.track1_score} / 100</div>
+        <div class="info-cell-label">综合最高匹配度</div>
+        <div class="info-cell-val" style="font-family:var(--font-mono)">${job.best_score ?? job.track1_score ?? 0} / 100</div>
       </div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>四大赛道匹配分布</h3>
+      <div class="track-breakdown">${breakdownHtml}</div>
     </div>
 
     <div class="drawer-section">
@@ -399,16 +493,18 @@ function exportSavedCsv() {
     alert("你还没有收藏或标记任何岗位。先点几个 ☆ 收藏再导出吧！");
     return;
   }
-  const headers = ["Country", "University", "Department", "Title", "Deadline", "Track1Score", "Status", "Notes", "URL"];
+  const headers = ["Country", "University", "Department", "Title", "MatchedTracks", "BestScore", "Deadline", "Status", "Notes", "URL"];
   const rows = saved.map((p) => {
     const m = getJobUserMeta(p.id);
+    const trackNames = (p.matched_tracks || []).map((t) => TRACK_LABELS[t]?.short || t).join(" | ");
     return [
       p.country,
       p.university,
       p.department,
       p.title,
+      trackNames,
+      p.best_score ?? p.track1_score ?? 0,
       p.deadline || "",
-      p.track1_score,
       STATUS_LABELS[m.status] || "",
       m.notes || "",
       p.url,
@@ -428,10 +524,18 @@ function exportSavedCsv() {
 els.searchInput.addEventListener("input", renderList);
 els.uniSelect.addEventListener("change", renderList);
 els.sortSelect.addEventListener("change", renderList);
-els.toggleTrack1.addEventListener("change", renderList);
 els.toggleSalaried.addEventListener("change", renderList);
 els.toggleSaved.addEventListener("change", renderList);
 els.exportBtn.addEventListener("click", exportSavedCsv);
+
+els.trackTabs.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-track]");
+  if (!btn) return;
+  activeTrack = btn.dataset.track;
+  els.trackTabs.querySelectorAll(".track-btn").forEach((b) => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderList();
+});
 
 els.countryTabs.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-country]");
@@ -479,6 +583,7 @@ async function init() {
     dataset = await res.json();
     els.syncMeta.textContent = formatUpdatedAt(dataset.updated_at);
     renderSources();
+    renderTrackTabs();
     populateUniversities();
     updateStats();
     renderList();

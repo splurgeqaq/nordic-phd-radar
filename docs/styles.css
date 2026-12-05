@@ -284,6 +284,65 @@ body {
   gap: 12px;
 }
 
+.track-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.track-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-canvas);
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.track-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.track-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.track-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.chip-track1 { background: #eef5fc; color: #0f4c81; font-weight: 600; }
+.chip-track2 { background: #fdf2f8; color: #9d174d; font-weight: 600; }
+.chip-track3 { background: #f0fdfa; color: #0f766e; font-weight: 600; }
+.chip-track4 { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+
+.track-breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.track-meter {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+}
+
 .controls-top {
   display: flex;
   gap: 10px;

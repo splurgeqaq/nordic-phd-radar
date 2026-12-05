@@ -17,7 +17,7 @@
         <div class="brand-mark" aria-hidden="true">N</div>
         <div>
           <h1 class="brand-title">Nordic PhD Radar</h1>
-          <p class="brand-subtitle">北欧四国理工科带薪博士岗位雷达 · Phase 1（聚焦 AI Systems / Infra / Edge AI）</p>
+          <p class="brand-subtitle">北欧四国理工科带薪博士岗位雷达 · 四大目标赛道 × 12 所核心高校</p>
         </div>
       </div>
 
@@ -40,9 +40,9 @@
     <!-- KPI Summary -->
     <section class="stats-grid" aria-label="岗位概览统计">
       <article class="stat-card">
-        <div class="stat-label">方向一匹配岗位</div>
-        <div class="stat-value" id="stat-track1">—</div>
-        <div class="stat-hint">AI Systems / Infra / Edge AI</div>
+        <div class="stat-label">四大方向命中岗位</div>
+        <div class="stat-value" id="stat-matched">—</div>
+        <div class="stat-hint">AI Infra · 医疗 · 6G/CPS · SE/HCI</div>
       </article>
       <article class="stat-card">
         <div class="stat-label">全部已采集 PhD</div>
@@ -63,6 +63,16 @@
 
     <!-- Filter & Controls -->
     <section class="controls-panel" aria-label="筛选与排序">
+      <!-- Track Selector Row -->
+      <div class="track-tabs" id="track-tabs" role="tablist" aria-label="按研究方向筛选">
+        <button type="button" class="track-btn active" data-track="MATCHED">🎯 全部四大方向</button>
+        <button type="button" class="track-btn" data-track="track1">⚡ 方向一：AI Infra / Edge</button>
+        <button type="button" class="track-btn" data-track="track2">🩺 方向二：AI × 医疗健康</button>
+        <button type="button" class="track-btn" data-track="track3">📡 方向三：6G / 通信 / CPS</button>
+        <button type="button" class="track-btn" data-track="track4">🧩 方向四：LLM4SE / HCI / 管理</button>
+        <button type="button" class="track-btn" data-track="ALL">🌐 全部理工 PhD</button>
+      </div>
+
       <div class="controls-top">
         <div class="search-box">
           <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -71,7 +81,7 @@
           <input
             type="search"
             id="search-input"
-            placeholder="搜索标题、院校、院系或技术关键词（如 edge, embedded, 6g, compiler）..."
+            placeholder="搜索标题、院校、院系或技术关键词（如 edge, medical, 6g, software, compiler）..."
             autocomplete="off"
           />
         </div>
@@ -86,7 +96,7 @@
         <div class="sort-box">
           <label for="sort-select" class="sr-only">排序方式</label>
           <select id="sort-select">
-            <option value="score">按方向一匹配度排序</option>
+            <option value="score">按当前赛道匹配度排序</option>
             <option value="deadline">按截止日期最近排序</option>
             <option value="university">按院校名称排序</option>
           </select>
@@ -103,10 +113,6 @@
         </div>
 
         <div class="toggle-group">
-          <label class="toggle-item">
-            <input type="checkbox" id="toggle-track1" checked />
-            <span>仅看方向一 (AI Infra / Edge)</span>
-          </label>
           <label class="toggle-item">
             <input type="checkbox" id="toggle-salaried" checked />
             <span>仅看带薪雇员岗</span>

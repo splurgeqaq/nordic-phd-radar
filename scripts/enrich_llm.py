@@ -75,9 +75,9 @@ def main() -> int:
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     positions = data.get("positions", [])
-    targets = [p for p in positions if p.get("is_track1") and not p.get("ai_analysis")][:max_items]
+    targets = [p for p in positions if (p.get("matched_tracks") or p.get("is_track1")) and not p.get("ai_analysis")][:max_items]
 
-    print(f"[enrich_llm] Enriching {len(targets)} Track 1 positions with {model}...")
+    print(f"[enrich_llm] Enriching {len(targets)} matched positions with {model}...")
     enriched = 0
     for p in targets:
         prompt = (
