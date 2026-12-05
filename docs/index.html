@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nordic PhD Radar · 北欧四国理工科博士岗位雷达</title>
+  <meta name="description" content="自动化采集与筛选北欧四国（瑞典、芬兰、丹麦、挪威）理工科带薪博士岗位，聚焦 AI Systems / AI Infra / Edge AI 方向。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">N</div>
+        <div>
+          <h1 class="brand-title">Nordic PhD Radar</h1>
+          <p class="brand-subtitle">北欧四国理工科带薪博士岗位雷达 · Phase 1（聚焦 AI Systems / Infra / Edge AI）</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="sync-meta" id="sync-meta">正在加载数据...</div>
+        <button type="button" class="btn btn-secondary" id="export-btn" title="导出已收藏与标注的岗位为 CSV">
+          导出收藏 CSV
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Source Health Strip -->
+    <section class="source-strip" aria-label="数据源采集状态">
+      <span class="source-strip-label">已接入数据源</span>
+      <div class="source-pills" id="source-pills"></div>
+    </section>
+
+    <!-- KPI Summary -->
+    <section class="stats-grid" aria-label="岗位概览统计">
+      <article class="stat-card">
+        <div class="stat-label">方向一匹配岗位</div>
+        <div class="stat-value" id="stat-track1">—</div>
+        <div class="stat-hint">AI Systems / Infra / Edge AI</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">全部已采集 PhD</div>
+        <div class="stat-value" id="stat-total">—</div>
+        <div class="stat-hint">KTH · Aalto · DTU · NTNU</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">14 天内截止</div>
+        <div class="stat-value stat-urgent" id="stat-urgent">—</div>
+        <div class="stat-hint">优先关注临近 DDL</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">我的收藏 / 追踪</div>
+        <div class="stat-value" id="stat-saved">0</div>
+        <div class="stat-hint">保存在本地浏览器</div>
+      </article>
+    </section>
+
+    <!-- Filter & Controls -->
+    <section class="controls-panel" aria-label="筛选与排序">
+      <div class="controls-top">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M9 15.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm8 1.5-3.6-3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="搜索标题、院校、院系或技术关键词（如 edge, embedded, 6g, compiler）..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="sort-box">
+          <label for="sort-select" class="sr-only">排序方式</label>
+          <select id="sort-select">
+            <option value="score">按方向一匹配度排序</option>
+            <option value="deadline">按截止日期最近排序</option>
+            <option value="university">按院校名称排序</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="controls-bottom">
+        <div class="country-tabs" id="country-tabs" role="tablist" aria-label="按国家筛选">
+          <button type="button" class="tab-btn active" data-country="ALL">全部四国</button>
+          <button type="button" class="tab-btn" data-country="SE">🇸🇪 瑞典 (KTH)</button>
+          <button type="button" class="tab-btn" data-country="FI">🇫🇮 芬兰 (Aalto)</button>
+          <button type="button" class="tab-btn" data-country="DK">🇩🇰 丹麦 (DTU)</button>
+          <button type="button" class="tab-btn" data-country="NO">🇳🇴 挪威 (NTNU)</button>
+        </div>
+
+        <div class="toggle-group">
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-track1" checked />
+            <span>仅看方向一 (AI Infra / Edge)</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-salaried" checked />
+            <span>仅看带薪雇员岗</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-saved" />
+            <span>仅看已收藏</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Count -->
+    <div class="results-bar">
+      <div id="results-count">正在载入岗位...</div>
+      <div class="results-legend">
+        <span class="legend-dot dot-salaried"></span>带薪雇员
+        <span class="legend-dot dot-warning"></span>120 ECTS / 1年硕提示
+      </div>
+    </div>
+
+    <!-- Position List -->
+    <section class="job-list" id="job-list" aria-live="polite"></section>
+  </main>
+
+  <!-- Slide-over Detail Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="detail-drawer" id="detail-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-meta-top" id="drawer-meta-top"></div>
+        <h2 class="drawer-title" id="drawer-title"></h2>
+      </div>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="关闭详情">✕</button>
+    </div>
+
+    <div class="drawer-body" id="drawer-body"></div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary" id="drawer-star-btn">收藏岗位</button>
+      <a class="btn btn-primary" id="drawer-apply-link" href="#" target="_blank" rel="noopener noreferrer">
+        前往官网查看原文 ↗
+      </a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nordic PhD Radar · 零服务器自动采集架构（GitHub Actions + GitHub Pages）</span>
+      <span>数据来源：KTH / Aalto / DTU / NTNU 官方招聘系统 · 仅供参考，申请要求以官网原文为准</span>
+    </div>
+  </footer>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

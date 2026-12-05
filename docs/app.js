@@ -1,0 +1,479 @@
+const STORAGE_KEY = "nordic_phd_radar_user_state_v1";
+
+const FLAGS = {
+  SE: "🇸🇪",
+  FI: "🇫🇮",
+  DK: "🇩🇰",
+  NO: "🇳🇴",
+};
+
+const STATUS_LABELS = {
+  none: "未标记",
+  evaluating: "待评估",
+  preparing: "准备材料中",
+  contacted: "已套磁/咨询",
+  applied: "已投递",
+};
+
+let dataset = { positions: [], sources: [], updated_at: null };
+let userState = loadUserState();
+let activeCountry = "ALL";
+let activeJobId = null;
+
+// DOM refs
+const els = {
+  syncMeta: document.getElementById("sync-meta"),
+  sourcePills: document.getElementById("source-pills"),
+  statTrack1: document.getElementById("stat-track1"),
+  statTotal: document.getElementById("stat-total"),
+  statUrgent: document.getElementById("stat-urgent"),
+  statSaved: document.getElementById("stat-saved"),
+  searchInput: document.getElementById("search-input"),
+  sortSelect: document.getElementById("sort-select"),
+  countryTabs: document.getElementById("country-tabs"),
+  toggleTrack1: document.getElementById("toggle-track1"),
+  toggleSalaried: document.getElementById("toggle-salaried"),
+  toggleSaved: document.getElementById("toggle-saved"),
+  resultsCount: document.getElementById("results-count"),
+  jobList: document.getElementById("job-list"),
+  exportBtn: document.getElementById("export-btn"),
+  drawerBackdrop: document.getElementById("drawer-backdrop"),
+  drawer: document.getElementById("detail-drawer"),
+  drawerClose: document.getElementById("drawer-close"),
+  drawerMetaTop: document.getElementById("drawer-meta-top"),
+  drawerTitle: document.getElementById("drawer-title"),
+  drawerBody: document.getElementById("drawer-body"),
+  drawerStarBtn: document.getElementById("drawer-star-btn"),
+  drawerApplyLink: document.getElementById("drawer-apply-link"),
+};
+
+function loadUserState() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+  } catch {
+    return {};
+  }
+}
+
+function saveUserState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+}
+
+function getJobUserMeta(id) {
+  return userState[id] || { starred: false, status: "none", notes: "" };
+}
+
+function setJobUserMeta(id, patch) {
+  userState[id] = { ...getJobUserMeta(id), ...patch };
+  saveUserState();
+  updateSavedStat();
+}
+
+function daysUntil(dateStr) {
+  if (!dateStr) return null;
+  const target = new Date(`${dateStr}T23:59:59`);
+  if (Number.isNaN(target.getTime())) return null;
+  const now = new Date();
+  return Math.ceil((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function formatUpdatedAt(iso) {
+  if (!iso) return "尚未同步";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return `上次采集：${d.toLocaleString("zh-CN", { hour12: false })}`;
+}
+
+function renderSources() {
+  els.sourcePills.innerHTML = (dataset.sources || [])
+    .map((s) => {
+      const errCls = s.status === "ok" ? "" : "err";
+      const label = s.status === "ok" ? `${s.name} · ${s.total_phd} 岗` : `${s.name} · 异常`;
+      return `<span class="source-pill"><span class="source-dot ${errCls}"></span>${escapeHtml(label)}</span>`;
+    })
+    .join("");
+}
+
+function updateStats() {
+  const positions = dataset.positions || [];
+  const track1 = positions.filter((p) => p.is_track1).length;
+  const urgent = positions.filter((p) => {
+    const d = daysUntil(p.deadline);
+    return d !== null && d >= 0 && d <= 14;
+  }).length;
+
+  els.statTrack1.textContent = String(track1);
+  els.statTotal.textContent = String(positions.length);
+  els.statUrgent.textContent = String(urgent);
+  updateSavedStat();
+}
+
+function updateSavedStat() {
+  const count = Object.values(userState).filter(
+    (m) => m.starred || (m.status && m.status !== "none")
+  ).length;
+  els.statSaved.textContent = String(count);
+}
+
+function getFilteredPositions() {
+  const q = els.searchInput.value.trim().toLowerCase();
+  const onlyTrack1 = els.toggleTrack1.checked;
+  const onlySalaried = els.toggleSalaried.checked;
+  const onlySaved = els.toggleSaved.checked;
+  const sortBy = els.sortSelect.value;
+
+  let list = (dataset.positions || []).filter((p) => {
+    if (activeCountry !== "ALL" && p.country_code !== activeCountry) return false;
+    if (onlyTrack1 && !p.is_track1) return false;
+    if (onlySalaried && p.contract_type !== "salaried_employment") return false;
+    if (onlySaved) {
+      const meta = getJobUserMeta(p.id);
+      if (!meta.starred && meta.status === "none") return false;
+    }
+    if (q) {
+      const hay = `${p.title} ${p.university} ${p.department} ${p.city} ${(p.matched_keywords || []).join(" ")} ${p.summary || ""}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  list = [...list].sort((a, b) => {
+    if (sortBy === "deadline") {
+      const da = a.deadline || "9999-12-31";
+      const db = b.deadline || "9999-12-31";
+      return da.localeCompare(db) || (b.track1_score || 0) - (a.track1_score || 0);
+    }
+    if (sortBy === "university") {
+      return (a.university || "").localeCompare(b.university || "") || (b.track1_score || 0) - (a.track1_score || 0);
+    }
+    return (
+      (b.track1_score || 0) - (a.track1_score || 0) ||
+      (a.deadline || "9999-12-31").localeCompare(b.deadline || "9999-12-31")
+    );
+  });
+
+  return list;
+}
+
+function renderList() {
+  const list = getFilteredPositions();
+  els.resultsCount.textContent = `当前显示 ${list.length} 个博士岗位（共采集 ${dataset.positions.length} 个）`;
+
+  if (!list.length) {
+    els.jobList.innerHTML = `
+      <div class="empty-state">
+        <p style="margin:0 0 6px;font-weight:600;color:var(--text-primary)">暂无符合当前筛选条件的岗位</p>
+        <p style="margin:0;font-size:12.5px">可以尝试取消勾选“仅看方向一”或清空搜索关键词，查看全部已采集的北欧理工 PhD。</p>
+      </div>
+    `;
+    return;
+  }
+
+  els.jobList.innerHTML = list
+    .map((p) => {
+      const meta = getJobUserMeta(p.id);
+      const d = daysUntil(p.deadline);
+      let dlSub = "详见官网";
+      let urgentCls = "";
+      if (d !== null) {
+        if (d < 0) {
+          dlSub = "已截止";
+        } else if (d <= 14) {
+          dlSub = `剩 ${d} 天`;
+          urgentCls = "urgent";
+        } else {
+          dlSub = `剩 ${d} 天`;
+        }
+      }
+
+      const kwChips = (p.matched_keywords || [])
+        .slice(0, 4)
+        .map((k) => `<span class="chip chip-kw">${escapeHtml(k)}</span>`)
+        .join("");
+
+      const statusChip =
+        meta.status && meta.status !== "none"
+          ? `<span class="chip chip-neutral">${escapeHtml(STATUS_LABELS[meta.status])}</span>`
+          : "";
+
+      const ectsChip = p.ects_warning
+        ? `<span class="chip chip-warning">⚠️ 120 ECTS 提示</span>`
+        : "";
+
+      const contractChip =
+        p.contract_type === "salaried_employment"
+          ? `<span class="chip chip-salaried">✓ 带薪雇员</span>`
+          : `<span class="chip chip-warning">需核实合同性质</span>`;
+
+      const score = p.track1_score || 0;
+
+      return `
+        <article class="job-card" data-job-id="${escapeHtml(p.id)}">
+          <div class="job-main">
+            <div class="job-meta-row">
+              <span>${FLAGS[p.country_code] || ""} ${escapeHtml(p.country)}</span>
+              <span>·</span>
+              <span class="uni-badge">${escapeHtml(p.university)}</span>
+              <span>·</span>
+              <span>${escapeHtml(p.department)}</span>
+            </div>
+            <h3 class="job-title">${escapeHtml(p.title)}</h3>
+            <p class="job-summary">${escapeHtml(p.summary)}</p>
+            <div class="badge-row">
+              ${contractChip}
+              ${ectsChip}
+              ${statusChip}
+              ${kwChips}
+            </div>
+          </div>
+
+          <div class="job-right">
+            <div class="deadline-block">
+              <div class="deadline-date">${escapeHtml(p.deadline || "滚动 / 见官网")}</div>
+              <div class="deadline-sub ${urgentCls}">${dlSub}</div>
+            </div>
+
+            <div class="score-block">
+              <div class="score-label">
+                <span>方向一匹配度</span>
+                <span class="score-num">${score}</span>
+              </div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:${score}%"></div>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button
+                type="button"
+                class="star-btn ${meta.starred ? "starred" : ""}"
+                data-star-id="${escapeHtml(p.id)}"
+              >
+                ${meta.starred ? "★ 已收藏" : "☆ 收藏"}
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+function openDrawer(jobId) {
+  const job = (dataset.positions || []).find((p) => p.id === jobId);
+  if (!job) return;
+  activeJobId = jobId;
+  const meta = getJobUserMeta(jobId);
+
+  els.drawerMetaTop.textContent = `${FLAGS[job.country_code] || ""} ${job.country} · ${job.university}`;
+  els.drawerTitle.textContent = job.title;
+  els.drawerApplyLink.href = job.url;
+  els.drawerStarBtn.textContent = meta.starred ? "★ 取消收藏" : "☆ 收藏岗位";
+
+  const aiBlock = job.ai_analysis
+    ? `
+      <div class="drawer-section">
+        <h3>AI Agent 深度评估</h3>
+        <div class="check-list">
+          <div class="check-item ok"><strong>中文速览：</strong>${escapeHtml(job.ai_analysis.zh_summary)}</div>
+          <div class="check-item"><strong>匹配切入点：</strong>${escapeHtml(job.ai_analysis.fit_reason)}</div>
+          <div class="check-item warn"><strong>风险提示：</strong>${escapeHtml(job.ai_analysis.risk_alert)}</div>
+        </div>
+      </div>
+    `
+    : "";
+
+  const kwHtml = (job.matched_keywords || []).length
+    ? job.matched_keywords.map((k) => `<span class="chip chip-kw">${escapeHtml(k)}</span>`).join(" ")
+    : `<span class="chip chip-neutral">暂无方向一高频词</span>`;
+
+  els.drawerBody.innerHTML = `
+    <div class="info-grid">
+      <div class="info-cell">
+        <div class="info-cell-label">截止日期 (DDL)</div>
+        <div class="info-cell-val" style="font-family:var(--font-mono)">${escapeHtml(job.deadline || "滚动 / 见官网")}</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-cell-label">工作地点 / 院系</div>
+        <div class="info-cell-val">${escapeHtml(job.city)} · ${escapeHtml(job.department)}</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-cell-label">合同年限</div>
+        <div class="info-cell-val">${escapeHtml(job.duration)}</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-cell-label">方向一匹配评分</div>
+        <div class="info-cell-val" style="font-family:var(--font-mono)">${job.track1_score} / 100</div>
+      </div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>个人硬门槛自检（基于 4+1 港硕 & 带薪雇员诉求）</h3>
+      <ul class="check-list">
+        <li class="check-item ${job.contract_type === "salaried_employment" ? "ok" : "warn"}">
+          <strong>合同性质：</strong>${escapeHtml(job.contract_note)}
+        </li>
+        <li class="check-item">
+          <strong>薪资待遇：</strong>${escapeHtml(job.salary_info)}
+        </li>
+        <li class="check-item ${job.ects_warning ? "warn" : ""}">
+          <strong>学历 / ECTS 核验：</strong>${escapeHtml(job.ects_note)}
+        </li>
+        <li class="check-item">
+          <strong>英语要求：</strong>${escapeHtml(job.english_requirement)}
+        </li>
+        <li class="check-item">
+          <strong>研究计划 (Proposal)：</strong>${job.proposal_required ? "原文提及 Research Proposal / Plan，建议准备 2 页方案" : "原文未明确强制要求自拟 Proposal（请以官网申请表为准）"}
+        </li>
+      </ul>
+    </div>
+
+    ${aiBlock}
+
+    <div class="drawer-section">
+      <h3>命中的技术关键词</h3>
+      <div class="badge-row">${kwHtml}</div>
+    </div>
+
+    <div class="drawer-section">
+      <h3>岗位摘要</h3>
+      <p style="margin:0;font-size:13px;color:var(--text-secondary)">${escapeHtml(job.summary)}</p>
+    </div>
+
+    <div class="drawer-section">
+      <h3>我的申请追踪（自动保存到本地）</h3>
+      <select class="status-select" id="drawer-status-select">
+        ${Object.entries(STATUS_LABELS)
+          .map(([k, v]) => `<option value="${k}" ${meta.status === k ? "selected" : ""}>状态：${v}</option>`)
+          .join("")}
+      </select>
+      <textarea class="notes-area" id="drawer-notes" placeholder="记录导师姓名、套磁进度、需要补充的材料或疑问...">${escapeHtml(meta.notes)}</textarea>
+    </div>
+  `;
+
+  document.getElementById("drawer-status-select").addEventListener("change", (e) => {
+    setJobUserMeta(jobId, { status: e.target.value });
+    renderList();
+  });
+
+  document.getElementById("drawer-notes").addEventListener("input", (e) => {
+    setJobUserMeta(jobId, { notes: e.target.value });
+  });
+
+  els.drawerBackdrop.hidden = false;
+  els.drawer.classList.add("open");
+  els.drawer.setAttribute("aria-hidden", "false");
+}
+
+function closeDrawer() {
+  activeJobId = null;
+  els.drawerBackdrop.hidden = true;
+  els.drawer.classList.remove("open");
+  els.drawer.setAttribute("aria-hidden", "true");
+}
+
+function exportSavedCsv() {
+  const saved = (dataset.positions || []).filter((p) => {
+    const m = getJobUserMeta(p.id);
+    return m.starred || (m.status && m.status !== "none");
+  });
+  if (!saved.length) {
+    alert("你还没有收藏或标记任何岗位。先点几个 ☆ 收藏再导出吧！");
+    return;
+  }
+  const headers = ["Country", "University", "Department", "Title", "Deadline", "Track1Score", "Status", "Notes", "URL"];
+  const rows = saved.map((p) => {
+    const m = getJobUserMeta(p.id);
+    return [
+      p.country,
+      p.university,
+      p.department,
+      p.title,
+      p.deadline || "",
+      p.track1_score,
+      STATUS_LABELS[m.status] || "",
+      m.notes || "",
+      p.url,
+    ]
+      .map((v) => `"${String(v).replace(/"/g, '""')}"`)
+      .join(",");
+  });
+  const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `nordic-phd-saved-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
+}
+
+// Event wiring
+els.searchInput.addEventListener("input", renderList);
+els.sortSelect.addEventListener("change", renderList);
+els.toggleTrack1.addEventListener("change", renderList);
+els.toggleSalaried.addEventListener("change", renderList);
+els.toggleSaved.addEventListener("change", renderList);
+els.exportBtn.addEventListener("click", exportSavedCsv);
+
+els.countryTabs.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-country]");
+  if (!btn) return;
+  activeCountry = btn.dataset.country;
+  els.countryTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderList();
+});
+
+els.jobList.addEventListener("click", (e) => {
+  const starBtn = e.target.closest("[data-star-id]");
+  if (starBtn) {
+    e.stopPropagation();
+    const id = starBtn.dataset.starId;
+    const cur = getJobUserMeta(id);
+    setJobUserMeta(id, { starred: !cur.starred });
+    renderList();
+    return;
+  }
+  const card = e.target.closest("[data-job-id]");
+  if (card) {
+    openDrawer(card.dataset.jobId);
+  }
+});
+
+els.drawerClose.addEventListener("click", closeDrawer);
+els.drawerBackdrop.addEventListener("click", closeDrawer);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && activeJobId) closeDrawer();
+});
+
+els.drawerStarBtn.addEventListener("click", () => {
+  if (!activeJobId) return;
+  const cur = getJobUserMeta(activeJobId);
+  setJobUserMeta(activeJobId, { starred: !cur.starred });
+  els.drawerStarBtn.textContent = !cur.starred ? "★ 取消收藏" : "☆ 收藏岗位";
+  renderList();
+});
+
+async function init() {
+  try {
+    const res = await fetch("./data/positions.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    dataset = await res.json();
+    els.syncMeta.textContent = formatUpdatedAt(dataset.updated_at);
+    renderSources();
+    updateStats();
+    renderList();
+  } catch (err) {
+    els.syncMeta.textContent = "数据加载失败";
+    els.jobList.innerHTML = `<div class="empty-state">无法加载 <code>data/positions.json</code>（${escapeHtml(err.message)}）。请先运行 <code>python3 scripts/collect.py</code>。</div>`;
+  }
+}
+
+init();
