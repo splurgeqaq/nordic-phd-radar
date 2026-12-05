@@ -11,11 +11,11 @@
 
 ## Phase 1 MVP 已实现功能
 
-1. **北欧四国旗舰理工院校实时采集（零外部 Python 依赖）**
-   - 🇸🇪 **KTH Royal Institute of Technology**（瑞典，官网 Varbi 招聘页 + 详情解析）
-   - 🇫🇮 **Aalto University**（芬兰，官网开放岗位分页 + 详情解析）
-   - 🇩🇰 **DTU**（丹麦，Oracle Recruiting Cloud 官方 JSON API + 详情解析）
-   - 🇳🇴 **NTNU**（挪威，官网 / Jobbnorge 岗位列表）
+1. **北欧四国 12 所核心理工高校实时采集（按招聘系统复用适配器，零外部 Python 依赖）**
+   - 🇸🇪 **瑞典（5 所）**：KTH、Chalmers（查尔姆斯理工）、Uppsala（乌普萨拉）、Lund（隆德）、Linköping（林雪平 LiU）
+   - 🇫🇮 **芬兰（3 所）**：Aalto（阿尔托）、University of Helsinki（赫尔辛基）、University of Oulu（奥卢）
+   - 🇩🇰 **丹麦（2 所）**：DTU（丹麦理工）、Aarhus University（奥胡斯）
+   - 🇳🇴 **挪威（2 所）**：NTNU（挪威科技）、University of Oslo（奥斯陆 UiO）
 2. **聚焦方向一（AI Systems / AI Infra / Edge AI & 软硬件协同）**
    - 自动计算每个岗位的方向一匹配度评分（0–100）并提取命中的技术关键词；
    - 网页默认优先展示方向一匹配岗位，也可一键取消勾选查看全部已采集理工科 PhD。

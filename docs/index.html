@@ -47,7 +47,7 @@
       <article class="stat-card">
         <div class="stat-label">全部已采集 PhD</div>
         <div class="stat-value" id="stat-total">—</div>
-        <div class="stat-hint">KTH · Aalto · DTU · NTNU</div>
+        <div class="stat-hint">覆盖北欧四国 12 所理工强校</div>
       </article>
       <article class="stat-card">
         <div class="stat-label">14 天内截止</div>
@@ -77,6 +77,13 @@
         </div>
 
         <div class="sort-box">
+          <label for="uni-select" class="sr-only">按院校筛选</label>
+          <select id="uni-select">
+            <option value="ALL">全部院校</option>
+          </select>
+        </div>
+
+        <div class="sort-box">
           <label for="sort-select" class="sr-only">排序方式</label>
           <select id="sort-select">
             <option value="score">按方向一匹配度排序</option>
@@ -89,10 +96,10 @@
       <div class="controls-bottom">
         <div class="country-tabs" id="country-tabs" role="tablist" aria-label="按国家筛选">
           <button type="button" class="tab-btn active" data-country="ALL">全部四国</button>
-          <button type="button" class="tab-btn" data-country="SE">🇸🇪 瑞典 (KTH)</button>
-          <button type="button" class="tab-btn" data-country="FI">🇫🇮 芬兰 (Aalto)</button>
-          <button type="button" class="tab-btn" data-country="DK">🇩🇰 丹麦 (DTU)</button>
-          <button type="button" class="tab-btn" data-country="NO">🇳🇴 挪威 (NTNU)</button>
+          <button type="button" class="tab-btn" data-country="SE">🇸🇪 瑞典</button>
+          <button type="button" class="tab-btn" data-country="FI">🇫🇮 芬兰</button>
+          <button type="button" class="tab-btn" data-country="DK">🇩🇰 丹麦</button>
+          <button type="button" class="tab-btn" data-country="NO">🇳🇴 挪威</button>
         </div>
 
         <div class="toggle-group">
@@ -149,7 +156,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Nordic PhD Radar · 零服务器自动采集架构（GitHub Actions + GitHub Pages）</span>
-      <span>数据来源：KTH / Aalto / DTU / NTNU 官方招聘系统 · 仅供参考，申请要求以官网原文为准</span>
+      <span>数据来源：瑞典 / 芬兰 / 丹麦 / 挪威 12 所高校官方招聘系统 · 仅供参考，申请要求以官网原文为准</span>
     </div>
   </footer>
 

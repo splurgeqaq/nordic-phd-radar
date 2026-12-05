@@ -29,6 +29,7 @@ const els = {
   statUrgent: document.getElementById("stat-urgent"),
   statSaved: document.getElementById("stat-saved"),
   searchInput: document.getElementById("search-input"),
+  uniSelect: document.getElementById("uni-select"),
   sortSelect: document.getElementById("sort-select"),
   countryTabs: document.getElementById("country-tabs"),
   toggleTrack1: document.getElementById("toggle-track1"),
@@ -123,8 +124,16 @@ function updateSavedStat() {
   els.statSaved.textContent = String(count);
 }
 
+function populateUniversities() {
+  const unis = Array.from(new Set((dataset.positions || []).map((p) => p.university))).sort();
+  els.uniSelect.innerHTML =
+    `<option value="ALL">全部院校 (${unis.length})</option>` +
+    unis.map((u) => `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`).join("");
+}
+
 function getFilteredPositions() {
   const q = els.searchInput.value.trim().toLowerCase();
+  const selectedUni = els.uniSelect.value;
   const onlyTrack1 = els.toggleTrack1.checked;
   const onlySalaried = els.toggleSalaried.checked;
   const onlySaved = els.toggleSaved.checked;
@@ -132,6 +141,7 @@ function getFilteredPositions() {
 
   let list = (dataset.positions || []).filter((p) => {
     if (activeCountry !== "ALL" && p.country_code !== activeCountry) return false;
+    if (selectedUni !== "ALL" && p.university !== selectedUni) return false;
     if (onlyTrack1 && !p.is_track1) return false;
     if (onlySalaried && p.contract_type !== "salaried_employment") return false;
     if (onlySaved) {
@@ -416,6 +426,7 @@ function exportSavedCsv() {
 
 // Event wiring
 els.searchInput.addEventListener("input", renderList);
+els.uniSelect.addEventListener("change", renderList);
 els.sortSelect.addEventListener("change", renderList);
 els.toggleTrack1.addEventListener("change", renderList);
 els.toggleSalaried.addEventListener("change", renderList);
@@ -468,6 +479,7 @@ async function init() {
     dataset = await res.json();
     els.syncMeta.textContent = formatUpdatedAt(dataset.updated_at);
     renderSources();
+    populateUniversities();
     updateStats();
     renderList();
   } catch (err) {

@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-Nordic PhD Radar — Phase 1 Collector
-Collects live PhD positions from 4 flagship Nordic STEM universities:
-  1. KTH Royal Institute of Technology (Sweden)
-  2. Aalto University (Finland)
-  3. Technical University of Denmark - DTU (Denmark)
-  4. NTNU (Norway)
+Nordic PhD Radar — Multi-University Collector (Adapter Architecture)
+Collects live PhD positions from 12 flagship Nordic STEM universities across
+Sweden, Finland, Denmark, and Norway using reusable ATS adapters:
+  - Varbi adapter:        KTH, Uppsala, Lund, Oulu
+  - ReachMee adapter:     Chalmers, Linköping (LiU)
+  - Jobbnorge adapter:    NTNU, University of Oslo (UiO)
+  - Oracle API adapter:   DTU
+  - SuccessFactors:       University of Helsinki
+  - Drupal / Embedded:    Aalto University, Aarhus University
 
 Zero external dependencies (Python 3.10+ stdlib only).
-Outputs structured JSON to docs/data/positions.json for the web app & GitHub Pages.
+Outputs structured JSON to docs/data/positions.json.
 """
 
 from __future__ import annotations
@@ -16,7 +19,6 @@ from __future__ import annotations
 import concurrent.futures
 import hashlib
 import json
-import os
 import re
 import ssl
 import sys
@@ -35,6 +37,11 @@ OUTPUT_PATH = ROOT_DIR / "docs" / "data" / "positions.json"
 PHD_TITLE_RE = re.compile(
     r"\b(phd|ph\.d\.|doctoral|doktorand|stipendiat)\b", re.IGNORECASE
 )
+# Exclude non-PhD roles that merely mention "PhD" (e.g., "PhD retreat coordinator", "PhD administrator")
+NON_PHD_ROLE_RE = re.compile(
+    r"\b(coordinator|administrator|advisor|adviser|secretary|officer|assistant\s+professor|associate\s+professor|postdoc|postdoctoral)\b",
+    re.IGNORECASE,
+)
 
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -42,7 +49,19 @@ USER_AGENT = (
 )
 
 
-def fetch_url(url: str, headers: dict[str, str] | None = None, timeout: int = 18) -> str:
+def is_phd_title(title: str) -> bool:
+    if not PHD_TITLE_RE.search(title):
+        return False
+    if NON_PHD_ROLE_RE.search(title) and not re.search(
+        r"\b(phd\s+(?:student|candidate|fellow|position|scholarship)|doctoral\s+(?:student|researcher|candidate|fellow)|doktorand|stipendiat)\b",
+        title,
+        re.IGNORECASE,
+    ):
+        return False
+    return True
+
+
+def fetch_url(url: str, headers: dict[str, str] | None = None, timeout: int = 15) -> str:
     req_headers = {
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
@@ -70,15 +89,12 @@ def normalize_date(raw: str | None) -> str | None:
     if not raw:
         return None
     s = raw.strip()
-    # YYYY-MM-DD (or ISO timestamp)
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
         return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
-    # DD.MM.YYYY (Finland/Norway)
     m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", s)
     if m:
         return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
-    # DD Month YYYY or Month DD, YYYY
     months = {
         "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
         "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
@@ -96,11 +112,12 @@ def normalize_date(raw: str | None) -> str | None:
 
 def make_id(source: str, url: str) -> str:
     digest = hashlib.sha1(url.encode("utf-8")).hexdigest()[:10]
-    return f"{source.lower()}-{digest}"
+    slug = re.sub(r"[^a-z0-9]+", "", source.lower())[:8]
+    return f"{slug}-{digest}"
 
 
 # ---------------------------------------------------------------------------
-# Rule-based Structured Extraction & Track 1 Scoring
+# Unified Structured Extraction & Track 1 Scoring
 # ---------------------------------------------------------------------------
 
 
@@ -111,7 +128,6 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     combined_lower = f"{title} {dept} {full_text}".lower()
     title_lower = title.lower()
 
-    # 1. Track 1 (AI Systems / AI Infra / Edge AI) keyword scoring
     matched_high: list[str] = []
     matched_med: list[str] = []
     score = 0
@@ -130,19 +146,15 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
             matched_med.append(k)
             score += 14 if pat.search(title_lower) else 7
 
-    # Cap at 100
     score = min(100, score)
     matched_keywords = list(dict.fromkeys(matched_high + matched_med))[:8]
     is_track1 = score >= 20 or len(matched_high) >= 1
 
-    # 2. Contract type (Salaried Employment vs Scholarship/Grant)
-    # Note: DTU calls salaried PhD positions "PhD scholarship" in title, though legally employed under AC union!
     country = pos["country_code"]
     contract_type = "salaried_employment"
     contract_note = "标准北欧雇员制博士岗位（带薪劳动合同）"
     if country == "DK":
-        contract_type = "salaried_employment"
-        contract_note = "丹麦高校博士虽常称 PhD scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）"
+        contract_note = "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）"
     elif country == "FI":
         if re.search(r"\b(grant|stipend|apuraha|without salary|unpaid)\b", combined_lower) and not re.search(
             r"\b(salary|salaried|employment contract|employed)\b", combined_lower
@@ -150,14 +162,12 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
             contract_type = "scholarship_or_grant"
             contract_note = "疑似奖学金/Grant 型岗位，可能为 B 签（需重点核实是否为雇员合同）"
         else:
-            contract_type = "salaried_employment"
             contract_note = "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）"
     elif country == "SE":
         contract_note = "瑞典 Doktorand 正式雇员合同（计入永居与社保）"
     elif country == "NO":
         contract_note = "挪威 Stipendiat 正式雇员合同（计入永居与社保）"
 
-    # 3. Salary extraction
     salary_match = re.search(
         r"((?:NOK|SEK|DKK|EUR|€)\s?\d[\d\s,.]{2,12}(?:\s?[-–]\s?(?:NOK|SEK|DKK|EUR|€)?\s?\d[\d\s,.]{2,12})?(?:\s*(?:per\s+(?:month|year)|/\s*(?:month|year)|gross|annually|monthly))?)",
         full_text,
@@ -168,7 +178,6 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     else:
         salary_info = NORDIC_SALARY_REFERENCE[country]
 
-    # 4. Duration extraction
     dur_match = re.search(
         r"(\b[345]\s*(?:-|\s)?years?\b(?:\s*\([^)]{0,45}\))?)",
         full_text,
@@ -177,9 +186,13 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     if dur_match:
         duration = dur_match.group(1).strip()
     else:
-        duration = {"SE": "通常 4–5 年（含至多 20% 教学）", "NO": "通常 3–4 年（4 年含 25% 教学）", "DK": "通常 3 年全职", "FI": "通常 4 年全职"}[country]
+        duration = {
+            "SE": "通常 4–5 年（含至多 20% 教学）",
+            "NO": "通常 3–4 年（4 年含 25% 教学）",
+            "DK": "通常 3 年全职",
+            "FI": "通常 4 年全职",
+        }[country]
 
-    # 5. 1-year Master's / 120 ECTS warning (tailored to user's CUHK 1-year MSc)
     ects_patterns = [
         r"(120\s*ects)",
         r"(240\s*ects)",
@@ -201,7 +214,6 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     else:
         ects_note = "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明"
 
-    # 6. English requirement extraction
     eng_match = re.search(
         r"((?:IELTS|TOEFL|English proficiency|command of English)[^.]{0,120}\.)",
         full_text,
@@ -212,17 +224,14 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     else:
         english_req = "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）"
 
-    # 7. Research proposal check
     proposal_required = bool(
         re.search(r"\b(research proposal|research plan|project description)\b", combined_lower)
     )
 
-    # 8. Clean summary excerpt
     summary = pos.get("summary") or ""
     if not summary and full_text:
-        # Try to skip boilerplate header
-        excerpt = full_text[:420].strip()
-        if len(full_text) > 420:
+        excerpt = full_text[:400].strip()
+        if len(full_text) > 400:
             excerpt = excerpt.rsplit(" ", 1)[0] + "..."
         summary = excerpt
 
@@ -245,37 +254,114 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     return pos
 
 
+def enrich_detail_pages(
+    candidates: list[dict[str, Any]],
+    max_workers: int = 8,
+    max_detail_fetch: int = 40,
+) -> list[dict[str, Any]]:
+    """Fetch detail HTML in parallel (capped to keep CI fast) and run analyze_position."""
+
+    def worker(idx_item: tuple[int, dict[str, Any]]) -> dict[str, Any]:
+        idx, item = idx_item
+        base_text = f"{item.get('title', '')} {item.get('department', '')} {item.get('summary', '')}"
+        if idx >= max_detail_fetch:
+            return analyze_position(item, base_text)
+        try:
+            html = fetch_url(item["url"], timeout=12)
+            main_m = re.search(r"<main[^>]*>(.*?)</main>", html, flags=re.S | re.I)
+            text = strip_html(main_m.group(1) if main_m else html)
+            if not item.get("deadline"):
+                dl_m = re.search(
+                    r"(?:Last application date|Application deadline|Deadline|Apply by|closes on|no later than)[^0-9A-Za-z]{0,25}(\d{4}-\d{2}-\d{2}|\d{1,2}\.\d{1,2}\.\d{4}|\d{1,2}\s+[A-Za-z]+\s+\d{4}|[A-Za-z]+\s+\d{1,2},?\s+\d{4})",
+                    text,
+                    re.I,
+                )
+                if dl_m:
+                    item["deadline"] = normalize_date(dl_m.group(1))
+            if not item.get("summary"):
+                jd_m = re.search(r"(?:Job description|Project description|About the position|Duties|Description)\s+(.{80,420})", text, re.I)
+                if jd_m:
+                    item["summary"] = jd_m.group(1).strip().rsplit(" ", 1)[0] + "..."
+            return analyze_position(item, text)
+        except Exception:
+            return analyze_position(item, base_text)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as ex:
+        return list(ex.map(worker, enumerate(candidates)))
+
+
 # ---------------------------------------------------------------------------
-# Source 1: KTH Royal Institute of Technology (Sweden)
+# Reusable Adapter 1: Varbi (Uppsala, Lund, Oulu) + KTH custom Varbi wrapper
 # ---------------------------------------------------------------------------
+
+
+def collect_varbi(
+    uni_name: str,
+    short_source: str,
+    country_code: str,
+    list_url: str,
+    default_city: str,
+) -> list[dict[str, Any]]:
+    html = fetch_url(list_url)
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I)
+    candidates: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for row in rows:
+        m_link = re.search(r'<a[^>]+href="([^"]*jobID[:%]\d+[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m_link:
+            continue
+        job_url = unescape(m_link.group(1))
+        if job_url.startswith("/"):
+            origin = re.match(r"https?://[^/]+", list_url).group(0)
+            job_url = origin + job_url
+        title = strip_html(m_link.group(2))
+        if not is_phd_title(title) or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        tds = [strip_html(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)]
+        city = tds[1] if len(tds) > 1 and tds[1] else default_city
+        dept = tds[2] if len(tds) > 2 and tds[2] else uni_name
+        deadline = normalize_date(tds[3]) if len(tds) > 3 else None
+
+        candidates.append(
+            {
+                "id": make_id(short_source, job_url),
+                "title": title,
+                "university": uni_name,
+                "country": COUNTRY_NAMES[country_code]["zh"],
+                "country_code": country_code,
+                "city": city,
+                "department": dept,
+                "deadline": deadline,
+                "posted_date": None,
+                "url": job_url,
+                "source": f"{short_source} (Varbi)",
+            }
+        )
+    return enrich_detail_pages(candidates)
 
 
 def collect_kth() -> list[dict[str, Any]]:
     base = "https://www.kth.se"
-    list_url = f"{base}/lediga-jobb?l=en"
-    html = fetch_url(list_url)
+    html = fetch_url(f"{base}/lediga-jobb?l=en")
     rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I)
-
     candidates: list[dict[str, Any]] = []
     seen: set[str] = set()
+
     for row in rows:
         m_link = re.search(r'<a[^>]+href="(/lediga-jobb/\d+\?l=en)"[^>]*>(.*?)</a>', row, re.S)
         if not m_link:
             continue
         href, raw_title = m_link.group(1), m_link.group(2)
         title = strip_html(raw_title)
-        if not PHD_TITLE_RE.search(title):
-            continue
         full_url = base + href
-        if full_url in seen:
+        if not is_phd_title(title) or full_url in seen:
             continue
         seen.add(full_url)
 
         tds = [strip_html(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)]
-        city = tds[1] if len(tds) > 1 else "Stockholm"
-        dept = tds[2] if len(tds) > 2 else "KTH"
-        deadline = normalize_date(tds[3]) if len(tds) > 3 else None
-
         candidates.append(
             {
                 "id": make_id("kth", full_url),
@@ -283,40 +369,182 @@ def collect_kth() -> list[dict[str, Any]]:
                 "university": "KTH Royal Institute of Technology",
                 "country": COUNTRY_NAMES["SE"]["zh"],
                 "country_code": "SE",
-                "city": city or "Stockholm",
-                "department": dept or "KTH",
-                "deadline": deadline,
+                "city": (tds[1] if len(tds) > 1 and tds[1] else "Stockholm"),
+                "department": (tds[2] if len(tds) > 2 and tds[2] else "KTH"),
+                "deadline": normalize_date(tds[3]) if len(tds) > 3 else None,
                 "posted_date": None,
                 "url": full_url,
-                "source": "KTH 官网",
+                "source": "KTH (Varbi)",
             }
         )
-
-    def enrich_kth(item: dict[str, Any]) -> dict[str, Any]:
-        try:
-            detail_html = fetch_url(item["url"], timeout=14)
-            # Extract main content area if possible
-            main_m = re.search(r"<main[^>]*>(.*?)</main>", detail_html, flags=re.S | re.I)
-            text = strip_html(main_m.group(1) if main_m else detail_html)
-            if not item.get("deadline"):
-                dl_m = re.search(r"(?:Last application date|Application deadline)[^0-9]{0,25}(\d{4}-\d{2}-\d{2}|\d{1,2}\s+\w+\s+\d{4})", text, re.I)
-                if dl_m:
-                    item["deadline"] = normalize_date(dl_m.group(1))
-            # Extract concise job description after "Job description" if present
-            jd_m = re.search(r"Job description\s+(.{80,450})", text, re.I)
-            if jd_m:
-                item["summary"] = jd_m.group(1).strip().rsplit(" ", 1)[0] + "..."
-            return analyze_position(item, text)
-        except Exception:
-            return analyze_position(item, item["title"] + " " + item["department"])
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        results = list(ex.map(enrich_kth, candidates))
-    return results
+    return enrich_detail_pages(candidates)
 
 
 # ---------------------------------------------------------------------------
-# Source 2: Aalto University (Finland)
+# Reusable Adapter 2: ReachMee (Chalmers, Linköping University)
+# ---------------------------------------------------------------------------
+
+
+def collect_reachmee(
+    uni_name: str,
+    short_source: str,
+    country_code: str,
+    list_url: str,
+    default_city: str,
+) -> list[dict[str, Any]]:
+    html = fetch_url(list_url)
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I)
+    candidates: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for row in rows:
+        m_link = re.search(
+            r"""<a[^>]+href=['"]([^'"]*job_id=\d+[^'"]*)['"][^>]*>(.*?)</a>""",
+            row,
+            flags=re.S | re.I,
+        )
+        if not m_link:
+            continue
+        job_url = unescape(m_link.group(1))
+        title = strip_html(m_link.group(2))
+        if not is_phd_title(title) or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        dl_m = re.search(r"(\d{4}-\d{2}-\d{2})", row)
+        deadline = dl_m.group(1) if dl_m else None
+        tds = [strip_html(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)]
+        dept = uni_name
+        if len(tds) >= 3:
+            # Often one column holds department/organization
+            for cell in tds:
+                if cell and cell != title and not re.search(r"\d{4}-\d{2}-\d{2}|deadline", cell, re.I) and len(cell) > 3:
+                    dept = cell
+                    break
+
+        candidates.append(
+            {
+                "id": make_id(short_source, job_url),
+                "title": title,
+                "university": uni_name,
+                "country": COUNTRY_NAMES[country_code]["zh"],
+                "country_code": country_code,
+                "city": default_city,
+                "department": dept,
+                "deadline": deadline,
+                "posted_date": None,
+                "url": job_url,
+                "source": f"{short_source} (ReachMee)",
+            }
+        )
+    return enrich_detail_pages(candidates)
+
+
+# ---------------------------------------------------------------------------
+# Reusable Adapter 3: Jobbnorge University Pages (NTNU, University of Oslo)
+# ---------------------------------------------------------------------------
+
+
+def collect_jobbnorge_page(
+    uni_name: str,
+    short_source: str,
+    country_code: str,
+    list_url: str,
+    default_city: str,
+) -> list[dict[str, Any]]:
+    html = fetch_url(list_url, timeout=18)
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I)
+    candidates: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    # Try structured table rows first (NTNU uses <tr>), fallback to raw links (UiO uses <li>/<a>)
+    for row in rows:
+        m_link = re.search(
+            r'<a[^>]+href="(https://www\.jobbnorge\.no/en/available-jobs/job/\d+/[^"]+)"[^>]*>(.*?)</a>',
+            row,
+            flags=re.S | re.I,
+        )
+        if not m_link:
+            continue
+        job_url = unescape(m_link.group(1))
+        title = re.sub(r"\s*\(jobbnorge\.no\)\s*$", "", strip_html(m_link.group(2)), flags=re.I).strip()
+        if not is_phd_title(title) or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        tds = [strip_html(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)]
+        dept = uni_name
+        if tds:
+            rest = tds[0].replace(title, "").replace("(jobbnorge.no)", "").strip(" |-–")
+            if rest:
+                dept = rest
+        city = tds[3] if len(tds) > 3 and tds[3] else default_city
+        deadline = normalize_date(tds[4]) if len(tds) > 4 else None
+
+        candidates.append(
+            {
+                "id": make_id(short_source, job_url),
+                "title": title,
+                "university": uni_name,
+                "country": COUNTRY_NAMES[country_code]["zh"],
+                "country_code": country_code,
+                "city": city,
+                "department": dept,
+                "deadline": deadline,
+                "posted_date": None,
+                "url": job_url,
+                "source": f"{short_source} (Jobbnorge)",
+            }
+        )
+
+    if not candidates:
+        for job_url, raw_title in re.findall(
+            r'<a[^>]+href="(https://www\.jobbnorge\.no/en/available-jobs/job/\d+/[^"]+)"[^>]*>(.*?)</a>',
+            html,
+            flags=re.S | re.I,
+        ):
+            job_url = unescape(job_url)
+            title = re.sub(r"\s*\(jobbnorge\.no\)\s*$", "", strip_html(raw_title), flags=re.I).strip()
+            if not is_phd_title(title) or job_url in seen:
+                continue
+            seen.add(job_url)
+            candidates.append(
+                {
+                    "id": make_id(short_source, job_url),
+                    "title": title,
+                    "university": uni_name,
+                    "country": COUNTRY_NAMES[country_code]["zh"],
+                    "country_code": country_code,
+                    "city": default_city,
+                    "department": uni_name,
+                    "deadline": None,
+                    "posted_date": None,
+                    "url": job_url,
+                    "source": f"{short_source} (Jobbnorge)",
+                }
+            )
+
+    def enrich_jobbnorge(item: dict[str, Any]) -> dict[str, Any]:
+        meta_text = f"{item['title']} {item['department']}"
+        try:
+            detail_html = fetch_url(item["url"], timeout=10)
+            m_desc = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]+)"', detail_html, re.I)
+            if m_desc:
+                desc = unescape(m_desc.group(1)).strip()
+                item["summary"] = desc
+                meta_text = f"{meta_text} {desc}"
+        except Exception:
+            pass
+        if not item.get("summary"):
+            item["summary"] = f"{item['university']}（{item['department']}）博士岗位，工作地点：{item['city']}。点击前往 Jobbnorge 查看完整职位要求与导师联系方式。"
+        return analyze_position(item, meta_text)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        return list(ex.map(enrich_jobbnorge, candidates))
+
+
+# ---------------------------------------------------------------------------
+# Adapter 4: Aalto University (Finland — Drupal pagination)
 # ---------------------------------------------------------------------------
 
 
@@ -341,7 +569,7 @@ def collect_aalto() -> list[dict[str, Any]]:
                 continue
             seen.add(full_url)
             found_new += 1
-            if not PHD_TITLE_RE.search(title):
+            if not is_phd_title(title):
                 continue
             candidates.append(
                 {
@@ -361,32 +589,53 @@ def collect_aalto() -> list[dict[str, Any]]:
         if found_new == 0:
             break
 
-    def enrich_aalto(item: dict[str, Any]) -> dict[str, Any]:
-        try:
-            detail_html = fetch_url(item["url"], timeout=14)
-            main_m = re.search(r"<main[^>]*>(.*?)</main>", detail_html, flags=re.S | re.I)
-            text = strip_html(main_m.group(1) if main_m else detail_html)
-            dl_m = re.search(
-                r"(?:Application period|Deadline|Apply by|closes on|no later than|until)[^0-9A-Za-z]{0,20}(\d{1,2}\.\d{1,2}\.\d{4}|\d{1,2}\s+[A-Za-z]+\s+\d{4}|[A-Za-z]+\s+\d{1,2},?\s+\d{4}|\d{4}-\d{2}-\d{2})",
-                text,
-                re.I,
-            )
-            if dl_m:
-                item["deadline"] = normalize_date(dl_m.group(1))
-            dept_m = re.search(r"(School of [A-Za-z &]+|Department of [A-Za-z &]+)", text)
-            if dept_m:
-                item["department"] = dept_m.group(1).strip()
-            return analyze_position(item, text)
-        except Exception:
-            return analyze_position(item, item["title"])
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
-        results = list(ex.map(enrich_aalto, candidates))
-    return results
+    return enrich_detail_pages(candidates)
 
 
 # ---------------------------------------------------------------------------
-# Source 3: Technical University of Denmark - DTU (Denmark)
+# Adapter 5: University of Helsinki (Finland — SuccessFactors)
+# ---------------------------------------------------------------------------
+
+
+def collect_helsinki() -> list[dict[str, Any]]:
+    base = "https://jobs.helsinki.fi"
+    html = fetch_url(f"{base}/search/?q=doctoral&locale=en_US", timeout=15)
+    rows = re.findall(r'<tr[^>]*class="data-row"[^>]*>(.*?)</tr>', html, flags=re.S | re.I)
+    candidates: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for row in rows:
+        m_link = re.search(r'<a[^>]+href="(/job/[^"]+)"[^>]*>(.*?)</a>', row, re.S)
+        if not m_link:
+            continue
+        job_url = base + unescape(m_link.group(1))
+        title = strip_html(m_link.group(2))
+        if not is_phd_title(title) or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        row_text = strip_html(row)
+        dl_m = re.search(r"(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4}|\d{1,2}\.\d{1,2}\.\d{4}|\d{4}-\d{2}-\d{2})", row_text)
+        candidates.append(
+            {
+                "id": make_id("helsinki", job_url),
+                "title": title,
+                "university": "University of Helsinki",
+                "country": COUNTRY_NAMES["FI"]["zh"],
+                "country_code": "FI",
+                "city": "Helsinki",
+                "department": "University of Helsinki",
+                "deadline": normalize_date(dl_m.group(1)) if dl_m else None,
+                "posted_date": None,
+                "url": job_url,
+                "source": "Helsinki (SuccessFactors)",
+            }
+        )
+    return enrich_detail_pages(candidates)
+
+
+# ---------------------------------------------------------------------------
+# Adapter 6: DTU (Denmark — Oracle Recruiting Cloud REST API)
 # ---------------------------------------------------------------------------
 
 
@@ -403,11 +652,10 @@ def collect_dtu() -> list[dict[str, Any]]:
     candidates: list[dict[str, Any]] = []
     for r in reqs:
         title = (r.get("Title") or "").strip()
-        if not PHD_TITLE_RE.search(title):
+        if not is_phd_title(title):
             continue
         req_id = str(r.get("Id", ""))
         job_url = f"https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/{req_id}"
-        # Extract DTU department suffix if in title (e.g. "... - DTU Compute")
         dept = "DTU"
         if " - DTU" in title:
             dept = "DTU" + title.split(" - DTU", 1)[1].strip()
@@ -425,7 +673,7 @@ def collect_dtu() -> list[dict[str, Any]]:
                 "posted_date": normalize_date(r.get("PostedDate")),
                 "summary": strip_html(r.get("ShortDescriptionStr") or ""),
                 "url": job_url,
-                "source": "DTU 官网 API",
+                "source": "DTU (Oracle API)",
             }
         )
 
@@ -456,99 +704,165 @@ def collect_dtu() -> list[dict[str, Any]]:
             return analyze_position(item, item.get("summary", "") or item["title"])
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        results = list(ex.map(enrich_dtu, candidates))
-    return results
+        return list(ex.map(enrich_dtu, candidates))
 
 
 # ---------------------------------------------------------------------------
-# Source 4: NTNU (Norway — via Jobbnorge listings)
+# Adapter 7: Aarhus University (Denmark — Embedded JSON)
 # ---------------------------------------------------------------------------
 
 
-def collect_ntnu() -> list[dict[str, Any]]:
-    list_url = "https://www.ntnu.edu/vacancies"
-    html = fetch_url(list_url, timeout=18)
-    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, flags=re.S | re.I)
-
+def collect_aarhus() -> list[dict[str, Any]]:
+    base = "https://international.au.dk"
+    html = fetch_url(f"{base}/about/profile/vacant-positions", timeout=16)
+    # Extract embedded JSON objects containing "deadline_date" and "link"
     candidates: list[dict[str, Any]] = []
     seen: set[str] = set()
-    for row in rows:
-        m_link = re.search(
-            r'<a[^>]+href="(https://www\.jobbnorge\.no/en/available-jobs/job/\d+/[^"]+)"[^>]*>(.*?)</a>',
-            row,
-            flags=re.S | re.I,
-        )
-        if not m_link:
+
+    # Locate the JSON array assigned in script
+    m_arr = re.search(r"(\[\{\"title\":.*?\}\])", html, re.S)
+    items: list[dict[str, Any]] = []
+    if m_arr:
+        try:
+            items = json.loads(m_arr.group(1))
+        except Exception:
+            items = []
+
+    for it in items:
+        title = (it.get("title") or "").strip()
+        link = (it.get("link") or "").strip()
+        if not is_phd_title(title) or not link:
             continue
-        job_url, raw_title = m_link.group(1), m_link.group(2)
-        title = re.sub(r"\s*\(jobbnorge\.no\)\s*$", "", strip_html(raw_title), flags=re.I).strip()
-        if not PHD_TITLE_RE.search(title):
-            continue
+        job_url = link if link.startswith("http") else base + link
         if job_url in seen:
             continue
         seen.add(job_url)
 
-        tds = [strip_html(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)]
-        # NTNU table columns: Position (+dept) | Scope | Duration | Workplace | Deadline
-        dept = "NTNU"
-        if tds:
-            # First cell often has title + department
-            rest = tds[0].replace(title, "").replace("(jobbnorge.no)", "").strip(" |-–")
-            if rest:
-                dept = rest
-        city = tds[3] if len(tds) > 3 and tds[3] else "Trondheim"
-        deadline = normalize_date(tds[4]) if len(tds) > 4 else None
+        loc = it.get("location") or {}
+        city = loc.get("name") if isinstance(loc, dict) else "Aarhus"
+        dept = it.get("faculty") or "Aarhus University"
+        raw_unit = it.get("3rd_unit") or ""
+        if ":" in raw_unit:
+            dept = raw_unit.split(":", 1)[1].strip()
 
         candidates.append(
             {
-                "id": make_id("ntnu", job_url),
+                "id": make_id("aarhus", job_url),
                 "title": title,
-                "university": "NTNU (Norwegian Univ. of Science & Tech.)",
-                "country": COUNTRY_NAMES["NO"]["zh"],
-                "country_code": "NO",
-                "city": city,
+                "university": "Aarhus University (AU)",
+                "country": COUNTRY_NAMES["DK"]["zh"],
+                "country_code": "DK",
+                "city": city or "Aarhus",
                 "department": dept,
-                "deadline": deadline,
-                "posted_date": None,
+                "deadline": normalize_date(it.get("deadline_date")),
+                "posted_date": normalize_date(it.get("registered_date")),
+                "summary": strip_html(it.get("teaser") or ""),
                 "url": job_url,
-                "source": "NTNU / Jobbnorge",
+                "source": "Aarhus 官网",
             }
         )
 
-    def enrich_ntnu(item: dict[str, Any]) -> dict[str, Any]:
-        # Jobbnorge pages are SPA-rendered or lightweight; combine title + dept + meta description if available
-        meta_text = f"{item['title']} {item['department']}"
-        try:
-            detail_html = fetch_url(item["url"], timeout=10)
-            m_desc = re.search(r'<meta[^>]+name="description"[^>]+content="([^"]+)"', detail_html, re.I)
-            if m_desc:
-                desc = unescape(m_desc.group(1)).strip()
-                item["summary"] = desc
-                meta_text = f"{meta_text} {desc}"
-        except Exception:
-            pass
-        if not item.get("summary"):
-            item["summary"] = f"NTNU（{item['department']}）博士岗位，工作地点：{item['city']}。点击下方按钮前往 Jobbnorge 查看完整职位要求与导师联系方式。"
-        return analyze_position(item, meta_text)
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        results = list(ex.map(enrich_ntnu, candidates))
-    return results
+    return enrich_detail_pages(candidates)
 
 
 # ---------------------------------------------------------------------------
-# Main Runner
+# Registry of 12 Nordic STEM Universities
 # ---------------------------------------------------------------------------
+
+
+def build_registry() -> list[tuple[str, str, Any]]:
+    return [
+        # Sweden (5)
+        ("KTH", "Sweden", collect_kth),
+        (
+            "Chalmers",
+            "Sweden",
+            lambda: collect_reachmee(
+                "Chalmers University of Technology",
+                "Chalmers",
+                "SE",
+                "https://web103.reachmee.com/ext/I003/304/main?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK",
+                "Gothenburg",
+            ),
+        ),
+        (
+            "Uppsala",
+            "Sweden",
+            lambda: collect_varbi(
+                "Uppsala University",
+                "Uppsala",
+                "SE",
+                "https://uu.varbi.com/en/",
+                "Uppsala",
+            ),
+        ),
+        (
+            "Lund",
+            "Sweden",
+            lambda: collect_varbi(
+                "Lund University",
+                "Lund",
+                "SE",
+                "https://lu.varbi.com/en/",
+                "Lund",
+            ),
+        ),
+        (
+            "Linköping (LiU)",
+            "Sweden",
+            lambda: collect_reachmee(
+                "Linköping University (LiU)",
+                "LiU",
+                "SE",
+                "https://web103.reachmee.com/ext/I011/853/main?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK",
+                "Linköping",
+            ),
+        ),
+        # Finland (3)
+        ("Aalto", "Finland", collect_aalto),
+        ("Helsinki", "Finland", collect_helsinki),
+        (
+            "Oulu",
+            "Finland",
+            lambda: collect_varbi(
+                "University of Oulu",
+                "Oulu",
+                "FI",
+                "https://oulunyliopisto.varbi.com/en/",
+                "Oulu",
+            ),
+        ),
+        # Denmark (2)
+        ("DTU", "Denmark", collect_dtu),
+        ("Aarhus (AU)", "Denmark", collect_aarhus),
+        # Norway (2)
+        (
+            "NTNU",
+            "Norway",
+            lambda: collect_jobbnorge_page(
+                "NTNU (Norwegian Univ. of Science & Tech.)",
+                "NTNU",
+                "NO",
+                "https://www.ntnu.edu/vacancies",
+                "Trondheim",
+            ),
+        ),
+        (
+            "Oslo (UiO)",
+            "Norway",
+            lambda: collect_jobbnorge_page(
+                "University of Oslo (UiO)",
+                "UiO",
+                "NO",
+                "https://www.uio.no/english/about/vacancies/academic/",
+                "Oslo",
+            ),
+        ),
+    ]
 
 
 def main() -> int:
-    sources_spec = [
-        ("KTH", "Sweden", collect_kth),
-        ("Aalto", "Finland", collect_aalto),
-        ("DTU", "Denmark", collect_dtu),
-        ("NTNU", "Norway", collect_ntnu),
-    ]
-
+    sources_spec = build_registry()
     all_positions: list[dict[str, Any]] = []
     source_stats: list[dict[str, Any]] = []
 
@@ -581,13 +895,11 @@ def main() -> int:
                 }
             )
 
-    # Deduplicate by URL
     deduped: dict[str, dict[str, Any]] = {}
     for p in all_positions:
         deduped[p["url"]] = p
     positions = list(deduped.values())
 
-    # Sort by Track 1 score desc, then soonest deadline asc
     positions.sort(
         key=lambda x: (
             -x.get("track1_score", 0),
@@ -598,7 +910,7 @@ def main() -> int:
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "phase": "Phase 1 MVP",
+        "phase": "Phase 1.5 (12 Nordic Universities)",
         "primary_track": {
             "id": "track1",
             "name": "方向一：AI Systems / AI Infra / 边缘智能与软硬件协同",
@@ -613,7 +925,7 @@ def main() -> int:
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
-        f"[collect] Wrote {len(positions)} positions ({payload['track1_count']} Track 1) to {OUTPUT_PATH}",
+        f"[collect] Wrote {len(positions)} positions ({payload['track1_count']} Track 1) across {len(sources_spec)} universities to {OUTPUT_PATH}",
         flush=True,
     )
     return 0
