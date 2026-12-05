@@ -61,7 +61,7 @@ def is_phd_title(title: str) -> bool:
     return True
 
 
-def fetch_url(url: str, headers: dict[str, str] | None = None, timeout: int = 15) -> str:
+def fetch_url(url: str, headers: dict[str, str] | None = None, timeout: int = 18) -> str:
     req_headers = {
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
@@ -69,10 +69,17 @@ def fetch_url(url: str, headers: dict[str, str] | None = None, timeout: int = 15
     }
     if headers:
         req_headers.update(headers)
-    req = urllib.request.Request(url, headers=req_headers)
     ctx = ssl.create_default_context()
-    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+    last_err: Exception | None = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers=req_headers)
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                return resp.read().decode("utf-8", errors="ignore")
+        except Exception as exc:
+            last_err = exc
+    assert last_err is not None
+    raise last_err
 
 
 def strip_html(raw: str) -> str:
@@ -121,29 +128,80 @@ def make_id(source: str, url: str) -> str:
 # ---------------------------------------------------------------------------
 
 
-def score_track(track_cfg: dict[str, Any], title_lower: str, combined_lower: str) -> dict[str, Any]:
+BOILERPLATE_CUT_RE = re.compile(
+    r"\b(what we offer|our offer|about the department|about the university|about chalmers|"
+    r"about kth|about aalto|about uppsala|about lund|about dtu|about ntnu|"
+    r"working at|union representatives|trade union|application procedure|how to apply|"
+    r"equal opportunities|benefits|salary and employment|contract terms)\b",
+    re.IGNORECASE,
+)
+
+
+def extract_scoring_text(title: str, full_text: str) -> str:
+    """Keep only the project/position description, stripping department/welfare boilerplate."""
+    if not full_text:
+        return title
+    # Keep first ~2200 chars of body, and cut at boilerplate section headers if past char 350
+    snippet = full_text[:2400]
+    m = BOILERPLATE_CUT_RE.search(snippet, 350)
+    if m:
+        snippet = snippet[: m.start()]
+    return f"{title} {snippet}".strip()
+
+
+def score_track(track_cfg: dict[str, Any], title_lower: str, scoring_lower: str) -> dict[str, Any]:
     matched_high: list[str] = []
     matched_med: list[str] = []
+    title_hits = 0
     score = 0
 
     for kw in track_cfg["high"]:
         k = kw.strip()
         pat = re.compile(rf"\b{re.escape(k)}\b", re.IGNORECASE)
-        if pat.search(combined_lower):
+        in_title = bool(pat.search(title_lower))
+        if in_title or pat.search(scoring_lower):
             matched_high.append(k)
-            score += 24 if pat.search(title_lower) else 14
+            if in_title:
+                title_hits += 1
+                score += 26
+            else:
+                score += 14
 
     for kw in track_cfg["medium"]:
         k = kw.strip()
         pat = re.compile(rf"\b{re.escape(k)}\b", re.IGNORECASE)
-        if pat.search(combined_lower):
+        in_title = bool(pat.search(title_lower))
+        if in_title or pat.search(scoring_lower):
             matched_med.append(k)
-            score += 14 if pat.search(title_lower) else 7
+            if in_title:
+                title_hits += 1
+                score += 14
+            else:
+                score += 7
+
+    # Cross-discipline pair check (e.g. Track 2 requires BOTH medical AND AI/CS/robotics)
+    pair_ok = True
+    req_pair = track_cfg.get("require_pair")
+    if req_pair:
+        for group in req_pair:
+            if not any(re.search(rf"\b{re.escape(term)}\b", scoring_lower, re.IGNORECASE) for term in group):
+                pair_ok = False
+                break
+
+    if not pair_ok:
+        score = min(score, 12)
 
     score = min(100, score)
     keywords = list(dict.fromkeys(matched_high + matched_med))[:8]
-    # Require at least one high-signal keyword OR strong multi-keyword hit
-    matched = len(matched_high) >= 1 or (score >= 24 and len(keywords) >= 2)
+
+    # High-precision match bar:
+    # - must satisfy pair constraint (if any)
+    # - AND either hit in title (with >=1 high or score>=20) OR strong body signal (>=2 keywords & score>=24)
+    matched = pair_ok and (
+        (title_hits >= 1 and (len(matched_high) >= 1 or score >= 20))
+        or (len(matched_high) >= 1 and len(keywords) >= 2 and score >= 21)
+        or (len(keywords) >= 3 and score >= 28)
+    )
     return {"score": score, "matched": matched, "keywords": keywords}
 
 
@@ -153,10 +211,11 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     dept = pos.get("department", "")
     combined_lower = f"{title} {dept} {full_text}".lower()
     title_lower = title.lower()
+    scoring_lower = extract_scoring_text(title, full_text).lower()
 
     tracks_result: dict[str, dict[str, Any]] = {}
     for tid, tcfg in TRACKS.items():
-        tracks_result[tid] = score_track(tcfg, title_lower, combined_lower)
+        tracks_result[tid] = score_track(tcfg, title_lower, scoring_lower)
 
     matched_tracks = [
         tid for tid, res in sorted(tracks_result.items(), key=lambda kv: -kv[1]["score"]) if res["matched"]
