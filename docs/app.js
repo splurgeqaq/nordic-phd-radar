@@ -294,6 +294,16 @@ function renderList() {
           ? `<span class="chip chip-salaried">✓ 带薪雇员</span>`
           : `<span class="chip chip-warning">需核实合同性质</span>`;
 
+      const aiBadge =
+        p.classified_by === "gemini"
+          ? `<span class="chip chip-neutral">✦ Gemini 语义分类</span>`
+          : "";
+
+      const displaySummary =
+        p.ai_analysis && p.ai_analysis.zh_summary
+          ? p.ai_analysis.zh_summary
+          : p.summary;
+
       const score = getActiveScore(p);
 
       return `
@@ -307,11 +317,12 @@ function renderList() {
               <span>${escapeHtml(p.department)}</span>
             </div>
             <h3 class="job-title">${escapeHtml(p.title)}</h3>
-            <p class="job-summary">${escapeHtml(p.summary)}</p>
+            <p class="job-summary">${escapeHtml(displaySummary)}</p>
             <div class="badge-row">
               ${trackChips}
               ${contractChip}
               ${ectsChip}
+              ${aiBadge}
               ${statusChip}
               ${kwChips}
             </div>

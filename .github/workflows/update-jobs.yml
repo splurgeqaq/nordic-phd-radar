@@ -21,24 +21,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Collect latest Nordic PhD positions
+      - name: Collect latest Nordic PhD positions (12 universities)
         run: python3 scripts/collect.py
 
-      - name: Optional AI Agent enrichment (if LLM_API_KEY secret is set)
+      - name: Semantic classification with Gemini (incremental cache)
         env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
-        run: python3 scripts/enrich_llm.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: python3 scripts/classify_gemini.py
 
-      - name: Commit updated positions.json
+      - name: Commit updated data & AI cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/positions.json
+          git add docs/data/positions.json data/ai_cache.json
           if git diff --cached --quiet; then
-            echo "No changes to positions.json"
+            echo "No changes to positions.json or ai_cache.json"
           else
-            git commit -m "chore(data): update Nordic PhD positions ($(date -u +%Y-%m-%d))"
+            git commit -m "chore(data): update Nordic PhD positions & Gemini classifications ($(date -u +%Y-%m-%d))"
             git push
           fi
