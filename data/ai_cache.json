@@ -2901,5 +2901,316 @@
     "fit_reason": "",
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite"
+  },
+  "liu-74fb9ed97c": {
+    "id": "liu-74fb9ed97c",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 45,
+      "track2": 20,
+      "track3": 75,
+      "track4": 20
+    },
+    "zh_summary": "专注于传感器信息学与自动控制领域的研究。",
+    "fit_reason": "申请人具备嵌入式驱动开发背景，与传感器信息与控制系统契合。",
+    "risk_alert": "需补充更多控制理论与传感器融合算法的理论研究基础。",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-5c3b4e3146": {
+    "id": "liu-5c3b4e3146",
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 10,
+      "track3": 80,
+      "track4": 20
+    },
+    "zh_summary": "研究高通信效率的分布式机器学习推理方法。",
+    "fit_reason": "匹配华为网络设备嵌入式背景及 CS/EE 硕士专业能力。",
+    "risk_alert": "需要证明对分布式推理算法与通信协议优化的理论掌握。",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-efb1605dcd": {
+    "id": "liu-efb1605dcd",
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
+    "scores": {
+      "track1": 70,
+      "track2": 10,
+      "track3": 88,
+      "track4": 10
+    },
+    "zh_summary": "研究卫星网络环境下的分布式机器学习与协同学习。",
+    "fit_reason": "华为光传输与网络驱动经历与分布式通信学习方向高度契合。",
+    "risk_alert": "需加强卫星通信信道模型与空天一体化网络理论准备。",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-200fb53a77": {
+    "id": "liu-200fb53a77",
+    "matched_tracks": [
+      "track3",
+      "track4"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 10,
+      "track3": 80,
+      "track4": 60
+    },
+    "zh_summary": "专注于信息物理系统（CPS）的自动化形式化验证。",
+    "fit_reason": "华为嵌入式驱动经验契合 CPS 与底层软件验证背景。",
+    "risk_alert": "形式化验证对数理逻辑要求极高，需补强形式方法背景。",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-9d1bec4bb8": {
+    "id": "liu-9d1bec4bb8",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 15,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于医学科学领域的传统基础与临床医学研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-b2b42d9452": {
+    "id": "liu-b2b42d9452",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 10,
+      "track3": 65,
+      "track4": 30
+    },
+    "zh_summary": "研究计算机科学中的网络安全与数据隐私保护技术。",
+    "fit_reason": "嵌入式 Linux 驱动背景对底层系统安全研究有一定支撑。",
+    "risk_alert": "缺乏密码学或隐私计算相关顶会论文与研究经历。",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-8045205328": {
+    "id": "liu-8045205328",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 10,
+      "track3": 70,
+      "track4": 10
+    },
+    "zh_summary": "研究复杂网络与多智能体动态系统的自动控制。",
+    "fit_reason": "具备 CS/EE 软硬件背景，适合多智能体系统与控制研究。",
+    "risk_alert": "缺少应用数学与控制理论相关的强数学推导背景。",
+    "_model": "gemini-3.5-flash"
+  },
+  "uppsala-e017b249ce": {
+    "id": "uppsala-e017b249ce",
+    "matched_tracks": [
+      "track2"
+    ],
+    "scores": {
+      "track1": 50,
+      "track2": 85,
+      "track3": 10,
+      "track4": 60
+    },
+    "zh_summary": "研究结合图像、文本及基因数据的可信多模态机器学习算法。",
+    "fit_reason": "拥有大语言模型加医疗机器人论文，与多模态学习方向直接契合。",
+    "risk_alert": "需要加深对基因组数据及生物计算领域的理解。",
+    "_model": "gemini-3.5-flash"
+  },
+  "uppsala-cfac2803cc": {
+    "id": "uppsala-cfac2803cc",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 10,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "研究蛋白质相分离的分子生物物理学机制及应用。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "helsinki-414089ff0b": {
+    "id": "helsinki-414089ff0b",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 10,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于功能癌症基因组学的生物医学研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-929f8c4c86": {
+    "id": "liu-929f8c4c86",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "研究用于柔性可持续能源系统的沼气解决方案。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-017f28e9dd": {
+    "id": "liu-017f28e9dd",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于应用伦理学方向的哲学理论研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "uppsala-c2488ec699": {
+    "id": "uppsala-c2488ec699",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "研究物种形成基因组学与生殖隔离机制。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "lund-6d7475f3bb": {
+    "id": "lund-6d7475f3bb",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "研究土木工程建设项目的风险管理与财务储备。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-a0a18f8c40": {
+    "id": "liu-a0a18f8c40",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 25
+    },
+    "zh_summary": "专注于企业管理与商业行政领域的学术研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "uppsala-4a409d2302": {
+    "id": "uppsala-4a409d2302",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于基础生物化学领域的学术与实验研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "uppsala-17d2d33cc6": {
+    "id": "uppsala-17d2d33cc6",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于生物化学方向的基础科学研究与教学支持。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-e9bb851b0e": {
+    "id": "liu-e9bb851b0e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "研究燃气轮机部件的混合制造与增材修复材料工程。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "liu-412a2879f7": {
+    "id": "liu-412a2879f7",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于环境科学与可持续发展领域的跨学科研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "lund-ff55700f79": {
+    "id": "lund-ff55700f79",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于政治学理论与公共政策方向的博士研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
+  },
+  "lund-45f67b06e5": {
+    "id": "lund-45f67b06e5",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0
+    },
+    "zh_summary": "专注于政治学与国际关系领域的学术研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash"
   }
 }
