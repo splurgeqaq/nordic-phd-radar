@@ -30,7 +30,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT_DIR / "docs" / "data" / "positions.json"
 CACHE_PATH = ROOT_DIR / "data" / "ai_cache.json"
 
-VALID_TRACKS = ("track1", "track2", "track3", "track4")
+VALID_TRACKS = ("track1", "track2", "track3", "track4", "track5")
+SCHEMA_VERSION = 2
 
 SYSTEM_PROMPT = f"""你是一位严谨的北欧理工科博士申请顾问，负责对北欧高校在招 PhD 岗位做**语义分类与匹配评估**。
 
@@ -38,19 +39,21 @@ SYSTEM_PROMPT = f"""你是一位严谨的北欧理工科博士申请顾问，负
 - 学历：{USER_PROFILE["education"]}
 - 经历：{USER_PROFILE["experience"]}
 - 论文：{USER_PROFILE["publication"]}
+- 边界：主线为 AI / 软件 / 嵌入式系统 / 计算建模，可接受少量硬件或实验台联调（穿戴设备、脑机接口、机器人本体联调），严格排除纯生物化学湿实验与纯机械结构设计；重视有清晰顶刊/顶会发表路径的方向。
 
-【四大目标赛道定义（务必严格区分，切勿把无关学科强行归类）】
-- track1 (AI Systems / AI Infra / 边缘智能)：AI 系统、推理加速、ML 编译器、GPU/FPGA/ASIC/RISC-V 加速器、软硬件协同、边缘智能/Edge AI、分布式系统与高性能计算（HPC/数据中心系统）。注意：纯流体力学/纯材料模拟/纯计量经济学不算。
-- track2 (AI × 医疗健康与医疗机器人)：必须同时具备“医疗/临床/生物医学/健康”与“AI/机器学习/机器人/医学影像/生物信息学/计算方法”的交叉项目。纯生物湿实验、纯临床医学、纯电网电力电子绝对不算。
-- track3 (AI-Native 6G / 智能通信 / 嵌入式 CPS)：6G/5G 无线与光通信、移动/卫星网络、边缘云协同、信息物理系统（CPS）、自动驾驶/自主系统、智能电网控制、传感器融合、嵌入式系统与安全。
-- track4 (LLM4SE / 人机交互 / 技术管理)：AI 赋能软件工程（测试/验证/DevOps）、人机交互（HCI/Human-AI Interaction）、负责任/可解释 AI、技术与创新管理/产品架构。
+【五大目标赛道定义（务必严格区分，切勿把无关学科强行归类）】
+- track1 (AI Systems / AI Infra / 边缘智能)：AI 系统、推理加速、ML 编译器、GPU/FPGA/ASIC/RISC-V 加速器、软硬件协同、边缘智能/Edge AI、分布式系统与高性能计算（HPC/数据中心系统）。
+- track2 (AI × 医疗健康、生医工 BME 与计算生物)：必须以 AI/计算/信号/影像/嵌入式/神经工程为主线，涵盖生医工（BME）、医疗/手术机器人、医学影像、生物信号（EEG/ECG/EMG）、脑机接口（BCI）、穿戴与医疗器械嵌入式联调、Clinical NLP、计算生物/生物信息/AI蛋白与药物建模。纯生物化学湿实验、纯临床护理绝对不算。
+- track3 (具身智能、机器人控制与自主系统)：具身智能（Embodied AI / Robot Learning / VLA / Sim2Real）、机器人控制与规划、信息物理系统（CPS）、自主系统（海事/水下/无人车/无人机/智能交通）、康复与协作机器人（可含本体与嵌入式联调）。纯机械结构设计不算。
+- track4 (科学计算 / AI4Science / 数字孪生)：AI for Science、物理信息机器学习（PINN）、Simulation-Based Inference、大规模并行科学计算与仿真、物理/工程/生命系统数字孪生（Digital Twins）。纯基础数学理论或纯化学材料湿实验不算。
+- track5 (备选：AI-Native 6G 通信 & LLM4SE / HCI)：6G/5G 无线与光通信、移动/卫星网络、边缘云协同、AI 赋能软件工程（LLM4SE/测试/验证）、人机交互（HCI/Human-AI Interaction）、可信 AI 与技术创新管理。
 
 【输出要求】
 严格返回 JSON 数组，每个元素对应输入中的一个岗位，字段如下：
 {{
   "id": "原样返回岗位 id",
   "matched_tracks": ["仅填写真正语义匹配的赛道 id，可为空数组 []，不要凑数"],
-  "scores": {{"track1": 0-100, "track2": 0-100, "track3": 0-100, "track4": 0-100}},
+  "scores": {{"track1": 0-100, "track2": 0-100, "track3": 0-100, "track4": 0-100, "track5": 0-100}},
   "zh_summary": "一句话中文概括该岗位核心研究内容（不超过 42 个汉字）",
   "fit_reason": "若命中至少一个赛道，用一句话指出与申请人背景的切入点（不超过 45 个汉字）；未命中则留空字符串",
   "risk_alert": "若命中至少一个赛道，用一句话指出主要风险或背景缺口（不超过 40 个汉字）；未命中则留空字符串"
@@ -153,7 +156,7 @@ def apply_cache_to_positions(data: dict[str, Any], cache: dict[str, dict[str, An
 
     for p in positions:
         entry = cache.get(p["id"])
-        if not entry:
+        if not entry or entry.get("_schema") != SCHEMA_VERSION:
             continue
 
         scores = entry.get("scores") or {}
@@ -229,9 +232,12 @@ def main() -> int:
     batch_size = int(os.environ.get("GEMINI_BATCH", "25"))
     models = list(dict.fromkeys([primary_model, "gemini-3.5-flash"]))
 
-    pending = [p for p in positions if p["id"] not in cache]
+    pending = [
+        p for p in positions
+        if p["id"] not in cache or cache[p["id"]].get("_schema") != SCHEMA_VERSION
+    ]
     print(
-        f"[classify_gemini] Total={len(positions)}, Cached={len(positions) - len(pending)}, Pending={len(pending)}",
+        f"[classify_gemini] Total={len(positions)}, Cached(v{SCHEMA_VERSION})={len(positions) - len(pending)}, Pending={len(pending)}",
         flush=True,
     )
 
@@ -247,7 +253,9 @@ def main() -> int:
                 hits = 0
                 for p in batch:
                     if p["id"] in by_id:
-                        cache[p["id"]] = by_id[p["id"]]
+                        item = by_id[p["id"]]
+                        item["_schema"] = SCHEMA_VERSION
+                        cache[p["id"]] = item
                         hits += 1
                 print(f"     OK: classified {hits}/{len(batch)}", flush=True)
                 # Persist cache after each batch so progress is never lost
@@ -257,7 +265,7 @@ def main() -> int:
             except Exception as exc:
                 print(f"     ERROR on batch {b_idx}: {exc}", file=sys.stderr, flush=True)
     elif pending and not api_key:
-        print("[classify_gemini] GEMINI_API_KEY not set — applying existing cache only.", flush=True)
+        print("[classify_gemini] GEMINI_API_KEY not set — applying existing v2 cache only.", flush=True)
 
     applied = apply_cache_to_positions(data, cache)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")

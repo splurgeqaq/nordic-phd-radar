@@ -329,6 +329,7 @@ body {
 .chip-track2 { background: #fdf2f8; color: #9d174d; font-weight: 600; }
 .chip-track3 { background: #f0fdfa; color: #0f766e; font-weight: 600; }
 .chip-track4 { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+.chip-track5 { background: #fffbeb; color: #b45309; font-weight: 600; }
 
 .track-breakdown {
   display: grid;

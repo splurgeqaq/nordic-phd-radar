@@ -9,9 +9,10 @@ const FLAGS = {
 
 const TRACK_LABELS = {
   track1: { icon: "⚡", short: "AI Infra / Edge", full: "方向一：AI Infra / Edge" },
-  track2: { icon: "🩺", short: "AI × 医疗健康", full: "方向二：AI × 医疗健康" },
-  track3: { icon: "📡", short: "6G / 通信 / CPS", full: "方向三：6G / 通信 / CPS" },
-  track4: { icon: "🧩", short: "LLM4SE / HCI", full: "方向四：LLM4SE / HCI / 管理" },
+  track2: { icon: "🩺", short: "医疗 / 生医工 / 计算生物", full: "方向二：医疗 / 生医工 / 计算生物" },
+  track3: { icon: "🤖", short: "具身智能 / 机器人", full: "方向三：具身智能 / 机器人 / 自主系统" },
+  track4: { icon: "🔬", short: "科学计算 / AI4Science", full: "方向四：科学计算 / AI4Science / 数字孪生" },
+  track5: { icon: "📡", short: "6G / LLM4SE / HCI", full: "方向五（备选）：6G / LLM4SE / HCI" },
 };
 
 const STATUS_LABELS = {
@@ -25,7 +26,7 @@ const STATUS_LABELS = {
 let dataset = { positions: [], sources: [], tracks_meta: [], updated_at: null };
 let userState = loadUserState();
 let activeCountry = "ALL";
-let activeTrack = "MATCHED"; // "MATCHED" | "track1" | "track2" | "track3" | "track4" | "ALL"
+let activeTrack = "MATCHED"; // "MATCHED" | "track1" | "track2" | "track3" | "track4" | "track5" | "ALL"
 let activeJobId = null;
 
 const els = {
@@ -136,11 +137,12 @@ function renderTrackTabs() {
   }
 
   const tabs = [
-    { id: "MATCHED", label: "🎯 全部四大方向" },
+    { id: "MATCHED", label: "🎯 全部五大方向" },
     { id: "track1", label: "⚡ 方向一：AI Infra / Edge" },
-    { id: "track2", label: "🩺 方向二：AI × 医疗健康" },
-    { id: "track3", label: "📡 方向三：6G / 通信 / CPS" },
-    { id: "track4", label: "🧩 方向四：LLM4SE / HCI / 管理" },
+    { id: "track2", label: "🩺 方向二：医疗 / 生医工 / 计算生物" },
+    { id: "track3", label: "🤖 方向三：具身智能 / 机器人 / 自主系统" },
+    { id: "track4", label: "🔬 方向四：科学计算 / AI4Science / 数字孪生" },
+    { id: "track5", label: "📡 方向五（备选）：6G / LLM4SE / HCI" },
     { id: "ALL", label: "🌐 全部理工 PhD" },
   ];
 
