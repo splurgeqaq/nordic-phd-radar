@@ -62,17 +62,23 @@
   },
   "dtu-5378c0c0da": {
     "id": "dtu-5378c0c0da",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1",
+      "track3",
+      "track4"
+    ],
     "scores": {
-      "track1": 25,
+      "track1": 75,
       "track2": 0,
-      "track3": 45,
-      "track4": 0
+      "track3": 70,
+      "track4": 70,
+      "track5": 0
     },
-    "zh_summary": "为电力系统和可再生能源开发具备网络弹性的可信电网智能算法。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开发可信、具备网络韧性的电网智能与数字能源系统仿真验证的博士生岗位。",
+    "fit_reason": "高度契合分布式系统、实时仿真平台验证与嵌入式控制背景。",
+    "risk_alert": "领域限定于电力与可再生能源智能电网，需补充电力系统基础知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-d2c71368b1": {
     "id": "chalmers-d2c71368b1",
@@ -91,34 +97,39 @@
   "kth-09a9ad8458": {
     "id": "kth-09a9ad8458",
     "matched_tracks": [
+      "track1",
       "track3"
     ],
     "scores": {
-      "track1": 40,
+      "track1": 70,
       "track2": 0,
-      "track3": 70,
-      "track4": 0
+      "track3": 75,
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "基于多模态传感器和AI技术实现铁路排水系统自动化监测。",
-    "fit_reason": "嵌入式传感器与机器视觉监测切合物联网与边缘感知背景。",
-    "risk_alert": "地理信息与遥感领域知识储备不足。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开发基于多模态传感器数据的AI铁路基础设施自动监测方法。",
+    "fit_reason": "契合嵌入式系统及边缘智能感知应用背景。",
+    "risk_alert": "领域偏向土木工程基础设施监测，AI方法创新性可能受限。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-bf90cd1156": {
     "id": "kth-bf90cd1156",
     "matched_tracks": [
-      "track4"
+      "track5"
     ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 65
+      "track4": 0,
+      "track5": 65
     },
-    "zh_summary": "研究大语言模型与机器学习技术在公共和私营部门的组织影响。",
-    "fit_reason": "具备大模型应用认知，但偏向管理学与组织行为研究。",
-    "risk_alert": "完全缺乏管理学与组织经济学研究训练。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究人工智能（尤其是大语言模型）应用的组织与管理影响。",
+    "fit_reason": "契合大模型应用背景。",
+    "risk_alert": "属于纯社科、管理学与技术创新管理范畴，不招收理工科博士。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-7ac0d0d8e8": {
     "id": "chalmers-7ac0d0d8e8",
@@ -151,18 +162,20 @@
   "ntnu-5bba70a31f": {
     "id": "ntnu-5bba70a31f",
     "matched_tracks": [
-      "track3"
+      "track5"
     ],
     "scores": {
-      "track1": 40,
+      "track1": 45,
       "track2": 0,
-      "track3": 80,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 75
     },
-    "zh_summary": "研究跨异构移动网络的弹性服务连续性与通信安全机制。",
-    "fit_reason": "华为通信底层驱动与嵌入式网络经验高度契合移动网络架构。",
-    "risk_alert": "协议栈与网络安全理论深度要求较高。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究移动网络中具备韧性的服务连续性与通信机制。",
+    "fit_reason": "契合分布式网络与系统软件背景。",
+    "risk_alert": "偏向传统电信与移动网络通信底层，缺乏无线通信专业直接对口。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-46ae87d4a9": {
     "id": "lund-46ae87d4a9",
@@ -170,31 +183,35 @@
       "track3"
     ],
     "scores": {
-      "track1": 30,
+      "track1": 0,
       "track2": 0,
-      "track3": 65,
-      "track4": 0
+      "track3": 75,
+      "track4": 0,
+      "track5": 40
     },
-    "zh_summary": "聚焦自动驾驶汽车与行人安全的交通安全与感知技术研究。",
-    "fit_reason": "自动驾驶感知与机器人轨迹跟踪经验可直接迁移。",
-    "risk_alert": "偏向交通规划与政策社会学研究，计算机属性较弱。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "聚焦自动驾驶汽车与行人安全的交通安全博士研究。",
+    "fit_reason": "契合具身智能与自主系统应用背景。",
+    "risk_alert": "偏交通工程与安全政策应用，算法与系统创新空间可能有限。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-ef853f5a0a": {
     "id": "kth-ef853f5a0a",
     "matched_tracks": [
-      "track1"
+      "track4"
     ],
     "scores": {
-      "track1": 75,
+      "track1": 50,
       "track2": 0,
-      "track3": 20,
-      "track4": 0
+      "track3": 0,
+      "track4": 80,
+      "track5": 0
     },
-    "zh_summary": "开发用于多相流体模拟的高性能计算（HPC）数值方法与工具。",
-    "fit_reason": "高性能计算（HPC）和并行优化背景契合系统底座要求。",
-    "risk_alert": "深度绑定流体力学工程力学，缺乏物理建模背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开发多相流数值方法与高性能计算（HPC）工具。",
+    "fit_reason": "契合高性能计算与科学计算背景。",
+    "risk_alert": "极度偏向流体力学工程力学，缺乏计算物理专业底子。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-a508b820a9": {
     "id": "kth-a508b820a9",
@@ -204,29 +221,34 @@
     "scores": {
       "track1": 85,
       "track2": 0,
-      "track3": 50,
-      "track4": 0
+      "track3": 0,
+      "track4": 40,
+      "track5": 40
     },
-    "zh_summary": "利用AI技术自动发现和优化分布式系统的底层运行算法。",
-    "fit_reason": "分布式系统、算法优化及系统性能调优背景高度吻合。",
-    "risk_alert": "AI for Systems 前沿研究对强化学习与系统底层理论要求极高。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用AI技术为分布式系统自动发现和设计算法。",
+    "fit_reason": "高度契合AI系统与分布式计算背景。",
+    "risk_alert": "属于AI4Systems前沿交叉，算法理论难度大。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-4ecb5f6ac8": {
     "id": "dtu-4ecb5f6ac8",
     "matched_tracks": [
+      "track1",
       "track4"
     ],
     "scores": {
-      "track1": 40,
+      "track1": 60,
       "track2": 0,
       "track3": 0,
-      "track4": 70
+      "track4": 65,
+      "track5": 50
     },
-    "zh_summary": "研究AI赋能的全球物流服务产品架构与智能配置器设计。",
-    "fit_reason": "产品经理经历有助于对接工业界物流服务与产品架构设计。",
-    "risk_alert": "偏向工业工程与物流供应链领域，缺乏核心系统算法创新。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究支持全球物流服务架构与配置器的AI建模方法。",
+    "fit_reason": "契合数据驱动建模与AI系统应用背景。",
+    "risk_alert": "偏向工业工程与物流管理，CS技术深度可能不足。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-7700158cdc": {
     "id": "dtu-7700158cdc",
@@ -235,28 +257,32 @@
     ],
     "scores": {
       "track1": 0,
-      "track2": 70,
+      "track2": 80,
       "track3": 0,
-      "track4": 0
+      "track4": 50,
+      "track5": 0
     },
-    "zh_summary": "开发针对家畜MHC抗原呈递和抗原靶标预测的T细胞免疫信息学模型。",
-    "fit_reason": "具备医疗与生物信息学交叉科研经历，可切入免疫信息学建模。",
-    "risk_alert": "计算生物学与免疫学专业背景存在一定缺口。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展家畜MHC抗原呈递与抗原靶点预测的模型开发研究。",
+    "fit_reason": "契合计算生物与生医信息建模背景。",
+    "risk_alert": "免疫学与生物信息学 domain knowledge 要求高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-c5af9f0e6b": {
     "id": "aalto-c5af9f0e6b",
     "matched_tracks": [],
     "scores": {
-      "track1": 20,
+      "track1": 15,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究电力电子系统的异构集成封装与硬件技术。",
+    "zh_summary": "电力电子异构集成方向的博士研究员岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-59eded3993": {
     "id": "chalmers-59eded3993",
@@ -275,19 +301,21 @@
   "chalmers-74cb1969cf": {
     "id": "chalmers-74cb1969cf",
     "matched_tracks": [
-      "track1",
-      "track2"
+      "track4",
+      "track5"
     ],
     "scores": {
-      "track1": 70,
-      "track2": 75,
+      "track1": 40,
+      "track2": 50,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 60
     },
-    "zh_summary": "结合神经符号AI与机器学习方法进行前沿分子科学发现。",
-    "fit_reason": "兼具AI模型与医疗/生物交叉研究经历，契合WASP-WISE资助项目。",
-    "risk_alert": "神经符号AI与化学分子领域属于交叉前沿，软硬件系统属性弱。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究用于分子发现的神经符号学AI方法。",
+    "fit_reason": "契合AI核心算法与AI4Science计算建模背景。",
+    "risk_alert": "需要深厚的化学/分子领域知识储备。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-9132933800": {
     "id": "chalmers-9132933800",
@@ -308,28 +336,34 @@
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 30,
+      "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究转录过程的分子生物学机制及其调控网络。",
+    "zh_summary": "转录分子生物学方向的博士研究人员岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-b2d08395fe": {
     "id": "ntnu-b2d08395fe",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1"
+    ],
     "scores": {
-      "track1": 15,
+      "track1": 50,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 0,
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "研究分布式灵活性聚合以实现高效的配电网运营与调度。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究分布式价值叠加灵活性以实现高效配电网运行的博士候选人。",
+    "fit_reason": "涉及分布式系统与电力调度建模，与系统优化有一定交集",
+    "risk_alert": "强烈的电力系统与能源经济背景，非典型计算机 AI/系统方向",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-9640741963": {
     "id": "kth-9640741963",
@@ -366,18 +400,21 @@
   "kth-fc09d49846": {
     "id": "kth-fc09d49846",
     "matched_tracks": [
-      "track1"
+      "track1",
+      "track4"
     ],
     "scores": {
-      "track1": 65,
+      "track1": 70,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 60,
+      "track5": 50
     },
-    "zh_summary": "探索通过控制量子相位来实现学习机制的量子机器学习与量子神经网络。",
-    "fit_reason": "扎实的计算机与算法基础可切入新型计算架构。",
-    "risk_alert": "完全缺乏量子计算与量子力学背景知识。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究量子机器学习，开发基于量子相控的量子神经网络。",
+    "fit_reason": "契合前沿AI算法与计算模型研究背景。",
+    "risk_alert": "强依赖量子计算物理底子，纯CS背景存在理论缺口。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-61dd3bee95": {
     "id": "chalmers-61dd3bee95",
@@ -400,12 +437,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开发用于土壤研究的光学化学传感器与成像技术。",
+    "zh_summary": "土壤研究的光学化学传感器开发与成像博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-d4748ec164": {
     "id": "kth-d4748ec164",
@@ -426,19 +465,20 @@
   "kth-2ae9fe5411": {
     "id": "kth-2ae9fe5411",
     "matched_tracks": [
-      "track1",
-      "track3"
+      "track1"
     ],
     "scores": {
-      "track1": 65,
+      "track1": 90,
       "track2": 0,
-      "track3": 70,
-      "track4": 0
+      "track3": 0,
+      "track4": 40,
+      "track5": 60
     },
-    "zh_summary": "研究机器学习、优化、信息论与通信系统交叉领域的可扩展机器学习方法。",
-    "fit_reason": "EE 背景与分布式/优化方法契合，可对应 AI 系统或通信系统赛道。",
-    "risk_alert": "偏向深层理论优化与通信理论，软硬件协同或嵌入式系统经验相对偏少。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究机器学习、优化理论与通信系统交叉的可扩展机器学习方法。",
+    "fit_reason": "高度契合分布式系统、优化与高性能机器学习背景。",
+    "risk_alert": "需具备扎实的数学优化与信息论理论基础。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-6973d37fb4": {
     "id": "kth-6973d37fb4",
@@ -456,33 +496,41 @@
   },
   "kth-c03d604db1": {
     "id": "kth-c03d604db1",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1"
+    ],
     "scores": {
-      "track1": 50,
+      "track1": 85,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 50,
+      "track4": 0,
+      "track5": 50
     },
-    "zh_summary": "KTH 计算机科学与电气工程学院的机器学习方向博士生岗位。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究深度学习与计算机视觉，处理图像几何变换的影响。",
+    "fit_reason": "高度契合计算机视觉与深度学习算法背景。",
+    "risk_alert": "竞争激烈，对顶会发表记录有较高期待。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-8d60cd9859": {
     "id": "ntnu-8d60cd9859",
     "matched_tracks": [
-      "track3"
+      "track1",
+      "track2",
+      "track4"
     ],
     "scores": {
-      "track1": 0,
-      "track2": 0,
-      "track3": 60,
-      "track4": 0
+      "track1": 65,
+      "track2": 65,
+      "track3": 40,
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "研究用于文化遗产的多模态传感器数据融合技术。",
-    "fit_reason": "嵌入式与传感器处理背景对多模态传感器数据融合有一定支撑。",
-    "risk_alert": "文化遗产领域应用场景相对偏门，缺乏相关领域业务认知。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，专注于文化遗产领域的多模态传感器数据融合技术。",
+    "fit_reason": "契合多模态数据融合、传感器处理及计算建模背景",
+    "risk_alert": "研究领域限定于文物保护，缺乏大模型或高性能计算系统的纵深",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-652a293e0c": {
     "id": "lund-652a293e0c",
@@ -493,26 +541,30 @@
       "track1": 0,
       "track2": 65,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在应用神经影像组从事嗅觉系统与脑脊液循环相关的诊断放射学研究。",
-    "fit_reason": "具备医疗机器人与健康相关交叉背景，对医学影像分析有一定适应性。",
-    "risk_alert": "偏向临床医学与神经影像分析，缺乏医学图像处理的具体研究经历。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "放射诊断学领域的医学影像与数据分析博士生岗位。",
+    "fit_reason": "契合医学影像与生医工方向，可发挥计算机与数据分析基础。",
+    "risk_alert": "偏向临床医学与影像诊断，缺乏深度生物医学工程或AI建模的细节描述。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-1fc628d9b6": {
     "id": "uppsala-1fc628d9b6",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 25,
       "track3": 0,
-      "track4": 0
+      "track4": 10,
+      "track5": 0
     },
-    "zh_summary": "结合单细胞及空间转录组学研究三阴性乳腺癌的免疫疗法。",
+    "zh_summary": "结合单细胞及空间转录组学研究三阴性乳腺癌免疫疗法的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-bc03e7bb63": {
     "id": "uppsala-bc03e7bb63",
@@ -535,12 +587,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "研究氢能与工业脱碳路径的产业经济与技术管理。",
+    "zh_summary": "专注于氢能与工业脱碳路径的经济与技术管理博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "oulu-4378fd20a1": {
     "id": "oulu-4378fd20a1",
@@ -549,82 +603,103 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究泥炭地恢复的水文学与生物地球化学。",
+    "zh_summary": "泥炭地恢复水文与生物地球化学方向的博士研究人员。",
     "fit_reason": "",
-    "risk_agent": "",
-    "_model": "gemini-3.5-flash-lite"
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-d443b2e46d": {
     "id": "aalto-d443b2e46d",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 70,
+      "track5": 0
     },
-    "zh_summary": "研究气候变化对海上风电影响下级联能源系统风险路径。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究气候变化影响下海上风电系统能源风险级联路径的博士生岗位。",
+    "fit_reason": "契合复杂系统计算建模与仿真分析方向。",
+    "risk_alert": "偏向能源系统风险与气候影响评估，计算机系统底层结合较少。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-9e7f8ed720": {
     "id": "chalmers-9e7f8ed720",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 60,
       "track3": 0,
-      "track4": 0
+      "track4": 60,
+      "track5": 0
     },
-    "zh_summary": "多尺度研究mRNA递送系统的脂质纳米颗粒与细胞膜相互作用。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用细胞膜模型和小角散射实验研究mRNA递送与脂质纳米粒功能的博士生岗位。",
+    "fit_reason": "契合计算生物与生物物理建模方向。",
+    "risk_alert": "包含较多生物物理实验（如膜制备与散射实验），纯计算机背景需补齐实验技能。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-4cbfb82531": {
     "id": "chalmers-4cbfb82531",
     "matched_tracks": [],
     "scores": {
-      "track1": 0,
+      "track1": 20,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "密码学基础理论方向的博士生研究岗位。",
+    "zh_summary": "专注于密码学基础理论研究的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-07e6c288ff": {
     "id": "uppsala-07e6c288ff",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 70,
+      "track5": 0
     },
-    "zh_summary": "为先进第四代核能系统在海事应用中的核保障与防扩散开发方法和工具。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究先进第四代核能系统中的核保障与核材料衡算方法。",
+    "fit_reason": "契合复杂物理系统建模与计算方法背景。",
+    "risk_alert": "属于核工程与核物理领域，缺乏核专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-c3587ddf2d": {
     "id": "chalmers-c3587ddf2d",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "计算材料设计：碳氧基导电体的计算预测研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展碳氧基导电材料的计算材料设计与预测研究。",
+    "fit_reason": "契合计算科学与数据驱动建模背景。",
+    "risk_alert": "属于计算物理化学与材料设计，缺乏相关材料学背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-ddc17963e5": {
     "id": "chalmers-ddc17963e5",
@@ -633,26 +708,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 20
     },
-    "zh_summary": "聚焦多系统互动政治动态的创新与转型研究。",
+    "zh_summary": "研究多系统互动政治动态的创新与转型学博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-e87386e197": {
     "id": "helsinki-e87386e197",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 40,
       "track3": 0,
-      "track4": 0
+      "track4": 55,
+      "track5": 0
     },
-    "zh_summary": "食品材料科学方向的 MSCA 博士研究生网络项目。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "MSCA 博士网络食品材料科学方向的研究员岗位。",
+    "fit_reason": "可对接材料科学与过程仿真建模方向。",
+    "risk_alert": "属于食品材料科学领域，湿实验和物理化学特性占比较高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-65c990fcae": {
     "id": "helsinki-65c990fcae",
@@ -661,12 +742,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 10
     },
-    "zh_summary": "利用移民对社会影响与破坏稳定效应的 MSCA 博士研究项目。",
+    "zh_summary": "MSCA 博士研究员岗位，研究利用移民影响和破坏社会稳定。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-2dc5deb049": {
     "id": "helsinki-2dc5deb049",
@@ -675,12 +758,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "树木生理生态学方向的博士研究生研究岗位。",
+    "zh_summary": "树木生态生理学或生物地球化学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-b7bc20258f": {
     "id": "helsinki-b7bc20258f",
@@ -689,12 +774,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 30
     },
-    "zh_summary": "政治学方向的博士研究员，侧重定量与计算研究方法。",
+    "zh_summary": "侧重于定量与计算研究方法的政治学博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-0a22185a28": {
     "id": "helsinki-0a22185a28",
@@ -714,15 +801,18 @@
     "id": "helsinki-eb2dd3914c",
     "matched_tracks": [],
     "scores": {
+      "tag": 0,
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 10
     },
-    "zh_summary": "研究俄罗斯在推广非自由治理中角色的 MSCA 博士研究项目。",
+    "zh_summary": "MSCA 博士研究员岗位，研究俄罗斯在推动非自由主义治理中的角色。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-07efdd1254": {
     "id": "ntnu-07efdd1254",
@@ -773,70 +863,88 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "固氮蓝藻方向的微生物化学博士生。",
+    "zh_summary": "专注于固氮蓝藻微生物化学研究的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-bd11bdb44d": {
     "id": "lund-bd11bdb44d",
     "matched_tracks": [
+      "track1",
+      "track3",
+      "track5"
+    ],
+    "scores": {
+      "track1": 80,
+      "track2": 0,
+      "track3": 75,
+      "track4": 0,
+      "track5": 80
+    },
+    "zh_summary": "计算机科学系招收专注于具身/自主AI系统人机协同监测的博士生岗位。",
+    "fit_reason": "高度契合AI系统、自主系统监控及人机交互（HCI）方向，完美匹配CS背景。",
+    "risk_alert": "需关注人机协作与系统安全监控的具体研究方法学偏好。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-629a0bb090": {
+    "id": "lund-629a0bb090",
+    "matched_tracks": [
+      "track2",
       "track4"
     ],
     "scores": {
       "track1": 20,
-      "track2": 0,
-      "track3": 30,
-      "track4": 85
-    },
-    "zh_summary": "面向自主AI系统的以人为本监控与软件工程研究的博士生。",
-    "fit_reason": "契合软件工程与AI系统结合方向，硕士背景匹配。",
-    "risk_alert": "偏向软件工程验证与监控，需补充HCI相关背景。",
-    "_model": "gemini-3.5-flash-lite"
-  },
-  "lund-629a0bb090": {
-    "id": "lund-629a0bb090",
-    "matched_tracks": [],
-    "scores": {
-      "track1": 0,
-      "track2": 30,
+      "track2": 70,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "基于AI的从头蛋白质-半导体功能材料设计的博士后研究员。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "基于AI的从头设计蛋白质-半导体功能材料研究",
+    "fit_reason": "契合AI4Science及计算生物/蛋白质建模主线，具备相关AI与交叉背景",
+    "risk_alert": "涉及蛋白质材料设计，生物化学交叉较深，需关注是否包含湿实验环节",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-0ceb7320c1": {
     "id": "dtu-0ceb7320c1",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
-      "track2": 20,
+      "track1": 40,
+      "track2": 65,
       "track3": 0,
-      "track4": 0
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "结构生物学与绿色矿物X射线晶体学成像的博士生。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用先进X射线晶体学与电子衍射技术在原子分辨率下解析稀有矿物结构的结构生物学博士生岗位。",
+    "fit_reason": "可利用计算建模与数据处理能力参与数据分析。",
+    "risk_alert": "强依赖生物工程与大科学装置（如同步辐射光束线）实验，计算理论占比相对有限。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-94fcd213f8": {
     "id": "dtu-94fcd213f8",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 30,
+      "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "无细胞蛋白质合成与体外定向进化技术的博士生。",
+    "zh_summary": "开发无细胞蛋白质合成方法用于快速蛋白质原型设计与体外定向进化。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-d91f97cbcd": {
     "id": "chalmers-d91f97cbcd",
@@ -844,13 +952,15 @@
     "scores": {
       "track1": 0,
       "track2": 0,
-      "track3": 10,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "永磁体先进制造工艺的博士生。",
+    "zh_summary": "研究稀土永磁材料的先进制造、加工方法及微观结构影响。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-18ce92d84e": {
     "id": "lund-18ce92d84e",
@@ -859,12 +969,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "阿秒物理与超快激光技术方向的物理学博士生。",
+    "zh_summary": "物理系阿秒物理学方向的博士生研究岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-9a23adee4b": {
     "id": "uppsala-9a23adee4b",
@@ -873,12 +985,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "大分子化学与生物活性水凝胶方向的博士生。",
+    "zh_summary": "专注于高分子化学与生物活性水凝胶开发的博士生研究。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-5ee6d758ba": {
     "id": "uppsala-5ee6d758ba",
@@ -896,17 +1010,21 @@
   },
   "chalmers-6000a8bc72": {
     "id": "chalmers-6000a8bc72",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 10,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "多相流体力学方向的博士生。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "多相流数值模拟与计算流体力学方向的博士生岗位。",
+    "fit_reason": "契合科学计算与建模背景，可运用计算物理仿真能力。",
+    "risk_alert": "偏向传统流体力学与物理建模，深度学习结合度需进一步确认。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-836be61b5a": {
     "id": "ntnu-836be61b5a",
@@ -915,98 +1033,117 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "氧化物热裂解建模以实现3D打印铝粉回收的博士生。",
+    "zh_summary": "对3D打印中氧化物热裂解进行建模以实现铝粉回收利用的博士岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-b709f980d0": {
     "id": "dtu-b709f980d0",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 30,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "女性生殖暴露组、环境化学物与生殖健康研究的博士生。",
+    "zh_summary": "研究环境化学物对女性生殖功能与健康影响的暴露组学博士项目。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-7f5cfce0b8": {
     "id": "ntnu-7f5cfce0b8",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 40,
+      "track2": 10,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "中风康复心理学方向的博士生（Stipendiat）。",
+    "zh_summary": "心理学系关于中风后康复研究的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-0034d5842f": {
     "id": "dtu-0034d5842f",
     "matched_tracks": [
-      "track2"
+      "track2",
+      "track3"
     ],
     "scores": {
       "track1": 0,
-      "track2": 75,
-      "track3": 0,
-      "track4": 30
+      "track2": 60,
+      "track3": 55,
+      "track4": 0,
+      "track5": 40
     },
-    "zh_summary": "结合工程设计与急诊医学，重塑老年痴呆群体连续照护体系的博士生。",
-    "fit_reason": "契合医疗健康交叉场景，可运用产品设计或工程背景。",
-    "risk_alert": "高度交叉且涉及临床急诊，缺乏医疗一线实践经验。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "结合工程设计与急诊医学，重构老年及痴呆患者的连续照护与急诊救治。",
+    "fit_reason": "涉及医疗健康系统与工程设计，契合生医与智能系统背景",
+    "risk_alert": "偏向临床设计与医疗护理，缺乏核心 AI 算法或嵌入式研发",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-89e88e62e3": {
     "id": "uppsala-89e88e62e3",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "分子仿生学方向的化学博士生。",
+    "zh_summary": "专注于氢化酶等生物化学与生物物理学分子仿生学的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-a5728666bc": {
     "id": "aalto-a5728666bc",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
-      "track3": 20,
-      "track4": 0
+      "track3": 50,
+      "track4": 70,
+      "track5": 0
     },
-    "zh_summary": "海上风电与冬季航行船舶作业风险评估的博士研究人员。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展海上风电安装与极地航行船舶运营的风险评估研究。",
+    "fit_reason": "契合复杂系统建模与风险仿真计算背景。",
+    "risk_alert": "偏向海洋工程与极地航运，技术栈不够通用。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-a040de043e": {
     "id": "aalto-a040de043e",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 20,
+      "track1": 0,
       "track2": 0,
-      "track3": 20,
-      "track4": 0
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "面向未来海冰条件与海上风电能源系统风险的数值建模博士生。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用离散元仿真等数值模型研究北极海洋风能系统海冰载荷的博士生岗位。",
+    "fit_reason": "契合计算建模与数字孪生方向，可应用数值仿真技能。",
+    "risk_alert": "应用场景偏向海洋与北极工程，需具备一定的物理海洋和离散元仿真背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aarhus-18b55beb10": {
     "id": "aarhus-18b55beb10",
@@ -1029,12 +1166,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "电池固态电解质合成与加工工艺的博士生。",
+    "zh_summary": "固态电池固态电解质合成与加工工艺研究的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-636341b37c": {
     "id": "ntnu-636341b37c",
@@ -1059,13 +1198,15 @@
     "scores": {
       "track1": 0,
       "track2": 0,
-      "track3": 20,
-      "track4": 0
+      "track3": 0,
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "紧凑型蒸汽循环热循环方向的博士候选人。",
+    "zh_summary": "紧凑型蒸汽循环热循环研究方向的博士候选人岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-86aba7e6bf": {
     "id": "chalmers-86aba7e6bf",
@@ -1074,26 +1215,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "自组装光学微腔方向的博士生。",
+    "zh_summary": "自组装光学微腔研究任务的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-3dfac64b12": {
     "id": "dtu-3dfac64b12",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 40,
+      "track2": 20,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "食品与饮食绝对可持续性评估中的人类健康营养影响建模博士生。",
+    "zh_summary": "评估传统与新型食品及膳食的健康营养影响与绝对可持续性建模。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-21bb681843": {
     "id": "dtu-21bb681843",
@@ -1102,26 +1247,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开发针对地下水资源中PFAS污染场地的调查与修复技术解决方案。",
+    "zh_summary": "受PFAS污染场地的现场调查、实验室实验与修复技术研发博士奖学金。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-88eccf91fa": {
     "id": "lund-88eccf91fa",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 35,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展脑肿瘤及肿瘤播散的实验与转化医学研究。",
+    "zh_summary": "脑肿瘤及肿瘤播散转化医学与实验研究的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-7153d3dca8": {
     "id": "lund-7153d3dca8",
@@ -1129,13 +1278,15 @@
     "scores": {
       "track1": 0,
       "track2": 0,
-      "track3": 10,
-      "track4": 0
+      "track3": 45,
+      "track4": 0,
+      "track5": 30
     },
-    "zh_summary": "研究共享空间中行车安全及行人与骑行者的交互行为。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "专注于共享空间中行人和骑行者交互的交通安全博士生岗位。",
+    "fit_reason": "涉及自主系统与人类行为交互，与智能交通和交互有一定关联",
+    "risk_alert": "偏向交通规划与政策研究，缺乏机器人算法或具体系的 AI 研发",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-19943de681": {
     "id": "lund-19943de681",
@@ -1144,12 +1295,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展理论哲学领域的博士生学术研究。",
+    "zh_summary": "理论哲学方向的博士生研究岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-04448fce4d": {
     "id": "lund-04448fce4d",
@@ -1158,12 +1311,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展电影研究方向的博士学术研究。",
+    "zh_summary": "电影研究方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-4ef6ba2ad5": {
     "id": "lund-4ef6ba2ad5",
@@ -1172,12 +1327,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展斯堪的纳维亚语言学方向的博士学术研究。",
+    "zh_summary": "斯堪的纳维亚语言方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-ffaf85cc6f": {
     "id": "lund-ffaf85cc6f",
@@ -1186,12 +1343,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展法语或意大利语语言教学法与语言学方向的博士研究。",
+    "zh_summary": "法语语言教学法、语言学或意大利语语言学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-7ec0fed400": {
     "id": "lund-7ec0fed400",
@@ -1200,12 +1359,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展英语语言学方向的博士学术研究。",
+    "zh_summary": "英语语言与语言学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-cd447adbef": {
     "id": "lund-cd447adbef",
@@ -1214,12 +1375,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展闪米特语族语言学方向的博士学术研究。",
+    "zh_summary": "闪米特语言学博士生岗位，研究古代或现代闪米特语族相关语言与文学。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-27e78d745d": {
     "id": "lund-27e78d745d",
@@ -1228,12 +1391,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展普通语言学、语音学、日语或认知符号学方向的博士研究。",
+    "zh_summary": "普通语言学、语音学、日语、认知符号学或修辞学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-5f3d418ddc": {
     "id": "lund-5f3d418ddc",
@@ -1242,12 +1407,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展系统神学或多元社会政治神学方向的博士研究。",
+    "zh_summary": "系统神学或全球基督教与宗教间关系博士岗位，聚焦多元社会的政治神学。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-a9908f7c2d": {
     "id": "lund-a9908f7c2d",
@@ -1256,12 +1423,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展信息学与图书馆情报相关方向的博士研究。",
+    "zh_summary": "信息学（Information Studies）方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-8fd7a3d458": {
     "id": "lund-8fd7a3d458",
@@ -1270,12 +1439,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展书籍史方向的博士学术研究。",
+    "zh_summary": "书籍史（Book History）方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-17a0ff1754": {
     "id": "lund-17a0ff1754",
@@ -1284,12 +1455,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展民族学方向的博士学术研究。",
+    "zh_summary": "民族学（Ethnology）方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-5ba4353c29": {
     "id": "lund-5ba4353c29",
@@ -1298,12 +1471,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展历史考古学方向的博士学术研究。",
+    "zh_summary": "历史考古学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-7dc7308549": {
     "id": "lund-7dc7308549",
@@ -1312,26 +1487,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展聚焦韩国或日本研究的东西亚区域研究博士项目。",
+    "zh_summary": "东亚与东南亚研究博士生岗位，专门研究韩国和/或日本。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-bdbd47e721": {
     "id": "lund-bdbd47e721",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 30,
       "track3": 0,
-      "track4": 30
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在 IRIS 项目框架下开展认知科学方向的博士研究。",
-    "fit_reason": "背景涉及人机交互相关领域可作泛认知参考",
-    "risk_alert": "偏向纯认知科学与心理学，缺乏强计算系统支撑",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "IRIS项目框架下的认知科学博士生岗位。",
+    "fit_reason": "申请人具有计算机背景，可尝试认知科学中的计算建模方向。",
+    "risk_alert": "偏向心理学与哲学范畴，缺乏认知科学核心理论背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-f634247f57": {
     "id": "lund-f634247f57",
@@ -1340,12 +1519,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展历史学方向的博士学术研究。",
+    "zh_summary": "历史学方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-5879e122fe": {
     "id": "lund-5879e122fe",
@@ -1354,12 +1535,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展教会历史方向的博士学术研究。",
+    "zh_summary": "教会史方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-6ab9f4fb5f": {
     "id": "lund-6ab9f4fb5f",
@@ -1368,12 +1551,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展教育科学与科学教育专业方向的博士研究。",
+    "zh_summary": "教育科学博士生岗位，专注于科学教育（Science Education）。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-90ad8bc630": {
     "id": "dtu-90ad8bc630",
@@ -1382,54 +1567,67 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开发用于未来太阳能电池的新型薄膜Zintl磷化物半导体材料。",
+    "zh_summary": "太阳能薄膜Zintl磷化物材料研发的博士奖学金项目。",
     "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "risk_alert": "属于材料物理与化学湿实验范畴，与背景不符。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-d515a5f419": {
     "id": "dtu-d515a5f419",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 35,
-      "track2": 30,
+      "track1": 40,
+      "track2": 50,
       "track3": 0,
-      "track4": 0
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "构建连接营养、饮食质量与环境影响的食品数据科学与FAIR数据库。",
-    "fit_reason": "具备数据处理背景，可尝试食品系统中的数据科学应用",
-    "risk_alert": "高度垂直于生物/食品领域，缺乏营养学与湿实验背景",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "构建健康和可持续微生物食品与食物系统数据库的数据科学博士项目。",
+    "fit_reason": "具备计算机与数据处理能力，可切入食品系统数据科学与建模。",
+    "risk_alert": "高度交叉于食品科学与营养学，缺乏生化或营养专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-125f4c65b4": {
     "id": "lund-125f4c65b4",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 20,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展生物化学、分子生物物理学与结构生物学方向的博士研究。",
+    "zh_summary": "生物化学方向的博士生岗位，研究方向涵盖分子生物物理与结构生物学。",
     "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "risk_alert": "属于典型的纯生物化学湿实验，违反边界条件。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-3137ed2a39": {
     "id": "lund-3137ed2a39",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 65,
       "track2": 0,
-      "track3": 65,
-      "track4": 0
+      "track3": 75,
+      "track4": 50,
+      "track5": 0
     },
-    "zh_summary": "研究面向飞行器的工业电工学与混合动力推进系统控制。",
-    "fit_reason": "嵌入式系统及硬件底层经验可切入电动飞行器控制与驱动",
-    "risk_alert": "偏向电力电子与电机驱动，缺乏传统控制工程与航空动力背景",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "工业电网与航空混合动力驱动系统方向的电气工程博士生岗位。",
+    "fit_reason": "契合嵌入式系统及软硬件协同控制，可衔接电力系统动力学建模。",
+    "risk_alert": "侧重电力电子与航空硬件，嵌入式底层驱动与控制算法有一定跨度。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-ea318968d3": {
     "id": "lund-ea318968d3",
@@ -1438,56 +1636,65 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "隆德大学常规博士生职位招募。",
+    "zh_summary": "隆德大学通用博士生招募岗位。",
     "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "risk_alert": "未明确具体研究方向，需进一步确认课题。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-f46194ec7f": {
     "id": "chalmers-f46194ec7f",
     "matched_tracks": [
-      "track2"
+      "track2",
+      "track4"
     ],
     "scores": {
       "track1": 0,
-      "track2": 85,
+      "track2": 65,
       "track3": 0,
-      "track4": 0
+      "track4": 60,
+      "track5": 0
     },
-    "zh_summary": "分析生物医学与营养学数据，建立饮食特征对血糖变异及心脏代谢健康影响的模型。",
-    "fit_reason": "具备医疗健康与数据分析交叉背景，契合生物医学数据建模方向。",
-    "risk_alert": "偏向临床营养与生物统计学，缺乏直接的湿实验或大规模人群队列研究经验。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "分析生物医学与营养数据并建立血糖变异性个性化模型的博士生岗位。",
+    "fit_reason": "契合医疗健康数据分析与建模方向，可应用数据科学背景。",
+    "risk_alert": "偏向营养学与临床队列研究，需补充一定的生物医学领域知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-b06429e09b": {
     "id": "dtu-b06429e09b",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 35,
       "track3": 0,
-      "track4": 0
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "研究即食冷藏食品中的保护性菌群，以提升食品安全并建立预测性建模。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "即食食品中保护性培养物的生物保存与预测建模博士项目。",
+    "fit_reason": "包含预测建模方向，可应用计算建模技能。",
+    "risk_alert": "本质为食品微生物学与生物保藏研究，湿实验比重大。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-92a890d416": {
     "id": "uppsala-92a890d416",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 40,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在妇女和儿童健康系开展医学心理学领域的博士研究工作。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "医学心理学领域的博士生岗位，研究妇女与儿童健康相关心理学。",
+    "fit_reason": "若涉及数字医疗心理干预评估，可利用数据分析背景。",
+    "risk_alert": "属于纯临床医学与心理学范畴，缺乏医学/心理专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-e6673aaa72": {
     "id": "uppsala-e6673aaa72",
@@ -1496,56 +1703,69 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "专注于无阳极钠离子电池化学特性的博士研究项目。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "化学系无阳极钠离子电池方向的博士生岗位。",
+    "fit_reason": "若涉及电池电化学仿真与建模，可应用计算背景。",
+    "risk_alert": "属于电化学与材料合成湿实验，违反边界条件。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-0cdd8e1001": {
     "id": "kth-0cdd8e1001",
     "matched_tracks": [
-      "track2"
+      "track2",
+      "track4"
     ],
     "scores": {
-      "track1": 0,
-      "track2": 88,
+      "track1": 40,
+      "track2": 75,
       "track3": 0,
-      "track4": 0
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "结合空间蛋白质组学与人工智能，通过光学池化筛选研究基因突变引起的信号传导。",
-    "fit_reason": "有医疗机器人与AI交叉论文经历，契合AI与生物医学图像/组学交叉方向。",
-    "risk_alert": "侧重生物工程与空间蛋白质组学，可能需要补充细胞生物学相关背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "结合空间蛋白质组学、基因工程、先进显微镜与人工智能的生物技术博士生岗位。",
+    "fit_reason": "完美契合 AI × 生医工交叉方向，可发挥医疗 AI 与影像/计算背景。",
+    "risk_alert": "需处理生物多组学数据与实验成像，生物学背景相对薄弱。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-23bdecc5e4": {
     "id": "kth-23bdecc5e4",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 40,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 40,
+      "track4": 70,
+      "track5": 40
     },
-    "zh_summary": "开发并应用基于人工智能的方法进行可持续空间规划与气候中和城市建设。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用人工智能方法进行可持续空间规划与气候中和城市研究的博士生岗位。",
+    "fit_reason": "契合城市大数据分析、机器学习及计算建模方向。",
+    "risk_alert": "偏向环境工程与城市规划领域，缺乏环境科学专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-4a5d40bb73": {
     "id": "kth-4a5d40bb73",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 45,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 40,
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "利用人工智能技术处理洪水、热浪等复合气候风险的大规模数据集。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用人工智能和大数据集研究复合气候风险与适应的博士生岗位（CASCADES项目）。",
+    "fit_reason": "高度契合大规模数据处理与 AI 空间/时序建模能力。",
+    "risk_alert": "核心领域为气候科学与环境工程，对气象灾害机理要求较高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-391fa46229": {
     "id": "kth-391fa46229",
@@ -1554,12 +1774,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "在应用核物理与探测器物理领域开展辐射安全应急准备相关的博士研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "应用核物理与探测器物理方向的博士生岗位。",
+    "fit_reason": "若涉及探测器信号采集与嵌入式读出，可利用EE背景。",
+    "risk_alert": "属于纯核物理与辐射探测实验，与主线 AI/系统差距过大。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-954358516a": {
     "id": "lund-954358516a",
@@ -1568,12 +1790,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在化学系分析与合成中心开展有机金属化学方向的博士研究。",
+    "zh_summary": "有机金属化学方向的博士生职位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-07a17468a1": {
     "id": "lund-07a17468a1",
@@ -1582,12 +1806,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在生物系功能生态学分部从事鼠海豚生态学研究。",
+    "zh_summary": "生物学方向博士生，研究港湾鼠海豚生态学",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-27dee2cd13": {
     "id": "lund-27dee2cd13",
@@ -1596,26 +1822,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究产品政策与循环经济转型路径的博士生岗位。",
+    "zh_summary": "循环经济与产品政策方向的博士研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-ae96c4ad42": {
     "id": "kth-ae96c4ad42",
     "matched_tracks": [],
     "scores": {
-      "track1": 0,
+      "track1": 15,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "在代数几何与神经网络理论的交叉领域开展全职博士研究。",
+    "zh_summary": "代数几何与神经网络理论交叉领域的博士研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-78344a09f5": {
     "id": "kth-78344a09f5",
@@ -1624,12 +1854,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在瑞典火药能力中心推进硝化纤维素的加工与表征研究。",
+    "zh_summary": "硝化纤维素加工与表征方向的化工博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-82895d5b74": {
     "id": "kth-82895d5b74",
@@ -1638,12 +1870,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究将低工程木材应用于建筑结构的连接技术及欧盟相关项目。",
+    "zh_summary": "木结构连接技术方向的建筑材料学博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-db6b87e3a9": {
     "id": "kth-db6b87e3a9",
@@ -1651,15 +1885,17 @@
       "track1"
     ],
     "scores": {
-      "track1": 92,
+      "track1": 85,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "为容错量子计算机开发经典纠错解码算法，并在 GPU 和高性能硬件上实现高效加速。",
-    "fit_reason": "有嵌入式系统底层开发与高性能硬件驱动经验，契合GPU/硬件加速系统方向。",
-    "risk_alert": "偏向量子计算与纠错理论，缺乏量子信息领域的专业学术背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究量子纠错解码算法及在GPU等硬件上的高性能实现",
+    "fit_reason": "契合高性能计算与GPU加速背景，可无缝切入加速器与系统实现。",
+    "risk_alert": "量子物理领域背景知识需要额外补充。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-393208f5fc": {
     "id": "lund-393208f5fc",
@@ -1668,12 +1904,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在理学院数学中心数学系从事代数方向的博士研究。",
+    "zh_summary": "数学系代数方向的博士生职位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-8574d953dd": {
     "id": "uppsala-8574d953dd",
@@ -1682,46 +1920,53 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在教育系开展教育社会学领域的全职博士研究工作。",
+    "zh_summary": "教育社会学方向的两个博士生职位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-f22c9df7df": {
     "id": "dtu-f22c9df7df",
     "matched_tracks": [
       "track2",
-      "track3"
+      "track4"
     ],
     "scores": {
-      "track1": 0,
-      "track2": 80,
-      "track3": 75,
-      "track4": 0
+      "track1": 40,
+      "track2": 75,
+      "track3": 30,
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "开发光场显微镜技术，用于水柱中浮游动物等微生物的3D水下成像与重建。",
-    "fit_reason": "有机器人视觉与嵌入式系统经验，契合光学成像系统与水下目标感知方向。",
-    "risk_alert": "强光学与显微成像背景要求，与纯软硬件背景存在一定跨度。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开发光场显微镜技术用于水下浮游生物的三维重建与成像",
+    "fit_reason": "契合图像处理与计算成像背景，切入海洋生医与计算光学仿真。",
+    "risk_alert": "偏向水下光学实验与显微成像装置联调，CS背景需熟悉光学原理。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-19ae68ec33": {
     "id": "chalmers-19ae68ec33",
     "matched_tracks": [
       "track1",
-      "track3"
+      "track3",
+      "track4"
     ],
     "scores": {
-      "track1": 82,
+      "track1": 70,
       "track2": 0,
-      "track3": 85,
-      "track4": 0
+      "track3": 75,
+      "track4": 70,
+      "track5": 0
     },
-    "zh_summary": "在查尔姆斯理工大学开展车辆能量估计相关的博士研究项目。",
-    "fit_reason": "具备华为嵌入式Linux及系统驱动开发经验，契合车载嵌入式系统与感知方向。",
-    "risk_alert": "侧重车辆动力学与能量建模，缺少汽车工程及控制理论的系统课程。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "专注于车辆能耗估计、数据驱动建模与代码实现的交通系统博士生岗位。",
+    "fit_reason": "契合嵌入式系统、车辆数据分析及控制建模背景。",
+    "risk_alert": "应用场景聚焦汽车交通领域，需适应车辆动力学相关的物理建模。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-a9a40e8d22": {
     "id": "kth-a9a40e8d22",
@@ -1730,12 +1975,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "作为玛丽居里博士网络成员，在纤维与高分子科学领域开展多学科合作研究。",
+    "zh_summary": "纤维与聚合物科学方向的MSCA博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-8cce5d3f38": {
     "id": "ntnu-8cce5d3f38",
@@ -1744,12 +1991,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在特隆赫姆美术学院数字环境方向开展艺术研究类的博士项目。",
+    "zh_summary": "数字环境艺术研究方向的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-f21a71f61f": {
     "id": "ntnu-f21a71f61f",
@@ -1758,26 +2007,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "研究氢火焰中受控湍流与声学相互作用机制的能源与过程工程博士项目。",
+    "zh_summary": "氢火焰中受控湍流与声学相互作用研究的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-21f0abccd9": {
     "id": "ntnu-21f0abccd9",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 30,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "采用直接数值模拟方法研究氢预混火焰中的燃烧噪声。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "氢预混火焰燃烧噪声直接数值模拟（DNS）的博士生",
+    "fit_reason": "契合大规模并行科学计算与流体仿真建模背景。",
+    "risk_alert": "燃烧学物理机理复杂，缺乏相关流体力学专业基础。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-ca70ade71e": {
     "id": "dtu-ca70ade71e",
@@ -1786,12 +2041,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "构建具有双重扭曲界面的氧化物膜，并研究其独立作用或集体新奇物理现象。",
+    "zh_summary": "扭曲氧化物薄膜与突发界面耦合研究的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-a7e0271d92": {
     "id": "uppsala-a7e0271d92",
@@ -1800,12 +2057,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "在Ångström实验室化学系从事基于磷的光敏开关类博士研究。",
+    "zh_summary": "磷基光开关与分子机器研究的化学博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-e8e21a404c": {
     "id": "ntnu-e8e21a404c",
@@ -1814,26 +2073,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "研究整合性全球变化生物学问题，侧重生态与环境变化。",
+    "zh_summary": "综合全球变化生物学方向的博士研究生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-6e1192bac4": {
     "id": "chalmers-6e1192bac4",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 0
     },
     "zh_summary": "开展磁性材料与表面的计算物理学研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "fit_reason": "契合科学计算与数值模拟背景。",
+    "risk_alert": "偏向凝聚态物理与材料计算，非主流计算机软硬件系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-186cdd4cf1": {
     "id": "ntnu-186cdd4cf1",
@@ -1842,12 +2107,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "研究实验微流控与浮选技术，偏向化学工程与自然科学。",
+    "zh_summary": "实验微流控与浮选技术方向的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-e4a9db15d9": {
     "id": "ntnu-e4a9db15d9",
@@ -1856,12 +2123,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究微生物群落的基因转移机制。",
+    "zh_summary": "微生物组基因转移方向的生物技术博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-448a2b55e5": {
     "id": "lund-448a2b55e5",
@@ -1870,12 +2139,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "开展可持续发展科学领域的社科研究。",
+    "zh_summary": "社会科学学部可持续发展科学方向的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-627535ceb2": {
     "id": "ntnu-627535ceb2",
@@ -1884,54 +2155,62 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究地理学方向，重点关注盐沼中的碳储存。",
+    "zh_summary": "专注于盐沼碳储存的地理学博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-28ee196acd": {
     "id": "ntnu-28ee196acd",
     "matched_tracks": [],
     "scores": {
-      "track1": 0,
-      "track2": 15,
-      "track3": 20,
-      "track4": 0
+      "track1": 20,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 20
     },
-    "zh_summary": "研究电力平衡市场设计对运营成本与市场价格的影响。",
+    "zh_summary": "电力市场设计对运行成本与市场价格影响研究的博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-ef3e3a248e": {
     "id": "ntnu-ef3e3a248e",
     "matched_tracks": [],
     "scores": {
-      "track1": 0,
+      "track1": 15,
       "track2": 0,
-      "track3": 25,
-      "track4": 0
+      "track3": 10,
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "研究并网变流器与电机的阻抗建模与控制。",
+    "zh_summary": "基于阻抗建模与控制的电网接入转换器与电机研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-ce088789ac": {
     "id": "ntnu-ce088789ac",
     "matched_tracks": [],
     "scores": {
-      "track1": 0,
+      "track1": 15,
       "track2": 0,
-      "track3": 30,
-      "track4": 0
+      "track3": 10,
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "研究电力系统状态估计与控制算法。",
+    "zh_summary": "电力系统状态估计与建模研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-72e5f6cbac": {
     "id": "kth-72e5f6cbac",
@@ -1954,12 +2233,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 25,
+      "track5": 0
     },
-    "zh_summary": "研究木星卫星木卫三的大气层和极光现象的空间物理学。",
+    "zh_summary": "木星卫星木卫三的大气层与极光空间物理研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-339be830dc": {
     "id": "kth-339be830dc",
@@ -1968,54 +2249,68 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "研究核反应堆结构材料的断裂行为与固体力学。",
+    "zh_summary": "核反应堆结构材料断裂行为的固体力学与微观结构研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-0b71bd30b5": {
     "id": "kth-0b71bd30b5",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 80,
+      "track5": 0
+    },
+    "zh_summary": "开发求解复杂时变域随机偏微分方程的新型有限元方法。",
+    "fit_reason": "契合高级科学计算与数值算法背景。",
+    "risk_alert": "偏应用数学与数值分析理论，工程落地属性较弱。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "kth-d76e55b9aa": {
+    "id": "kth-d76e55b9aa",
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 15,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "开发和分析求解随机偏微分方程的新型有限元方法。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
-  },
-  "kth-d76e55b9aa": {
-    "id": "kth-d76e55b9aa",
-    "matched_tracks": [],
-    "scores": {
-      "track1": 20,
-      "track2": 0,
-      "track3": 15,
-      "track4": 0
-    },
-    "zh_summary": "结合实验、模拟与AI数据驱动方法研究流体中纳米颗粒行为。",
-    "fit_reason": "具备CS背景及算法基础，可切入AI与流体力学交叉模拟。",
-    "risk_alert": "缺乏物理流体力学专业领域深度背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "结合实验与数据驱动AI方法的流体力学与纳米粒子组装研究",
+    "fit_reason": "背景包含计算建模与AI，可切入流体力学中的数据驱动仿真与AI4Science方向",
+    "risk_alert": "偏向传统流体力学与物理实验，计算流体力学与传统CS/EE主线有一定差距",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-3438acca19": {
     "id": "kth-3438acca19",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track3"
+    ],
     "scores": {
-      "track1": 10,
+      "track1": 40,
       "track2": 0,
-      "track3": 35,
-      "track4": 0
+      "track3": 75,
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "研究弹性动态系统的控制理论及数学建模。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究面向具韧性动态系统的控制理论与建模方法。",
+    "fit_reason": "契合控制理论与动态系统建模背景。",
+    "risk_alert": "偏重强数学推导的控制理论，算法实现较少。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-88da015476": {
     "id": "kth-88da015476",
@@ -2024,12 +2319,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "研究聚变等离子体物理与核工程技术。",
+    "zh_summary": "核聚变等离子体物理与面向等离子体组件损伤研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-aa654a4a2c": {
     "id": "chalmers-aa654a4a2c",
@@ -2038,12 +2335,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 25,
+      "track5": 0
     },
-    "zh_summary": "物理与天文系招收多名博士生。",
+    "zh_summary": "物理与天文学系招收多名博士生的综合招聘项目。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-75b1f464f0": {
     "id": "chalmers-75b1f464f0",
@@ -2052,26 +2351,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "开展演化恒星相关的天体物理学研究。",
+    "zh_summary": "演化恒星与红超巨星质量损失的天体物理观测研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-ff48315ece": {
     "id": "kth-ff48315ece",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 15,
+      "track1": 0,
       "track2": 0,
-      "track3": 15,
-      "track4": 0
+      "track3": 0,
+      "track4": 80,
+      "track5": 0
     },
-    "zh_summary": "多相系统计算流体力学与数值方法研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展多相系统计算流体力学（CFD）的数值方法与编程研究。",
+    "fit_reason": "契合高性能计算与数值模拟编程背景。",
+    "risk_alert": "极度偏向流体力学专业，非AI或通用嵌入式系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-c8c8745dc4": {
     "id": "kth-c8c8745dc4",
@@ -2080,12 +2385,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "数学系招收非线性偏微分方程方向博士生。",
+    "zh_summary": "非线性偏微分方程与变分法等数学理论研究",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-d0a7532558": {
     "id": "uppsala-d0a7532558",
@@ -2094,57 +2401,69 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 20,
+      "track5": 0
     },
-    "zh_summary": "固态电池电极-电解质界面的原位气体分析研究。",
+    "zh_summary": "固态电池电极-电解质界面副反应与气体演化的原位气相分析",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-4a51ee5a7e": {
     "id": "aalto-4a51ee5a7e",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 60,
+      "track5": 0
     },
-    "zh_summary": "研究低维量子材料中的电子相互作用与集体相。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究低维量子材料中电子相互作用与集体相的理论物理博士生岗位。",
+    "fit_reason": "可运用计算物理与建模背景。",
+    "risk_alert": "属于凝聚态物理理论方向，与AI/系统主线存在一定偏离。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-db0783f87b": {
     "id": "kth-db0783f87b",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 15,
+      "track1": 20,
       "track2": 0,
       "track3": 20,
-      "track4": 0
+      "track4": 55,
+      "track5": 0
     },
-    "zh_summary": "利用数字焊缝检测技术提升航空航天结构可靠性。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "基于数字焊缝检测技术的航空航天结构件精度与可靠性研究",
+    "fit_reason": "涉及数字孪生与工程结构检测建模，可对接科学计算与系统可靠性评估",
+    "risk_alert": "偏向传统固体力学与工程检测，缺乏核心AI算法与软件系统设计",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-666f10f528": {
     "id": "ntnu-666f10f528",
     "matched_tracks": [
       "track1",
-      "track4"
+      "track5"
     ],
     "scores": {
       "track1": 65,
       "track2": 0,
       "track3": 30,
-      "track4": 60
+      "track4": 30,
+      "track5": 65
     },
-    "zh_summary": "研究AI使能系统的可靠性科学、安全与验证。",
-    "fit_reason": "AI系统背景契合AI使能系统的可靠性与安全性评估方向。",
-    "risk_alert": "偏向机械与工业工程系，偏重可靠性理论而非纯系统加速。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "面向AI赋能系统的可靠性科学与工程研究",
+    "fit_reason": "直接切入AI系统的可靠性与可信AI赛道，匹配软件系统及系统工程背景",
+    "risk_alert": "偏向工业工程与系统可靠性理论，计算机系统底层的技术深度可能不足",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-6ad413a5dc": {
     "id": "kth-6ad413a5dc",
@@ -2152,15 +2471,17 @@
       "track2"
     ],
     "scores": {
-      "track1": 15,
-      "track2": 60,
+      "track1": 20,
+      "track2": 65,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "开发光学和生物物理方法在纳米尺度定量观察活细胞内蛋白质动态。",
-    "fit_reason": "具备医疗机器人/生物医学交叉背景，可切入纳米级细胞成像计算。",
-    "risk_alert": "侧重生物物理光学实验方法，纯CS/EE背景缺乏光学实验手艺。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "用于活细胞内蛋白质动态纳米级定量成像的生物物理光学方法研究",
+    "fit_reason": "涉及生物影像处理与定量计算，可切入医学影像与生医计算分析方向",
+    "risk_alert": "重度依赖活细胞光学实验与生物物理方法，纯计算空间受限",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-0e54d16ac6": {
     "id": "lund-0e54d16ac6",
@@ -2169,40 +2490,49 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "民事诉讼法方向博士生岗位",
+    "zh_summary": "民事诉讼法方向法学博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-438e68dbfb": {
     "id": "uppsala-438e68dbfb",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "生物化学方向博士生研究岗位",
+    "zh_summary": "生物化学领域的博士生研究与教学岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-411c27f6f1": {
     "id": "lund-411c27f6f1",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1",
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 50,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 20,
+      "track4": 65,
+      "track5": 0
     },
-    "zh_summary": "电池电极制造的X射线成像与数据分析博士后岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "电池电极制造过程中的X射线成像与数据分析博士后研究",
+    "fit_reason": "契合大规模数据分析、科学计算与算法建模背景",
+    "risk_alert": "高度绑定同步辐射实验设施与材料物理领域，偏向物理学系",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-da75a24d4e": {
     "id": "dtu-da75a24d4e",
@@ -2221,32 +2551,40 @@
   "kth-82981ee8bf": {
     "id": "kth-82981ee8bf",
     "matched_tracks": [
-      "track4"
+      "track1",
+      "track5"
     ],
     "scores": {
-      "track1": 50,
+      "track1": 75,
       "track2": 0,
       "track3": 0,
-      "track4": 75
+      "track4": 0,
+      "track5": 80
     },
-    "zh_summary": "可验证AI生成计算系统的博士生项目",
-    "fit_reason": "硕士CS背景及LLM相关经验契合AI代码生成与可验证性研究",
-    "risk_alert": "缺乏形式化验证或底层程序分析的直接研究经历",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "面向可验证的AI生成计算系统与代码安全可靠性研究",
+    "fit_reason": "高度契合AI系统、软件工程以及LLM代码生成验证赛道，完美匹配主线",
+    "risk_alert": "偏向程序设计语言理论与形式化验证，对理论计算机基础要求极高",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-671cff6048": {
     "id": "kth-671cff6048",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
     "scores": {
-      "track1": 20,
+      "track1": 55,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 60,
+      "track4": 40,
+      "track5": 30
     },
-    "zh_summary": "建筑自动化与可再生能源控制方向博士生",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "正能量建筑与社区的智能建筑自动化和可再生能源控制研究",
+    "fit_reason": "契合CPS信息物理系统与控制算法背景，可对接边缘智能与物联网系统",
+    "risk_alert": "属于建筑与土木工程学院，偏向暖通空调与能源管理控制系统",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-f4284d286a": {
     "id": "lund-f4284d286a",
@@ -2255,40 +2593,48 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "经济学系博士生项目",
+    "zh_summary": "经济学（Economics）博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-7cd2443dcc": {
     "id": "lund-7cd2443dcc",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "化学系各学科方向博士生研究岗位",
+    "zh_summary": "化学全学科领域的科学研究与教育博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-52b7f897ad": {
     "id": "lund-52b7f897ad",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track2"
+    ],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 55,
       "track3": 0,
-      "track4": 0
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "分子生物物理学方向博士生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "分子生物物理学、结构生物学与生物化学的分子科学研究",
+    "fit_reason": "可对接计算生物与蛋白质建模方向，但偏向生物物理结构分析",
+    "risk_alert": "属于纯分子生物学与生物物理范畴，湿实验与生化背景要求较多",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-2d61f339ae": {
     "id": "dtu-2d61f339ae",
@@ -2311,12 +2657,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "经济学系博士生研究岗位",
+    "zh_summary": "乌普萨拉大学经济学系博士生岗位，主要从事经济学领域的研究与学习。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-2327837203": {
     "id": "uppsala-2327837203",
@@ -2325,12 +2673,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "有机化学及定制流动化学平台开发博士生项目",
+    "zh_summary": "乌普萨拉大学化学系博士生岗位，研究方向为有机化学与定制流动化学平台开发。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-2a1d1c5784": {
     "id": "uppsala-2a1d1c5784",
@@ -2339,26 +2689,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "室内气候与建筑群气候适应博士生项目",
+    "zh_summary": "乌普萨拉大学民用与工业工程系博士生，研究建筑室内气候与气候适应防过热风险。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-f24620bd6d": {
     "id": "dtu-f24620bd6d",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 40,
+      "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "大规模并行原子尺度模拟博士项目",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "通过大规模并行原子级仿真研究金属晶体缺陷与材料韧性。",
+    "fit_reason": "契合高性能计算（HPC）与大规模并行仿真背景。",
+    "risk_alert": "物理与材料科学属性极强，缺乏凝聚态物理基础。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-f90fbc7b14": {
     "id": "uppsala-f90fbc7b14",
@@ -2367,12 +2723,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "植物进化方向博士生岗位",
+    "zh_summary": "乌普萨拉大学生态与遗传学系博士生，研究传粉花卉的趋同演化现象。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-e540b290ce": {
     "id": "uppsala-e540b290ce",
@@ -2381,12 +2739,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "植物人口学与生活史研究博士生岗位",
+    "zh_summary": "乌普萨拉大学生态与遗传学系博士生，研究植物生命史与种群动态衰老机制。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-18c838861d": {
     "id": "chalmers-18c838861d",
@@ -2395,12 +2755,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "高熵陶瓷方向博士生研究岗位",
+    "zh_summary": "查尔姆斯理工大学博士生岗位，专注于高熵陶瓷材料的研究与实验。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "oulu-f1e10a0dd6": {
     "id": "oulu-f1e10a0dd6",
@@ -2409,54 +2771,69 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "北极跨部门级联气候风险与适应路径博士研究员岗位",
+    "zh_summary": "奥卢大学博士研究员，研究北极及泛北极地区的级联气候风险与跨部门影响。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-8a313b670e": {
     "id": "ntnu-8a313b670e",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track3",
+      "track5"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 50,
       "track2": 0,
-      "track3": 30,
-      "track4": 40
+      "track3": 65,
+      "track4": 0,
+      "track5": 75
     },
-    "zh_summary": "应用感知与外观方向博士研究生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展应用感知与外观（Applied Perception and Appearance）方向研究。",
+    "fit_reason": "契合人机交互与视觉计算背景。",
+    "risk_alert": "偏向图形学与人类视觉感知，与AI系统主线有一定偏差。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-3d74e7497f": {
     "id": "ntnu-3d74e7497f",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 40,
       "track2": 0,
-      "track3": 30,
-      "track4": 40
+      "track3": 0,
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "材质外观捕获方向博士研究生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，研究计算机图形学中的材质外观捕捉与建模。",
+    "fit_reason": "契合图形学与计算建模背景，可对接 AI4Science 范畴",
+    "risk_alert": "偏向传统计算机图形学与光学捕获，缺乏主流 AI 核心训练",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-8e0ddefa90": {
     "id": "ntnu-8e0ddefa90",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 40,
       "track2": 0,
-      "track3": 30,
-      "track4": 40
+      "track3": 0,
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "材质外观建模方向博士研究生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，专注于复杂材质外观的计算机建模技术。",
+    "fit_reason": "契合计算建模背景",
+    "risk_alert": "重图形学与物理建模，深度学习算法应用比重可能较低",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-c6c38a5ad1": {
     "id": "uppsala-c6c38a5ad1",
@@ -2465,56 +2842,70 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "政治学博士生项目",
+    "zh_summary": "乌普萨拉大学政治学系博士生岗位，开展政治学领域的学术研究与教学。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-8a86a1eb21": {
     "id": "kth-8a86a1eb21",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 30,
+      "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 80,
+      "track5": 0
     },
-    "zh_summary": "复杂流体多尺度建模方向博士生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "开展复杂流体中悬浮颗粒的多尺度解析模拟与计算。",
+    "fit_reason": "契合大规模数值计算与科学计算背景。",
+    "risk_alert": "属于传统工程力学与流体力学领域，计算物理门槛高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-49af2db080": {
     "id": "kth-49af2db080",
     "matched_tracks": [
-      "track1"
+      "track1",
+      "track5"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 0,
+      "track3": 50,
+      "track4": 40,
+      "track5": 70
+    },
+    "zh_summary": "KTH 计算机科学系博士生，研究人工神经网络中的知识获取、演化与适应机制。",
+    "fit_reason": "高度契合 AI 核心理论与神经网络演化学习背景",
+    "risk_alert": "偏向理论性神经网络架构演化，系统工程和算力优化并非首要任务",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "kth-fedf66bf41": {
+    "id": "kth-fedf66bf41",
+    "matched_tracks": [
+      "track1",
+      "track5"
     ],
     "scores": {
       "track1": 70,
       "track2": 0,
-      "track3": 40,
-      "track4": 30
+      "track3": 0,
+      "track4": 0,
+      "track5": 75
     },
-    "zh_summary": "人工神经网络学习与自适应方向博士生岗位",
-    "fit_reason": "CS硕士背景与机器学习、神经网络课程及项目经历高度契合",
-    "risk_alert": "偏向算法理论与自适应机制，缺少纯理论深度学习研究背景",
-    "_model": "gemini-3.5-flash-lite"
-  },
-  "kth-fedf66bf41": {
-    "id": "kth-fedf66bf41",
-    "matched_tracks": [],
-    "scores": {
-      "track1": 20,
-      "track2": 0,
-      "track3": 30,
-      "track4": 40
-    },
-    "zh_summary": "考虑侧信道泄露的密码协议验证博士生岗位",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "KTH 计算机科学系博士生，研究处理器行为导致的密码协议实现漏洞及侧信道验证。",
+    "fit_reason": "高度契合嵌入式系统及软硬件底层安全分析背景",
+    "risk_alert": "偏向系统安全与密码学验证，AI 与机器学习应用空间相对有限",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-03e3d93eee": {
     "id": "lund-03e3d93eee",
@@ -2523,12 +2914,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "音乐教育学博士生职位，开展音乐教育学科相关的学术研究与科学教育。",
+    "zh_summary": "隆德大学马尔默音乐学院音乐教育方向博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-a1073df2a1": {
     "id": "lund-a1073df2a1",
@@ -2537,12 +2930,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "法社会学博士岗位，研究中亚地区的伊斯兰伦理与治理。",
+    "zh_summary": "隆德大学法律社会学博士生，研究中亚地区的伊斯兰伦理与治理。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-61aadef039": {
     "id": "lund-61aadef039",
@@ -2551,12 +2946,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "法社会学博士岗位，聚焦中亚和中东北非地区的女性法律行动力研究。",
+    "zh_summary": "隆德大学法律社会学博士生，研究中亚与中东北非地区的女性法律代理权。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-5d07a95eb4": {
     "id": "lund-5d07a95eb4",
@@ -2565,12 +2962,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "法社会学博士岗位，研究混合政体下宗教的安全化问题。",
+    "zh_summary": "隆德大学法律社会学博士生，研究混合政权下宗教的证券化与治理。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-97215e4b49": {
     "id": "lund-97215e4b49",
@@ -2579,68 +2978,88 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "法社会学博士岗位，研究民间伊斯兰教与非强制性治理机制。",
+    "zh_summary": "隆德大学法律社会学博士生，研究公民伊斯兰教与非强制性治理模式。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-bee20a20ad": {
     "id": "ntnu-bee20a20ad",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 35,
+      "track1": 50,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 40,
+      "track4": 70,
+      "track5": 50
     },
-    "zh_summary": "计算机图形学博士生，专注于数字文化遗产孪生的三维重建与渲染。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，研究用于数字文化遗产双胞胎的计算机图形学技术。",
+    "fit_reason": "契合数字孪生与计算建模背景",
+    "risk_alert": "侧重文化遗产三维重建与计算机图形学渲染，与主流 AI 系统主线有一定偏差",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-d4e1fa5c03": {
     "id": "ntnu-d4e1fa5c03",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
     "scores": {
-      "track1": 30,
-      "track2": 0,
+      "track1": 50,
+      "track2": 65,
       "track3": 0,
-      "track4": 0
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "高光谱成像博士生，将计算机视觉与图像处理技术应用于文化遗产分析。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，研究高光谱成像技术在文化遗产保护中的应用。",
+    "fit_reason": "契合多模态图像处理与计算成像背景",
+    "risk_alert": "应用场景局限于文化遗产光谱分析，生医图像或通用 AI 泛化性受限",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-16dffc971d": {
     "id": "ntnu-16dffc971d",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 35,
+      "track1": 50,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 50,
+      "track4": 75,
+      "track5": 40
     },
-    "zh_summary": "计算机科学博士生，研究文化遗产对象的新型三维物体表示与建模方法。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "挪威科技大学计算机系博士生，研究面向文化遗产对象的新型三维物体表征方法。",
+    "fit_reason": "契合三维重建、新型物体表征及计算建模背景",
+    "risk_alert": "偏向传统计算机图形学与三维重建，缺乏强 AI 算法支撑",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-e12c290b30": {
     "id": "ntnu-e12c290b30",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
     "scores": {
       "track1": 30,
-      "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track2": 60,
+      "track3": 20,
+      "track4": 55,
+      "track5": 10
     },
-    "zh_summary": "光谱成像博士生，研究将其应用于文物保护科学中的数据分析与处理。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "NTNU计算机系光谱成像技术用于文化遗产保护科学的博士生岗位",
+    "fit_reason": "其图像处理与计算建模背景可切入光谱图像分析与算法方向",
+    "risk_alert": "偏向文化遗产与图像处理，缺乏强AI核心或生医工直接关联",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-f460c68048": {
     "id": "kth-f460c68048",
@@ -2649,26 +3068,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 10
     },
-    "zh_summary": "哲学专业博士研究生职位，开展哲学领域的独立学术研究。",
+    "zh_summary": "KTH现代经济学中计算机技术认识论方向的哲学博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-2ebdb17dce": {
     "id": "dtu-2ebdb17dce",
     "matched_tracks": [],
     "scores": {
-      "track1": 30,
+      "track1": 0,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 10,
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "增材制造与材料科学博士奖学金，研究多材料3D打印中的热传导与腐蚀。",
+    "zh_summary": "DTU关于多金属3D打印中强度与热传导研究的博士生奖学金",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-8cb3dcc941": {
     "id": "chalmers-8cb3dcc941",
@@ -2677,28 +3100,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "有机光催化博士生职位，研究用于PFAS降解的光催化有机化学方案。",
+    "zh_summary": "查尔斯顿理工有机光催化降解PFAS化学方向的博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-4ad7faf8a0": {
     "id": "kth-4ad7faf8a0",
     "matched_tracks": [
-      "track3"
+      "track1"
     ],
     "scores": {
-      "track1": 40,
-      "track2": 0,
-      "track3": 65,
-      "track4": 0
+      "track1": 65,
+      "track2": 10,
+      "track3": 30,
+      "track4": 40,
+      "track5": 20
     },
-    "zh_summary": "READY 能力中心电力系统博士生，研究面向韧性电网的控制与分析技术。",
-    "fit_reason": "契合嵌入式及控制系统背景，可切入电力CPS与分布式智能电网控制。",
-    "risk_alert": "缺乏强电网及电力电子专业背景，需补充电力系统专业知识。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "KTH电力工程与计算机系READY能力中心鲁棒电网研究博士生岗位",
+    "fit_reason": "其嵌入式系统与分布式计算背景可用于电网系统仿真与鲁棒控制",
+    "risk_alert": "偏向传统电力系统工程，AI/计算核心占比较低",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-031ad49a87": {
     "id": "uppsala-031ad49a87",
@@ -2707,12 +3134,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "神学系至少五个博士生职位，开展神学及宗教相关领域的独立研究。",
+    "zh_summary": "乌普萨拉大学神学系至少五个博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-4f20757f27": {
     "id": "uppsala-4f20757f27",
@@ -2721,12 +3150,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "神学系犹太思想方向博士生职位，从事犹太思想及相关历史文化研究。",
+    "zh_summary": "乌普萨拉大学神学系犹太思想方向博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-8c53bccce7": {
     "id": "lund-8c53bccce7",
@@ -2735,12 +3166,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 20
     },
-    "zh_summary": "媒体与传播学博士生，聚焦儿童与数字媒体使用的社会文化影响研究。",
+    "zh_summary": "隆德大学媒体与传播学（儿童与数字媒体）博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-8b001eefe6": {
     "id": "lund-8b001eefe6",
@@ -2749,26 +3182,30 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 20
     },
-    "zh_summary": "媒体与传播学博士职位，开展传播理论与数字社会化方向的独立研究。",
+    "zh_summary": "隆德大学媒体与传播学研究博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-7c31525c8a": {
     "id": "chalmers-7c31525c8a",
     "matched_tracks": [],
     "scores": {
-      "track1": 25,
-      "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track1": 20,
+      "track2": 30,
+      "track3": 20,
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "纳米科学与纳米技术卓越博士生职位，从事纳米材料与器件前沿研究。",
+    "zh_summary": "查尔斯顿理工纳米科学与纳米技术卓越博士生项目",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-57b7cb4ae4": {
     "id": "uio-57b7cb4ae4",
@@ -2777,12 +3214,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 20
     },
-    "zh_summary": "媒体与传播学博士研究员奖学金，开展数字媒介与社会变迁方向研究。",
+    "zh_summary": "奥斯陆大学媒体与传播学博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-83c3c36b1d": {
     "id": "uio-83c3c36b1d",
@@ -2791,12 +3230,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "人文社科或交叉领域博士研究员奖学金，具体研究方向由项目设定。",
+    "zh_summary": "奥斯陆大学综合博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-397ddd234c": {
     "id": "uio-397ddd234c",
@@ -2805,12 +3246,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "人文社科或特定院系博士研究员奖学金，开展独立学术课题研究。",
+    "zh_summary": "奥斯陆大学综合博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-4b777477e2": {
     "id": "uio-4b777477e2",
@@ -2834,15 +3277,17 @@
       "track2"
     ],
     "scores": {
-      "track1": 0,
-      "track2": 72,
-      "track3": 0,
-      "track4": 0
+      "track1": 20,
+      "track2": 65,
+      "track3": 10,
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "实验质子治疗博士研究员，研究先进放射治疗中的物理与生物学效应。",
-    "fit_reason": "契合医疗健康与工程交叉背景，可切入医学影像与放疗系统优化方向。",
-    "risk_alert": "侧重实验核物理与放射医学，缺乏相关物理实验背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "奥斯陆大学实验质子治疗方向博士研究员岗位",
+    "fit_reason": "其医学影像/医疗机器人相关背景可切入质子治疗的计算建模与信号处理",
+    "risk_alert": "物理实验与医学放射治疗结合紧密，纯计算机背景需恶补物理知识",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-4bb8ef1f92": {
     "id": "uio-4bb8ef1f92",
@@ -2851,28 +3296,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "政治学博士研究员，专注于挪威与欧盟关系及欧洲一体化政治研究。",
+    "zh_summary": "奥斯陆大学政治学（挪威与欧盟关系）博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-bfcd299c51": {
     "id": "uio-bfcd299c51",
     "matched_tracks": [
-      "track3"
+      "track4"
     ],
     "scores": {
-      "track1": 45,
-      "track2": 0,
-      "track3": 65,
-      "track4": 0
+      "track1": 30,
+      "track2": 10,
+      "track3": 20,
+      "track4": 65,
+      "track5": 10
     },
-    "zh_summary": "气候风险与能源系统博士研究员，研究未来低碳能源系统的建模与风险。",
-    "fit_reason": "契合系统建模与分布式控制背景，可切入能源系统优化与CPS仿真。",
-    "risk_alert": "偏向能源经济与气候宏观系统分析，缺乏能源经济学背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "奥斯陆大学气候风险与能源系统方向两个博士研究员岗位",
+    "fit_reason": "其计算建模与系统仿真背景可切入能源系统数字孪生与风险建模",
+    "risk_alert": "偏向气候经济与能源系统宏观分析，AI算法深度可能不足",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-43ef37a150": {
     "id": "uio-43ef37a150",
@@ -2881,12 +3330,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "奥斯陆大学政治学方向博士后或博士研究员岗位。",
+    "zh_summary": "奥斯陆大学政治学系博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uio-d564253dfb": {
     "id": "uio-d564253dfb",
@@ -2895,12 +3346,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "奥斯陆大学经济学方向博士研究员岗位。",
+    "zh_summary": "奥斯陆大学经济学系博士研究员岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-74fb9ed97c": {
     "id": "liu-74fb9ed97c",
@@ -2986,18 +3439,20 @@
   "liu-b2b42d9452": {
     "id": "liu-b2b42d9452",
     "matched_tracks": [
-      "track3"
+      "track1"
     ],
     "scores": {
-      "track1": 40,
-      "track2": 10,
-      "track3": 65,
-      "track4": 30
+      "track1": 80,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 60
     },
-    "zh_summary": "研究计算机科学中的网络安全与数据隐私保护技术。",
-    "fit_reason": "嵌入式 Linux 驱动背景对底层系统安全研究有一定支撑。",
-    "risk_alert": "缺乏密码学或隐私计算相关顶会论文与研究经历。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "聚焦网络安全与隐私保护的计算机科学博士生岗位。",
+    "fit_reason": "契合系统软件、操作系统及网络安全背景。",
+    "risk_alert": "偏向安全与密码学理论，需补充安全攻防相关知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-8045205328": {
     "id": "liu-8045205328",
@@ -3005,15 +3460,17 @@
       "track3"
     ],
     "scores": {
-      "track1": 30,
-      "track2": 10,
+      "track1": 40,
+      "track2": 0,
       "track3": 70,
-      "track4": 10
+      "track4": 40,
+      "track5": 0
     },
-    "zh_summary": "研究复杂网络与多智能体动态系统的自动控制。",
-    "fit_reason": "具备 CS/EE 软硬件背景，适合多智能体系统与控制研究。",
-    "risk_alert": "缺少应用数学与控制理论相关的强数学推导背景。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究面向复杂网络与多智能体动态的自动控制理论与方法。",
+    "fit_reason": "契合自主系统与控制理论背景。",
+    "risk_alert": "数学理论推导要求极高，偏控制理论而非纯AI/系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-e017b249ce": {
     "id": "uppsala-e017b249ce",
@@ -3050,28 +3507,34 @@
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 10,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 10,
+      "track5": 0
     },
-    "zh_summary": "专注于功能癌症基因组学的生物医学研究。",
+    "zh_summary": "功能性癌症基因组学研究方向的博士生岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-929f8c4c86": {
     "id": "liu-929f8c4c86",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 60,
+      "track5": 0
     },
-    "zh_summary": "研究用于柔性可持续能源系统的沼气解决方案。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究沼气解决方案以构建灵活且可持续能源系统的博士生岗位。",
+    "fit_reason": "可应用系统仿真与建模背景。",
+    "risk_alert": "聚焦生物质能与化工工程应用，偏离核心AI与嵌入式主线。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-017f28e9dd": {
     "id": "liu-017f28e9dd",
@@ -3080,12 +3543,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于应用伦理学方向的哲学理论研究。",
+    "zh_summary": "应用伦理学方向的哲学博士生岗位，参与跨学科研究小组。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-c2488ec699": {
     "id": "uppsala-c2488ec699",
@@ -3094,12 +3559,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "研究物种形成基因组学与生殖隔离机制。",
+    "zh_summary": "研究物种形成基因组学与生殖隔离机制的双博士学位项目。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-6d7475f3bb": {
     "id": "lund-6d7475f3bb",
@@ -3108,12 +3575,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究土木工程建设项目的风险管理与财务储备。",
+    "zh_summary": "土木与环境工程系的风险管理与经济储备博士生",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-a0a18f8c40": {
     "id": "liu-a0a18f8c40",
@@ -3122,40 +3591,46 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 25
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于企业管理与商业行政领域的学术研究。",
+    "zh_summary": "企业管理学（Business Administration）博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-4a409d2302": {
     "id": "uppsala-4a409d2302",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "专注于基础生物化学领域的学术与实验研究。",
+    "zh_summary": "生物化学领域的博士生研究与教学岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-17d2d33cc6": {
     "id": "uppsala-17d2d33cc6",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 15,
+      "track5": 0
     },
-    "zh_summary": "专注于生物化学方向的基础科学研究与教学支持。",
+    "zh_summary": "生物化学领域的博士生研究与教学岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-e9bb851b0e": {
     "id": "liu-e9bb851b0e",
@@ -3164,12 +3639,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "研究燃气轮机部件的混合制造与增材修复材料工程。",
+    "zh_summary": "林雪平大学材料工程博士生，专注于燃气轮机部件的混合制造与增材修复。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-412a2879f7": {
     "id": "liu-412a2879f7",
@@ -3178,12 +3655,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于环境科学与可持续发展领域的跨学科研究。",
+    "zh_summary": "林雪平大学环境科学系博士生岗位，从事环境科学相关交叉学科研究。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-ff55700f79": {
     "id": "lund-ff55700f79",
@@ -3192,12 +3671,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于政治学理论与公共政策方向的博士研究。",
+    "zh_summary": "隆德大学政治学CREST项目博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-45f67b06e5": {
     "id": "lund-45f67b06e5",
@@ -3206,11 +3687,100 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于政治学与国际关系领域的学术研究。",
+    "zh_summary": "隆德大学政治学专业全职博士生岗位",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-389563db8f": {
+    "id": "dtu-389563db8f",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 60,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "电动汽车电池包连续纤维3D打印及工艺参数与材料性能关联研究博士项目。",
+    "fit_reason": "涉及硬件联调与系统参数测试，契合机器人/设备系统集成背景。",
+    "risk_alert": "重度依赖机械制造与材料成型工艺，缺乏相关机械背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-ad8ab65317": {
+    "id": "dtu-ad8ab65317",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "可持续化学合成电催化方向的博士生奖学金",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-394d497365": {
+    "id": "dtu-394d497365",
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
+    "scores": {
+      "track1": 60,
+      "track2": 30,
+      "track3": 55,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "结合先进光学照明与高光谱成像的水下海洋光学系统研发",
+    "fit_reason": "涉及光学成像硬件与嵌入式系统集成，契合嵌入式与边缘智能系统方向",
+    "risk_alert": "偏重光学硬件搭建与水下应用，纯软件算法占比较低",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-a5a0b356dc": {
+    "id": "lund-a5a0b356dc",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "隆德大学中东研究中心国际法方向博士后研究岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-1146fe505e": {
+    "id": "ntnu-1146fe505e",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 0,
+      "track3": 80,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "挪威科技大学海洋技术系博士生，研究水下机器人的自主栖息地测绘与自适应采样。",
+    "fit_reason": "契合水下自主机器人系统与嵌入式联调背景",
+    "risk_alert": "需适应海洋工程与硬件平台的实际水下测试与部署",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
