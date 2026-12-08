@@ -3,15 +3,17 @@
     "id": "chalmers-e18f2303f6",
     "matched_tracks": [],
     "scores": {
-      "track1": 30,
+      "track1": 20,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 40
     },
-    "zh_summary": "开发用于无线通信系统光电信号传输的高速CMOS电路。",
+    "zh_summary": "面向未来无线通信开发高速CMOS电路与光电信号传输技术。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-4f1c2990b3": {
     "id": "uppsala-4f1c2990b3",
@@ -19,15 +21,17 @@
       "track3"
     ],
     "scores": {
-      "track1": 20,
+      "track1": 30,
       "track2": 0,
       "track3": 75,
-      "track4": 0
+      "track4": 30,
+      "track5": 20
     },
-    "zh_summary": "研究不确定性和对抗环境下面向安全控制系统的控制理论与算法。",
-    "fit_reason": "契合嵌入式与控制系统安全背景，但偏向纯理论控制与博弈论。",
-    "risk_alert": "缺乏强控制理论证明背景，偏向算法设计而非系统实现。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究不确定性与恶意对抗环境下的控制系统安全理论与设计算法。",
+    "fit_reason": "具备系统控制与算法设计基础，契选自主系统的控制安全方向。",
+    "risk_alert": "偏向控制理论证明，软硬件系统实现和AI应用相对较少。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-2eec6e6c63": {
     "id": "aalto-2eec6e6c63",
@@ -36,29 +40,32 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 40
+      "track4": 0,
+      "track5": 40
     },
-    "zh_summary": "探索传统工艺与手工设计领域的负责任人工智能技术应用。",
+    "zh_summary": "探索传统工艺与设计领域中的负责任人工智能技术应用。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-17fa7bb41a": {
     "id": "aalto-17fa7bb41a",
     "matched_tracks": [
-      "track1",
-      "track3"
+      "track1"
     ],
     "scores": {
-      "track1": 75,
+      "track1": 80,
       "track2": 0,
-      "track3": 70,
-      "track4": 0
+      "track3": 10,
+      "track4": 20,
+      "track5": 40
     },
-    "zh_summary": "研究自适应电网交互式边缘数据中心集群的软硬件架构与调度优化。",
-    "fit_reason": "契合边缘计算与分布式系统背景，但电网能耗调度跨度较大。",
-    "risk_alert": "偏向能源与数据中心协同管理，缺乏电力系统专业背景。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究自适应电网交互式边缘数据中心集群的软硬件协同与调度。",
+    "fit_reason": "嵌入式及分布式系统经验切入边缘计算与分布式数据中心架构。",
+    "risk_alert": "偏向电网与数据中心协同调度，需补充能源系统相关知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "dtu-5378c0c0da": {
     "id": "dtu-5378c0c0da",
@@ -82,17 +89,21 @@
   },
   "chalmers-d2c71368b1": {
     "id": "chalmers-d2c71368b1",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track3"
+    ],
     "scores": {
-      "track1": 15,
+      "track1": 30,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 75,
+      "track4": 30,
+      "track5": 10
     },
-    "zh_summary": "研究配电网应用中的构网型变流器控制策略与算法。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究面向配电网应用的构网型变流器控制技术。",
+    "fit_reason": "嵌入式硬件联调与系统控制经验可应用于电力电子控制。",
+    "risk_alert": "属于电力系统与电力电子范畴，缺乏AI与主流CS/EE交集。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-09a9ad8458": {
     "id": "kth-09a9ad8458",
@@ -135,29 +146,35 @@
     "id": "chalmers-7ac0d0d8e8",
     "matched_tracks": [],
     "scores": {
-      "track1": 30,
+      "track1": 10,
       "track2": 0,
-      "track3": 50,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 50
     },
-    "zh_summary": "面向6G网络开发宽带、高能效的FR3频段前端射频放大器。",
+    "zh_summary": "研究面向6G的宽带高能效FR3频段前端放大器设计。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-4d91b88578": {
     "id": "ntnu-4d91b88578",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track3"
+    ],
     "scores": {
-      "track1": 20,
+      "track1": 40,
       "track2": 0,
-      "track3": 40,
-      "track4": 0
+      "track3": 80,
+      "track4": 40,
+      "track5": 20
     },
-    "zh_summary": "研究智能建筑中的预测控制策略与能源灵活性优化。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究智能建筑中的预测控制与能源灵活性优化算法。",
+    "fit_reason": "系统建模与控制算法背景契合智能建筑预测控制与优化。",
+    "risk_alert": "应用场景为土木建筑与暖通空调系统，偏离核心AI/CS主线。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-5bba70a31f": {
     "id": "ntnu-5bba70a31f",
@@ -286,17 +303,21 @@
   },
   "chalmers-59eded3993": {
     "id": "chalmers-59eded3993",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track3"
+    ],
     "scores": {
-      "track1": 20,
+      "track1": 30,
       "track2": 0,
-      "track3": 45,
-      "track4": 0
+      "track3": 75,
+      "track4": 30,
+      "track5": 10
     },
-    "zh_summary": "输配电系统的自适应实时运行与控制算法研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究输配电系统自适应实时运行与智能电网控制。",
+    "fit_reason": "大规模系统控制与优化背景契合电网自适应运行方向。",
+    "risk_alert": "电力系统专业壁垒高，与AI/软件主线存在一定偏离。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-74cb1969cf": {
     "id": "chalmers-74cb1969cf",
@@ -319,17 +340,21 @@
   },
   "chalmers-9132933800": {
     "id": "chalmers-9132933800",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 20,
+      "track1": 10,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 20,
+      "track4": 75,
+      "track5": 0
     },
-    "zh_summary": "应用现代微分几何与计算数学研究几何流体力学偏微分方程。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "运用微分几何与计算数学研究几何流体力学及偏微分方程。",
+    "fit_reason": "计算建模与数学基础可支撑几何流体力学的计算实现。",
+    "risk_alert": "偏向纯应用数学与微分几何理论，缺乏AI系统与软件工程元素。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-eadfe007bd": {
     "id": "helsinki-eadfe007bd",
@@ -368,34 +393,38 @@
   "kth-9640741963": {
     "id": "kth-9640741963",
     "matched_tracks": [
-      "track1"
+      "track4"
     ],
     "scores": {
-      "track1": 70,
+      "track1": 20,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 30,
+      "track4": 85,
+      "track5": 0
     },
-    "zh_summary": "将概率机器学习方法应用于流体力学建模与基础流体研究。",
-    "fit_reason": "机器学习与数值计算优化背景可支撑概率流体建模。",
-    "risk_alert": "流体力学物理机理背景相对薄弱。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "在流体力学中应用概率机器学习与数据驱动建模方法。",
+    "fit_reason": "科学计算与机器学习建模能力可直接迁移至流体力学AI建模。",
+    "risk_alert": "强烈的工程力学背景要求，偏离常规计算机与AI核心顶会路径。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "aalto-a62da8cc5b": {
     "id": "aalto-a62da8cc5b",
     "matched_tracks": [
-      "track3"
+      "track4"
     ],
     "scores": {
-      "track1": 50,
+      "track1": 20,
       "track2": 0,
-      "track3": 65,
-      "track4": 0
+      "track3": 40,
+      "track4": 85,
+      "track5": 0
     },
-    "zh_summary": "结合物理增强机器学习与水动力学理论构建海上浮式风电数字孪生。",
-    "fit_reason": "数据驱动建模与数字孪生系统设计经验有助于切入。",
-    "risk_alert": "重度依赖海洋工程与船舶动力学物理建模知识。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "结合物理增强机器学习与水动力学理论开发海上浮动风机数字孪生。",
+    "fit_reason": "科学计算与AI4Science背景契合数字孪生及仿真建模方向。",
+    "risk_alert": "强依赖海洋工程流体力学理论，与传统CS/EE主线有一定跨度。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-fc09d49846": {
     "id": "kth-fc09d49846",
@@ -418,17 +447,21 @@
   },
   "chalmers-61dd3bee95": {
     "id": "chalmers-61dd3bee95",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 0,
+      "track1": 20,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 80,
+      "track5": 0
     },
-    "zh_summary": "利用机器学习进行多尺度材料建模研究。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "结合密度泛函理论与机器学习构建原子间势能用于多尺度材料建模。",
+    "fit_reason": "AI4Science及计算建模背景契合机器学习材料模拟。",
+    "risk_alert": "涉及量子化学与材料物理底层计算，非纯AI/软件系统研究。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "lund-9b9ddaf278": {
     "id": "lund-9b9ddaf278",
@@ -452,15 +485,17 @@
       "track2"
     ],
     "scores": {
-      "track1": 20,
-      "track2": 75,
+      "track1": 30,
+      "track2": 85,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "在 Taheri 实验室利用机器学习和深度学习进行癌症基因组学研究。",
-    "fit_reason": "申请人有医学机器人与 LLM 交叉背景，对医疗健康领域的机器学习应用有较好切入点。",
-    "risk_alert": "缺乏直接的生物信息学或基因组学专业背景，需补充生物医学基础。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究面向癌症基因组学的机器学习与深度学习算法创新。",
+    "fit_reason": "拥有医疗AI相关论文背景，契合计算生物与医疗基因组学AI方向。",
+    "risk_alert": "需要深入生物信息学领域，计算生物学顶会与主流CS有学科差异。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-2ae9fe5411": {
     "id": "kth-2ae9fe5411",
@@ -482,17 +517,21 @@
   },
   "kth-6973d37fb4": {
     "id": "kth-6973d37fb4",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track1"
+    ],
     "scores": {
-      "track1": 40,
+      "track1": 80,
       "track2": 0,
-      "track3": 0,
-      "track4": 0
+      "track3": 10,
+      "track4": 30,
+      "track5": 40
     },
-    "zh_summary": "在 WASP 资助下研究现代机器学习模型中的不确定性量化问题。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究现代机器学习模型中的不确定性量化与概率机器学习算法。",
+    "fit_reason": "扎实的机器学习与算法背景契合概率机器学习底层研究。",
+    "risk_alert": "理论性极强，偏向数理统计与机器学习基础理论，系统落地较少。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-c03d604db1": {
     "id": "kth-c03d604db1",
@@ -996,17 +1035,21 @@
   },
   "uppsala-5ee6d758ba": {
     "id": "uppsala-5ee6d758ba",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 30,
-      "track2": 40,
-      "track3": 0,
-      "track4": 0
+      "track1": 20,
+      "track2": 30,
+      "track3": 10,
+      "track4": 85,
+      "track5": 0
     },
-    "zh_summary": "聚焦基于模拟的推断与流行病学建模的计算科学博士生。",
-    "fit_reason": "具备CS数理基础，可切入计算推断模型研究。",
-    "risk_alert": "偏向生物医学与流行病学统计，缺乏领域知识。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用贝叶斯推断与随机模型进行流行病学建模及数据驱动分析。",
+    "fit_reason": "申请人的计算建模背景与科学计算/统计推断方向契合。",
+    "risk_alert": "偏向生物与流行病学应用，缺乏核心机器学习与系统开发。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-6000a8bc72": {
     "id": "chalmers-6000a8bc72",
@@ -1152,12 +1195,14 @@
       "track1": 0,
       "track2": 0,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "计量经济学中心的计量经济学博士生。",
+    "zh_summary": "在奥胡斯计量经济学中心开展计量经济学方法与理论的独立博士研究项目。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "chalmers-aa4b9683a3": {
     "id": "chalmers-aa4b9683a3",
@@ -1178,19 +1223,20 @@
   "ntnu-636341b37c": {
     "id": "ntnu-636341b37c",
     "matched_tracks": [
-      "track1",
       "track3"
     ],
     "scores": {
-      "track1": 75,
+      "track1": 40,
       "track2": 0,
       "track3": 85,
-      "track4": 0
+      "track4": 30,
+      "track5": 20
     },
-    "zh_summary": "船舶与港口AI能源和电池管理的海洋控制论博士候选人。",
-    "fit_reason": "嵌入式系统与边缘/分布式控制背景高度契合CPS与能源管理。",
-    "risk_alert": "偏向海洋工程与船舶控制领域，需补充船舶动力学基础。",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "研究基于人工智能的船舶与港口能量及电池管理系统。",
+    "fit_reason": "嵌入式系统及硬件驱动背景契合船舶能源管理系统的软硬件联调。",
+    "risk_alert": "偏向海事电力与电池管理，需熟悉船舶动力学与控制系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "ntnu-ce93175646": {
     "id": "ntnu-ce93175646",
@@ -2214,17 +2260,21 @@
   },
   "kth-72e5f6cbac": {
     "id": "kth-72e5f6cbac",
-    "matched_tracks": [],
+    "matched_tracks": [
+      "track4"
+    ],
     "scores": {
-      "track1": 15,
+      "track1": 20,
       "track2": 0,
-      "track3": 15,
-      "track4": 0
+      "track3": 0,
+      "track4": 80,
+      "track5": 0
     },
-    "zh_summary": "开发物理信息与数据驱动建模方法，用于老化基础设施修复。",
-    "fit_reason": "",
-    "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "zh_summary": "利用物理信息与数据驱动建模技术评估和修复老旧民用基础设施。",
+    "fit_reason": "计算建模与机器学习背景可用于物理信息神经网络的构建。",
+    "risk_alert": "应用场景为土木建筑材料，缺乏直接的计算机或机器人结合点。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-db5d05df4e": {
     "id": "kth-db5d05df4e",
@@ -3361,80 +3411,88 @@
       "track3"
     ],
     "scores": {
-      "track1": 45,
-      "track2": 20,
+      "track1": 30,
+      "track2": 40,
       "track3": 75,
-      "track4": 20
+      "track4": 20,
+      "track5": 20
     },
-    "zh_summary": "专注于传感器信息学与自动控制领域的研究。",
-    "fit_reason": "申请人具备嵌入式驱动开发背景，与传感器信息与控制系统契合。",
-    "risk_alert": "需补充更多控制理论与传感器融合算法的理论研究基础。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究自动控制领域中的传感器信息学与智能感知方法。",
+    "fit_reason": "嵌入式传感器驱动开发及信号处理经验可切入传感器信息学。",
+    "risk_alert": "侧重控制理论与传感器数据融合，缺乏深度学习核心发文路径。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-5c3b4e3146": {
     "id": "liu-5c3b4e3146",
     "matched_tracks": [
-      "track1",
-      "track3"
+      "track1"
     ],
     "scores": {
       "track1": 85,
-      "track2": 10,
-      "track3": 80,
-      "track4": 20
+      "track2": 0,
+      "track3": 10,
+      "track4": 20,
+      "track5": 40
     },
-    "zh_summary": "研究高通信效率的分布式机器学习推理方法。",
-    "fit_reason": "匹配华为网络设备嵌入式背景及 CS/EE 硕士专业能力。",
-    "risk_alert": "需要证明对分布式推理算法与通信协议优化的理论掌握。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究分布式系统中的通信高效分布式推理算法与架构。",
+    "fit_reason": "分布式系统、边缘计算与软硬件协同背景高度匹配该课题。",
+    "risk_alert": "数学推演与分布式通信协议要求高，偏向理论网络与系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-efb1605dcd": {
     "id": "liu-efb1605dcd",
     "matched_tracks": [
       "track1",
-      "track3"
+      "track5"
     ],
     "scores": {
-      "track1": 70,
-      "track2": 10,
-      "track3": 88,
-      "track4": 10
+      "track1": 75,
+      "track2": 0,
+      "track3": 10,
+      "track4": 10,
+      "track5": 70
     },
-    "zh_summary": "研究卫星网络环境下的分布式机器学习与协同学习。",
-    "fit_reason": "华为光传输与网络驱动经历与分布式通信学习方向高度契合。",
-    "risk_alert": "需加强卫星通信信道模型与空天一体化网络理论准备。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究卫星网络环境下的分布式机器学习与联邦学习算法。",
+    "fit_reason": "分布式系统与边缘智能背景切入卫星网络中的分布式学习。",
+    "risk_alert": "高度依赖卫星通信网络约束，需补充通信与网络协议基础。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-200fb53a77": {
     "id": "liu-200fb53a77",
     "matched_tracks": [
-      "track3",
-      "track4"
+      "track3"
     ],
     "scores": {
-      "track1": 30,
-      "track2": 10,
-      "track3": 80,
-      "track4": 60
+      "track1": 40,
+      "track2": 0,
+      "track3": 70,
+      "track4": 20,
+      "track5": 30
     },
-    "zh_summary": "专注于信息物理系统（CPS）的自动化形式化验证。",
-    "fit_reason": "华为嵌入式驱动经验契合 CPS 与底层软件验证背景。",
-    "risk_alert": "形式化验证对数理逻辑要求极高，需补强形式方法背景。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "研究信息物理系统（CPS）的自动形式化验证与计算机科学方法。",
+    "fit_reason": "嵌入式系统底层软件与可靠性经验有助于理解CPS系统的验证。",
+    "risk_alert": "强依赖形式化验证与数理逻辑，软件工程和AI属性略显不足。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-9d1bec4bb8": {
     "id": "liu-9d1bec4bb8",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 15,
+      "track2": 30,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "专注于医学科学领域的传统基础与临床医学研究。",
+    "zh_summary": "林雪平大学医学科学领域的博士生基础科研岗位。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "liu-b2b42d9452": {
     "id": "liu-b2b42d9452",
@@ -3475,32 +3533,36 @@
   "uppsala-e017b249ce": {
     "id": "uppsala-e017b249ce",
     "matched_tracks": [
-      "track2"
+      "track1"
     ],
     "scores": {
-      "track1": 50,
-      "track2": 85,
-      "track3": 10,
-      "track4": 60
+      "track1": 85,
+      "track2": 20,
+      "track3": 0,
+      "track4": 20,
+      "track5": 60
     },
-    "zh_summary": "研究结合图像、文本及基因数据的可信多模态机器学习算法。",
-    "fit_reason": "拥有大语言模型加医疗机器人论文，与多模态学习方向直接契合。",
-    "risk_alert": "需要加深对基因组数据及生物计算领域的理解。",
-    "_model": "gemini-3.5-flash"
+    "zh_summary": "开发面向大型异构科学档案的可信多模态推理与机器学习方法。",
+    "fit_reason": "具备LLM及多模态数据处理经验，高度契合多模态机器学习课题。",
+    "risk_alert": "偏向通用多模态算法与推理研究，需强化理论证明与模型架构创新。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-cfac2803cc": {
     "id": "uppsala-cfac2803cc",
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 10,
+      "track2": 20,
       "track3": 0,
-      "track4": 0
+      "track4": 30,
+      "track5": 0
     },
-    "zh_summary": "研究蛋白质相分离的分子生物物理学机制及应用。",
+    "zh_summary": "利用分子生物物理学研究细胞内的蛋白质相分离及相互作用。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "helsinki-414089ff0b": {
     "id": "helsinki-414089ff0b",
@@ -3780,6 +3842,57 @@
     "zh_summary": "挪威科技大学海洋技术系博士生，研究水下机器人的自主栖息地测绘与自适应采样。",
     "fit_reason": "契合水下自主机器人系统与嵌入式联调背景",
     "risk_alert": "需适应海洋工程与硬件平台的实际水下测试与部署",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-fcdfe567f8": {
+    "id": "ntnu-fcdfe567f8",
+    "matched_tracks": [
+      "track2",
+      "track3"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 70,
+      "track3": 85,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "研究海洋机器人水下超光谱感知与三维环境地图构建技术。",
+    "fit_reason": "嵌入式系统联调及机器人软硬件经验契合水下机器人感知系统。",
+    "risk_alert": "水下恶劣环境实验和硬件联调对非机械专业存在一定工程挑战。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "aarhus-5139003fc4": {
+    "id": "aarhus-5139003fc4",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究丹麦夜生活中的下药现象，主要采用定性研究方法结合部分问卷调查数据。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "aarhus-0300a5a20f": {
+    "id": "aarhus-0300a5a20f",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "利用地球化学和岩石学分析方法研究丹麦地下灰烬中二氧化碳捕获的碳酸化行为。",
+    "fit_reason": "",
+    "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
   }
