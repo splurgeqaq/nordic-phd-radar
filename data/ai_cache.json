@@ -3895,5 +3895,101 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "uppsala-f71ced255e": {
+    "id": "uppsala-f71ced255e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 20,
+      "track2": 0,
+      "track3": 20,
+      "track4": 40,
+      "track5": 10
+    },
+    "zh_summary": "研究电动重型车队与电网、可再生能源及电池储能的集成与协调优化系统。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "aalto-0cd94276f0": {
+    "id": "aalto-0cd94276f0",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 10,
+      "track5": 0
+    },
+    "zh_summary": "专注于原子层沉积（ALD）技术与非均相催化材料的化学工程研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-203ccc41e7": {
+    "id": "dtu-203ccc41e7",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 10,
+      "track2": 0,
+      "track3": 10,
+      "track4": 40,
+      "track5": 10
+    },
+    "zh_summary": "开发三维成像技术处理雷达数据，以表征南极冰架内部结构及融水特征。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-6a22657c0f": {
+    "id": "dtu-6a22657c0f",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 10,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 10
+    },
+    "zh_summary": "探索对称性与拓扑学如何塑造光子学行为，结合理论与计算发现新光学现象。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-f1414efcc2": {
+    "id": "ntnu-f1414efcc2",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 20,
+      "track2": 0,
+      "track3": 20,
+      "track4": 40,
+      "track5": 10
+    },
+    "zh_summary": "研究电网连接变流器与电机的阻抗建模、控制策略及系统稳定性。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-98697e1834": {
+    "id": "ntnu-98697e1834",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "挪威科技大学面向医学或其他专业学生的科研轨博士生（Forskerlinjestudenter）项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
