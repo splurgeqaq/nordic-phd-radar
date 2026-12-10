@@ -3991,5 +3991,278 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "uppsala-e454dad306": {
+    "id": "uppsala-e454dad306",
+    "matched_tracks": [
+      "track1",
+      "track4"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 0,
+      "track3": 0,
+      "track4": 80,
+      "track5": 0
+    },
+    "zh_summary": "研究混合精度与节能算法，以加速大规模科学计算与科学仿真。",
+    "fit_reason": "契合系统底层与数值优化背景，匹配高性能计算与加速方向。",
+    "risk_alert": "偏向数值分析与算法数学推演，缺乏传统CS系统发表记录。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-f272fb7419": {
+    "id": "chalmers-f272fb7419",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究电力系统中的多种储能技术建模、实验与混合储能系统性能分析。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-f95a59b3a5": {
+    "id": "chalmers-f95a59b3a5",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究高效能电机的创新电气绝缘系统。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-caa5a3d23d": {
+    "id": "ntnu-caa5a3d23d",
+    "matched_tracks": [
+      "track1",
+      "track5"
+    ],
+    "scores": {
+      "track1": 75,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 70
+    },
+    "zh_summary": "研究用于可信分布式决策的机器学习算法与系统。",
+    "fit_reason": "匹配分布式系统与机器学习背景。",
+    "risk_alert": "偏向通信与分布式网络控制理论，需补充相关领域知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-e47125e4fa": {
+    "id": "dtu-e47125e4fa",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究聚变反应堆第一壁材料钨的微观结构演变及电磁波影响。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "kth-cb716ccd36": {
+    "id": "kth-cb716ccd36",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究水电站的可持续环境保护与治理措施。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-20cbe0d3fc": {
+    "id": "lund-20cbe0d3fc",
+    "matched_tracks": [
+      "track2"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 70,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究阿尔茨海默病中神经回路的微胶质细胞调节机制与治疗策略。",
+    "fit_reason": "契合课题组生医与神经工程交叉方向。",
+    "risk_alert": "涉及大量生物医学湿实验，缺乏生化背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-64a590a469": {
+    "id": "dtu-64a590a469",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究船舶防污涂料的海洋清洗、耐久性与防火保护性能测试。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-b2a1fa0edd": {
+    "id": "dtu-b2a1fa0edd",
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 70,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "设计用于海洋三维成像和分类的多光谱共聚焦激光雷达系统。",
+    "fit_reason": "匹配信号处理与光学系统嵌入式联调背景。",
+    "risk_alert": "偏向海洋光学与硬件系统搭建，非纯软件AI方向。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-7ee5580dd8": {
+    "id": "uppsala-7ee5580dd8",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究超快充电过程中电池材料降解的化学与光谱学实验分析。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-c2d25804fd": {
+    "id": "uppsala-c2d25804fd",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "研究超快充电下电池化学力学降解机制的实验与建模。",
+    "fit_reason": "契合计算建模与仿真背景。",
+    "risk_alert": "包含大量电化学电池制造与湿实验操作。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-0bdf7e5e08": {
+    "id": "uppsala-0bdf7e5e08",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究过渡金属催化有机合成方法及单电子转移反应活性预测平台。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-0d3984ba74": {
+    "id": "chalmers-0d3984ba74",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究电力网电容器材料的高级介电特性表征。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-948d2774b3": {
+    "id": "chalmers-948d2774b3",
+    "matched_tracks": [
+      "track1"
+    ],
+    "scores": {
+      "track1": 70,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究电力电子驱动储能系统的自适应绝缘技术。",
+    "fit_reason": "契合电力电子与嵌入式系统底层硬件联调背景。",
+    "risk_alert": "偏向电力电子硬件和绝缘材料，软件算法比重较低。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-a4cb6a2641": {
+    "id": "lund-a4cb6a2641",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "开展可持续科学领域的博士阶段跨学科研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uio-bde43b4448": {
+    "id": "uio-bde43b4448",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 70,
+      "track5": 0
+    },
+    "zh_summary": "研究液滴流动的流体力学数值模拟与计算。",
+    "fit_reason": "契合计算建模与科学计算背景。",
+    "risk_alert": "属于流体力学传统物理建模，缺乏机器学习结合点。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
