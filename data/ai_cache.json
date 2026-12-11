@@ -4264,5 +4264,121 @@
     "risk_alert": "属于流体力学传统物理建模，缺乏机器学习结合点。",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "uppsala-e8f3cae0ea": {
+    "id": "uppsala-e8f3cae0ea",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 90
+    },
+    "zh_summary": "研究基于大语言模型的多智能体系统的安全、隐私与弹性（人机交互方向）。",
+    "fit_reason": "契合申请人的大模型及系统背景，切入人机交互与可信 AI 领域。",
+    "risk_alert": "偏向社会技术学派与安全哲学，需补充人机交互与系统安全性评估经验。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-9728dd0e15": {
+    "id": "dtu-9728dd0e15",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 10
+    },
+    "zh_summary": "开发欧洲数字孪生海洋的社会经济与政策评估框架。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-6f4f25f564": {
+    "id": "uppsala-6f4f25f564",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 10,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究自身免疫和1型糖尿病中的免疫调节机制（免疫学与生理学）。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "helsinki-8d0b16aa21": {
+    "id": "helsinki-8d0b16aa21",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 10
+    },
+    "zh_summary": "研究人工智能的法律地位与道德基础（法学方向）。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-7318cfafbe": {
+    "id": "dtu-7318cfafbe",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "研究混凝土中替代性补充胶凝材料的耦合反应（可持续建筑材料）。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-c976632afa": {
+    "id": "dtu-c976632afa",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 0,
+      "track3": 0,
+      "track4": 80,
+      "track5": 10
+    },
+    "zh_summary": "研究多值搜索空间上进化算法与分布估计算法的运行时间与性能。",
+    "fit_reason": "结合算法优化与计算数学背景，契合科学计算与最优化方向。",
+    "risk_alert": "偏向理论计算机与理论算法证明，应用系统工程背景略显不足。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uio-3d7d9f96a4": {
+    "id": "uio-3d7d9f96a4",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 20,
+      "track3": 0,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "研究病毒在膜上复制过程的生物物理学机制。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
