@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:12:05Z",
+  "updated_at": "2026-12-12T21:56:01Z",
   "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
   "tracks_meta": [
     {
@@ -113,7 +113,7 @@
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 31,
+      "total_phd": 30,
       "matched_any": 4
     },
     {
@@ -124,7 +124,7 @@
       "matched_any": 0
     }
   ],
-  "total_count": 231,
+  "total_count": 230,
   "matched_any_count": 89,
   "track1_count": 29,
   "positions": [
@@ -8122,72 +8122,6 @@
       }
     },
     {
-      "id": "ntnu-8ab0cb2ad0",
-      "title": "PhD Candidate - Hydrogen and Industrial Decarbonization Pathways",
-      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
-      "country": "挪威",
-      "country_code": "NO",
-      "city": "Trondheim",
-      "department": "Department of Industrial Economics and Technology Management",
-      "deadline": "2026-12-11",
-      "posted_date": null,
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311174/phd-candidate-hydrogen-and-industrial-decarbonization-pathways",
-      "source": "NTNU (Jobbnorge)",
-      "summary": "NTNU (Norwegian Univ. of Science & Tech.)（Department of Industrial Economics and Technology Management）博士岗位，工作地点：Trondheim。点击前往 Jobbnorge 查看完整职位要求与导师联系方式。",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 20,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "technology management"
-          ]
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 20,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "technology management"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
-      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
-      "duration": "通常 3–4 年（4 年含 25% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "专注于氢能与工业脱碳路径的经济与技术管理博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "chalmers-4cbfb82531",
       "title": "Doctoral student in the Foundations of Cryptography",
       "university": "Chalmers University of Technology",
@@ -15246,5 +15180,5 @@
       }
     }
   ],
-  "ai_classified_count": 231
+  "ai_classified_count": 230
 }
