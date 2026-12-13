@@ -4380,5 +4380,21 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "ntnu-d32a8e2a26": {
+    "id": "ntnu-d32a8e2a26",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "NTNU数学科学系招收8名数学科学方向的博士生。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }

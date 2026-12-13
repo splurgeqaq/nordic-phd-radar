@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:56:01Z",
+  "updated_at": "2026-12-13T21:14:22Z",
   "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
   "tracks_meta": [
     {
@@ -113,14 +113,14 @@
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 30,
+      "total_phd": 31,
       "matched_any": 4
     },
     {
       "name": "Oslo (UiO)",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 10,
+      "total_phd": 9,
       "matched_any": 0
     }
   ],
@@ -14622,6 +14622,68 @@
       }
     },
     {
+      "id": "ntnu-d32a8e2a26",
+      "title": "Eight PhD fellowships in Mathematical Sciences",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Department of Mathematical Sciences",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311370/eight-phd-fellowships-in-mathematical-sciences",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: Eight PhD fellowships in Mathematical Sciences (311370), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Sunday, January 31, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "NTNU数学科学系招收8名数学科学方向的博士生。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "lund-ff55700f79",
       "title": "PhD student in Political Science, CREST-project",
       "university": "Lund University",
@@ -14864,68 +14926,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "乌普萨拉大学神学系犹太思想方向博士生岗位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uio-397ddd234c",
-      "title": "PhD-fellowship",
-      "university": "University of Oslo (UiO)",
-      "country": "挪威",
-      "country_code": "NO",
-      "city": "Oslo",
-      "department": "University of Oslo (UiO)",
-      "deadline": null,
-      "posted_date": null,
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311235/phd-fellowship",
-      "source": "UiO (Jobbnorge)",
-      "summary": "Job title: PhD-fellowship (311235), Employer: University of Oslo, Deadline: Saturday, December 12, 2026",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
-      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
-      "duration": "通常 3–4 年（4 年含 25% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "奥斯陆大学综合博士研究员岗位",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
