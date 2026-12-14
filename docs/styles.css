@@ -956,8 +956,10 @@ body {
   align-items: start;
 }
 
+[hidden],
+.job-list[hidden],
 .calendar-view[hidden] {
-  display: none;
+  display: none !important;
 }
 
 .calendar-main,
