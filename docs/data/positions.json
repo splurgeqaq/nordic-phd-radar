@@ -200,7 +200,8 @@
         "fit_reason": "高度契合分布式系统、优化与高性能机器学习背景。",
         "risk_alert": "需具备扎实的数学优化与信息论理论基础。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-e8f3cae0ea",
@@ -285,7 +286,8 @@
         "fit_reason": "契合申请人的大模型及系统背景，切入人机交互与可信 AI 领域。",
         "risk_alert": "偏向社会技术学派与安全哲学，需补充人机交互与系统安全性评估经验。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "ntnu-636341b37c",
@@ -355,7 +357,8 @@
         "fit_reason": "嵌入式系统及硬件驱动背景契合船舶能源管理系统的软硬件联调。",
         "risk_alert": "偏向海事电力与电池管理，需熟悉船舶动力学与控制系统。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-5c3b4e3146",
@@ -427,7 +430,8 @@
         "fit_reason": "分布式系统、边缘计算与软硬件协同背景高度匹配该课题。",
         "risk_alert": "数学推演与分布式通信协议要求高，偏向理论网络与系统。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-9640741963",
@@ -503,7 +507,8 @@
         "fit_reason": "科学计算与机器学习建模能力可直接迁移至流体力学AI建模。",
         "risk_alert": "强烈的工程力学背景要求，偏离常规计算机与AI核心顶会路径。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-a62da8cc5b",
@@ -581,7 +586,8 @@
         "fit_reason": "科学计算与AI4Science背景契合数字孪生及仿真建模方向。",
         "risk_alert": "强依赖海洋工程流体力学理论，与传统CS/EE主线有一定跨度。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-db6b87e3a9",
@@ -645,7 +651,8 @@
         "fit_reason": "契合高性能计算与GPU加速背景，可无缝切入加速器与系统实现。",
         "risk_alert": "量子物理领域背景知识需要额外补充。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-e017b249ce",
@@ -723,7 +730,8 @@
         "fit_reason": "具备LLM及多模态数据处理经验，高度契合多模态机器学习课题。",
         "risk_alert": "偏向通用多模态算法与推理研究，需强化理论证明与模型架构创新。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "kth-d4748ec164",
@@ -799,7 +807,8 @@
         "fit_reason": "拥有医疗AI相关论文背景，契合计算生物与医疗基因组学AI方向。",
         "risk_alert": "需要深入生物信息学领域，计算生物学顶会与主流CS有学科差异。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-a508b820a9",
@@ -867,7 +876,8 @@
         "fit_reason": "高度契合AI系统与分布式计算背景。",
         "risk_alert": "属于AI4Systems前沿交叉，算法理论难度大。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-e454dad306",
@@ -947,7 +957,8 @@
         "fit_reason": "契合系统底层与数值优化背景，匹配高性能计算与加速方向。",
         "risk_alert": "偏向数值分析与算法数学推演，缺乏传统CS系统发表记录。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "kth-c03d604db1",
@@ -1021,7 +1032,8 @@
         "fit_reason": "高度契合计算机视觉与深度学习算法背景。",
         "risk_alert": "竞争激烈，对顶会发表记录有较高期待。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-fcdfe567f8",
@@ -1092,7 +1104,8 @@
         "fit_reason": "嵌入式系统联调及机器人软硬件经验契合水下机器人感知系统。",
         "risk_alert": "水下恶劣环境实验和硬件联调对非机械专业存在一定工程挑战。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "kth-49af2db080",
@@ -1157,7 +1170,8 @@
         "fit_reason": "高度契合 AI 核心理论与神经网络演化学习背景",
         "risk_alert": "偏向理论性神经网络架构演化，系统工程和算力优化并非首要任务",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-17fa7bb41a",
@@ -1229,7 +1243,8 @@
         "fit_reason": "嵌入式及分布式系统经验切入边缘计算与分布式数据中心架构。",
         "risk_alert": "偏向电网与数据中心协同调度，需补充能源系统相关知识。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-4d91b88578",
@@ -1297,7 +1312,8 @@
         "fit_reason": "系统建模与控制算法背景契合智能建筑预测控制与优化。",
         "risk_alert": "应用场景为土木建筑与暖通空调系统，偏离核心AI/CS主线。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-61dd3bee95",
@@ -1375,7 +1391,8 @@
         "fit_reason": "AI4Science及计算建模背景契合机器学习材料模拟。",
         "risk_alert": "涉及量子化学与材料物理底层计算，非纯AI/软件系统研究。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-b2b42d9452",
@@ -1452,7 +1469,8 @@
         "fit_reason": "契合系统软件、操作系统及网络安全背景。",
         "risk_alert": "偏向安全与密码学理论，需补充安全攻防相关知识。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-72e5f6cbac",
@@ -1522,7 +1540,8 @@
         "fit_reason": "计算建模与机器学习背景可用于物理信息神经网络的构建。",
         "risk_alert": "应用场景为土木建筑材料，缺乏直接的计算机或机器人结合点。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-0b71bd30b5",
@@ -1590,7 +1609,8 @@
         "fit_reason": "契合高级科学计算与数值算法背景。",
         "risk_alert": "偏应用数学与数值分析理论，工程落地属性较弱。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-ef853f5a0a",
@@ -1660,7 +1680,8 @@
         "fit_reason": "契合高性能计算与科学计算背景。",
         "risk_alert": "极度偏向流体力学工程力学，缺乏计算物理专业底子。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-ff48315ece",
@@ -1728,7 +1749,8 @@
         "fit_reason": "契合高性能计算与数值模拟编程背景。",
         "risk_alert": "极度偏向流体力学专业，非AI或通用嵌入式系统。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-6973d37fb4",
@@ -1804,7 +1826,8 @@
         "fit_reason": "扎实的机器学习与算法背景契合概率机器学习底层研究。",
         "risk_alert": "理论性极强，偏向数理统计与机器学习基础理论，系统落地较少。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-82981ee8bf",
@@ -1869,7 +1892,8 @@
         "fit_reason": "高度契合AI系统、软件工程以及LLM代码生成验证赛道，完美匹配主线",
         "risk_alert": "偏向程序设计语言理论与形式化验证，对理论计算机基础要求极高",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-c976632afa",
@@ -1933,7 +1957,8 @@
         "fit_reason": "结合算法优化与计算数学背景，契合科学计算与最优化方向。",
         "risk_alert": "偏向理论计算机与理论算法证明，应用系统工程背景略显不足。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "ntnu-1146fe505e",
@@ -1997,7 +2022,8 @@
         "fit_reason": "契合水下自主机器人系统与嵌入式联调背景",
         "risk_alert": "需适应海洋工程与硬件平台的实际水下测试与部署",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "kth-8a86a1eb21",
@@ -2065,7 +2091,8 @@
         "fit_reason": "契合大规模数值计算与科学计算背景。",
         "risk_alert": "属于传统工程力学与流体力学领域，计算物理门槛高。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-74fb9ed97c",
@@ -2141,7 +2168,8 @@
         "fit_reason": "嵌入式传感器驱动开发及信号处理经验可切入传感器信息学。",
         "risk_alert": "侧重控制理论与传感器数据融合，缺乏深度学习核心发文路径。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-a040de043e",
@@ -2209,7 +2237,8 @@
         "fit_reason": "契合计算建模与数字孪生方向，可应用数值仿真技能。",
         "risk_alert": "应用场景偏向海洋与北极工程，需具备一定的物理海洋和离散元仿真背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-5bba70a31f",
@@ -2277,7 +2306,8 @@
         "fit_reason": "契合分布式网络与系统软件背景。",
         "risk_alert": "偏向传统电信与移动网络通信底层，缺乏无线通信专业直接对口。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-4f1c2990b3",
@@ -2364,7 +2394,8 @@
         "fit_reason": "具备系统控制与算法设计基础，契选自主系统的控制安全方向。",
         "risk_alert": "偏向控制理论证明，软硬件系统实现和AI应用相对较少。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-46ae87d4a9",
@@ -2432,7 +2463,8 @@
         "fit_reason": "契合具身智能与自主系统应用背景。",
         "risk_alert": "偏交通工程与安全政策应用，算法与系统创新空间可能有限。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-3137ed2a39",
@@ -2497,7 +2529,8 @@
         "fit_reason": "契合嵌入式系统及软硬件协同控制，可衔接电力系统动力学建模。",
         "risk_alert": "侧重电力电子与航空硬件，嵌入式底层驱动与控制算法有一定跨度。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-09a9ad8458",
@@ -2566,7 +2599,8 @@
         "fit_reason": "契合嵌入式系统及边缘智能感知应用背景。",
         "risk_alert": "领域偏向土木工程基础设施监测，AI方法创新性可能受限。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-0cdd8e1001",
@@ -2631,7 +2665,8 @@
         "fit_reason": "完美契合 AI × 生医工交叉方向，可发挥医疗 AI 与影像/计算背景。",
         "risk_alert": "需处理生物多组学数据与实验成像，生物学背景相对薄弱。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-4a5d40bb73",
@@ -2695,7 +2730,8 @@
         "fit_reason": "高度契合大规模数据处理与 AI 空间/时序建模能力。",
         "risk_alert": "核心领域为气候科学与环境工程，对气象灾害机理要求较高。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-d2c71368b1",
@@ -2767,7 +2803,8 @@
         "fit_reason": "嵌入式硬件联调与系统控制经验可应用于电力电子控制。",
         "risk_alert": "属于电力系统与电力电子范畴，缺乏AI与主流CS/EE交集。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-59eded3993",
@@ -2839,7 +2876,8 @@
         "fit_reason": "大规模系统控制与优化背景契合电网自适应运行方向。",
         "risk_alert": "电力系统专业壁垒高，与AI/软件主线存在一定偏离。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-19ae68ec33",
@@ -2909,7 +2947,8 @@
         "fit_reason": "契合嵌入式系统、车辆数据分析及控制建模背景。",
         "risk_alert": "应用场景聚焦汽车交通领域，需适应车辆动力学相关的物理建模。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-21f0abccd9",
@@ -2973,7 +3012,8 @@
         "fit_reason": "契合大规模并行科学计算与流体仿真建模背景。",
         "risk_alert": "燃烧学物理机理复杂，缺乏相关流体力学专业基础。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-6e1192bac4",
@@ -3041,7 +3081,8 @@
         "fit_reason": "契合科学计算与数值模拟背景。",
         "risk_alert": "偏向凝聚态物理与材料计算，非主流计算机软硬件系统。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-3438acca19",
@@ -3109,7 +3150,8 @@
         "fit_reason": "契合控制理论与动态系统建模背景。",
         "risk_alert": "偏重强数学推导的控制理论，算法实现较少。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-629a0bb090",
@@ -3174,7 +3216,8 @@
         "fit_reason": "契合AI4Science及计算生物/蛋白质建模主线，具备相关AI与交叉背景",
         "risk_alert": "涉及蛋白质材料设计，生物化学交叉较深，需关注是否包含湿实验环节",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-74cb1969cf",
@@ -3256,7 +3299,8 @@
         "fit_reason": "契合AI核心算法与AI4Science计算建模背景。",
         "risk_alert": "需要深厚的化学/分子领域知识储备。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-b2a1fa0edd",
@@ -3321,7 +3365,8 @@
         "fit_reason": "匹配信号处理与光学系统嵌入式联调背景。",
         "risk_alert": "偏向海洋光学与硬件系统搭建，非纯软件AI方向。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "uppsala-c2d25804fd",
@@ -3385,7 +3430,8 @@
         "fit_reason": "契合计算建模与仿真背景。",
         "risk_alert": "包含大量电化学电池制造与湿实验操作。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "chalmers-c3587ddf2d",
@@ -3461,7 +3507,8 @@
         "fit_reason": "契合计算科学与数据驱动建模背景。",
         "risk_alert": "属于计算物理化学与材料设计，缺乏相关材料学背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-efb1605dcd",
@@ -3544,7 +3591,8 @@
         "fit_reason": "分布式系统与边缘智能背景切入卫星网络中的分布式学习。",
         "risk_alert": "高度依赖卫星通信网络约束，需补充通信与网络协议基础。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-5378c0c0da",
@@ -3614,7 +3662,8 @@
         "fit_reason": "高度契合分布式系统、实时仿真平台验证与嵌入式控制背景。",
         "risk_alert": "领域限定于电力与可再生能源智能电网，需补充电力系统基础知识。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-04"
     },
     {
       "id": "ntnu-8a313b670e",
@@ -3683,7 +3732,8 @@
         "fit_reason": "契合人机交互与视觉计算背景。",
         "risk_alert": "偏向图形学与人类视觉感知，与AI系统主线有一定偏差。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-caa5a3d23d",
@@ -3758,7 +3808,8 @@
         "fit_reason": "匹配分布式系统与机器学习背景。",
         "risk_alert": "偏向通信与分布式网络控制理论，需补充相关领域知识。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "ntnu-3d74e7497f",
@@ -3822,7 +3873,8 @@
         "fit_reason": "契合图形学与计算建模背景，可对接 AI4Science 范畴",
         "risk_alert": "偏向传统计算机图形学与光学捕获，缺乏主流 AI 核心训练",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-8e0ddefa90",
@@ -3886,7 +3938,8 @@
         "fit_reason": "契合计算建模背景",
         "risk_alert": "重图形学与物理建模，深度学习算法应用比重可能较低",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-fedf66bf41",
@@ -3951,7 +4004,8 @@
         "fit_reason": "高度契合嵌入式系统及软硬件底层安全分析背景",
         "risk_alert": "偏向系统安全与密码学验证，AI 与机器学习应用空间相对有限",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-d4e1fa5c03",
@@ -4016,7 +4070,8 @@
         "fit_reason": "契合多模态图像处理与计算成像背景",
         "risk_alert": "应用场景局限于文化遗产光谱分析，生医图像或通用 AI 泛化性受限",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-8d60cd9859",
@@ -4082,7 +4137,8 @@
         "fit_reason": "契合多模态数据融合、传感器处理及计算建模背景",
         "risk_alert": "研究领域限定于文物保护，缺乏大模型或高性能计算系统的纵深",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-16dffc971d",
@@ -4146,7 +4202,8 @@
         "fit_reason": "契合三维重建、新型物体表征及计算建模背景",
         "risk_alert": "偏向传统计算机图形学与三维重建，缺乏强 AI 算法支撑",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-9132933800",
@@ -4228,7 +4285,8 @@
         "fit_reason": "计算建模与数学基础可支撑几何流体力学的计算实现。",
         "risk_alert": "偏向纯应用数学与微分几何理论，缺乏AI系统与软件工程元素。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-a5728666bc",
@@ -4296,7 +4354,8 @@
         "fit_reason": "契合复杂系统建模与风险仿真计算背景。",
         "risk_alert": "偏向海洋工程与极地航运，技术栈不够通用。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-d443b2e46d",
@@ -4364,7 +4423,8 @@
         "fit_reason": "契合复杂系统计算建模与仿真分析方向。",
         "risk_alert": "偏向能源系统风险与气候影响评估，计算机系统底层结合较少。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-8045205328",
@@ -4438,7 +4498,8 @@
         "fit_reason": "契合自主系统与控制理论背景。",
         "risk_alert": "数学理论推导要求极高，偏控制理论而非纯AI/系统。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-23bdecc5e4",
@@ -4502,7 +4563,8 @@
         "fit_reason": "契合城市大数据分析、机器学习及计算建模方向。",
         "risk_alert": "偏向环境工程与城市规划领域，缺乏环境科学专业背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-fc09d49846",
@@ -4577,7 +4639,8 @@
         "fit_reason": "契合前沿AI算法与计算模型研究背景。",
         "risk_alert": "强依赖量子计算物理底子，纯CS背景存在理论缺口。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-20cbe0d3fc",
@@ -4641,7 +4704,8 @@
         "fit_reason": "契合课题组生医与神经工程交叉方向。",
         "risk_alert": "涉及大量生物医学湿实验，缺乏生化背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "uppsala-07e6c288ff",
@@ -4717,7 +4781,8 @@
         "fit_reason": "契合复杂物理系统建模与计算方法背景。",
         "risk_alert": "属于核工程与核物理领域，缺乏核专业背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-200fb53a77",
@@ -4796,7 +4861,8 @@
         "fit_reason": "嵌入式系统底层软件与可靠性经验有助于理解CPS系统的验证。",
         "risk_alert": "强依赖形式化验证与数理逻辑，软件工程和AI属性略显不足。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-948d2774b3",
@@ -4860,7 +4926,8 @@
         "fit_reason": "契合电力电子与嵌入式系统底层硬件联调背景。",
         "risk_alert": "偏向电力电子硬件和绝缘材料，软件算法比重较低。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "ntnu-bee20a20ad",
@@ -4924,7 +4991,8 @@
         "fit_reason": "契合数字孪生与计算建模背景",
         "risk_alert": "侧重文化遗产三维重建与计算机图形学渲染，与主流 AI 系统主线有一定偏差",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-bde43b4448",
@@ -4988,7 +5056,8 @@
         "fit_reason": "契合计算建模与科学计算背景。",
         "risk_alert": "属于流体力学传统物理建模，缺乏机器学习结合点。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "chalmers-6000a8bc72",
@@ -5056,7 +5125,8 @@
         "fit_reason": "契合科学计算与建模背景，可运用计算物理仿真能力。",
         "risk_alert": "偏向传统流体力学与物理建模，深度学习结合度需进一步确认。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-f46194ec7f",
@@ -5125,7 +5195,8 @@
         "fit_reason": "契合医疗健康数据分析与建模方向，可应用数据科学背景。",
         "risk_alert": "偏向营养学与临床队列研究，需补充一定的生物医学领域知识。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-bf90cd1156",
@@ -5199,7 +5270,8 @@
         "fit_reason": "契合大模型应用背景。",
         "risk_alert": "属于纯社科、管理学与技术创新管理范畴，不招收理工科博士。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-d76e55b9aa",
@@ -5263,7 +5335,8 @@
         "fit_reason": "背景包含计算建模与AI，可切入流体力学中的数据驱动仿真与AI4Science方向",
         "risk_alert": "偏向传统流体力学与物理实验，计算流体力学与传统CS/EE主线有一定差距",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-666f10f528",
@@ -5328,7 +5401,8 @@
         "fit_reason": "直接切入AI系统的可靠性与可信AI赛道，匹配软件系统及系统工程背景",
         "risk_alert": "偏向工业工程与系统可靠性理论，计算机系统底层的技术深度可能不足",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-6ad413a5dc",
@@ -5392,7 +5466,8 @@
         "fit_reason": "涉及生物影像处理与定量计算，可切入医学影像与生医计算分析方向",
         "risk_alert": "重度依赖活细胞光学实验与生物物理方法，纯计算空间受限",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-411c27f6f1",
@@ -5457,7 +5532,8 @@
         "fit_reason": "契合大规模数据分析、科学计算与算法建模背景",
         "risk_alert": "高度绑定同步辐射实验设施与材料物理领域，偏向物理学系",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-4ecb5f6ac8",
@@ -5526,7 +5602,8 @@
         "fit_reason": "契合数据驱动建模与AI系统应用背景。",
         "risk_alert": "偏向工业工程与物流管理，CS技术深度可能不足。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-03"
     },
     {
       "id": "kth-4ad7faf8a0",
@@ -5590,7 +5667,8 @@
         "fit_reason": "其嵌入式系统与分布式计算背景可用于电网系统仿真与鲁棒控制",
         "risk_alert": "偏向传统电力系统工程，AI/计算核心占比较低",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-9da4a50fdf",
@@ -5654,7 +5732,8 @@
         "fit_reason": "其医学影像/医疗机器人相关背景可切入质子治疗的计算建模与信号处理",
         "risk_alert": "物理实验与医学放射治疗结合紧密，纯计算机背景需恶补物理知识",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-bfcd299c51",
@@ -5718,7 +5797,8 @@
         "fit_reason": "其计算建模与系统仿真背景可切入能源系统数字孪生与风险建模",
         "risk_alert": "偏向气候经济与能源系统宏观分析，AI算法深度可能不足",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-9e7f8ed720",
@@ -5790,7 +5870,8 @@
         "fit_reason": "契合计算生物与生物物理建模方向。",
         "risk_alert": "包含较多生物物理实验（如膜制备与散射实验），纯计算机背景需补齐实验技能。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-389563db8f",
@@ -5854,7 +5935,8 @@
         "fit_reason": "涉及硬件联调与系统参数测试，契合机器人/设备系统集成背景。",
         "risk_alert": "重度依赖机械制造与材料成型工艺，缺乏相关机械背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "dtu-394d497365",
@@ -5919,7 +6001,8 @@
         "fit_reason": "涉及光学成像硬件与嵌入式系统集成，契合嵌入式与边缘智能系统方向",
         "risk_alert": "偏重光学硬件搭建与水下应用，纯软件算法占比较低",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "aalto-4a51ee5a7e",
@@ -5987,7 +6070,8 @@
         "fit_reason": "可运用计算物理与建模背景。",
         "risk_alert": "属于凝聚态物理理论方向，与AI/系统主线存在一定偏离。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-671cff6048",
@@ -6052,7 +6136,8 @@
         "fit_reason": "契合CPS信息物理系统与控制算法背景，可对接边缘智能与物联网系统",
         "risk_alert": "属于建筑与土木工程学院，偏向暖通空调与能源管理控制系统",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-e12c290b30",
@@ -6117,7 +6202,8 @@
         "fit_reason": "其图像处理与计算建模背景可切入光谱图像分析与算法方向",
         "risk_alert": "偏向文化遗产与图像处理，缺乏强AI核心或生医工直接关联",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-db0783f87b",
@@ -6181,7 +6267,8 @@
         "fit_reason": "涉及数字孪生与工程结构检测建模，可对接科学计算与系统可靠性评估",
         "risk_alert": "偏向传统固体力学与工程检测，缺乏核心AI算法与软件系统设计",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-52b7f897ad",
@@ -6245,7 +6332,8 @@
         "fit_reason": "可对接计算生物与蛋白质建模方向，但偏向生物物理结构分析",
         "risk_alert": "属于纯分子生物学与生物物理范畴，湿实验与生化背景要求较多",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-b2d08395fe",
@@ -6309,7 +6397,8 @@
         "fit_reason": "涉及分布式系统与电力调度建模，与系统优化有一定交集",
         "risk_alert": "强烈的电力系统与能源经济背景，非典型计算机 AI/系统方向",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-7ac0d0d8e8",
@@ -6379,7 +6468,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-7153d3dca8",
@@ -6441,7 +6531,8 @@
         "fit_reason": "涉及自主系统与人类行为交互，与智能交通和交互有一定关联",
         "risk_alert": "偏向交通规划与政策研究，缺乏机器人算法或具体系的 AI 研发",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-b06429e09b",
@@ -6503,7 +6594,8 @@
         "fit_reason": "包含预测建模方向，可应用计算建模技能。",
         "risk_alert": "本质为食品微生物学与生物保藏研究，湿实验比重大。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-03"
     },
     {
       "id": "uppsala-92a890d416",
@@ -6565,7 +6657,8 @@
         "fit_reason": "若涉及数字医疗心理干预评估，可利用数据分析背景。",
         "risk_alert": "属于纯临床医学与心理学范畴，缺乏医学/心理专业背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-e6673aaa72",
@@ -6627,7 +6720,8 @@
         "fit_reason": "若涉及电池电化学仿真与建模，可应用计算背景。",
         "risk_alert": "属于电化学与材料合成湿实验，违反边界条件。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-391fa46229",
@@ -6689,7 +6783,8 @@
         "fit_reason": "若涉及探测器信号采集与嵌入式读出，可利用EE背景。",
         "risk_alert": "属于纯核物理与辐射探测实验，与主线 AI/系统差距过大。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-203ccc41e7",
@@ -6751,7 +6846,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "dtu-6a22657c0f",
@@ -6813,7 +6909,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "ntnu-28ee196acd",
@@ -6875,7 +6972,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-f1414efcc2",
@@ -6937,7 +7035,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "chalmers-e18f2303f6",
@@ -7015,7 +7114,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-9728dd0e15",
@@ -7081,7 +7181,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "uppsala-f71ced255e",
@@ -7151,7 +7252,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "aalto-2eec6e6c63",
@@ -7221,7 +7323,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-88eccf91fa",
@@ -7283,7 +7386,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-2dc5deb049",
@@ -7345,7 +7449,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-b7bc20258f",
@@ -7407,7 +7512,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-ce93175646",
@@ -7469,7 +7575,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-9d1bec4bb8",
@@ -7541,7 +7648,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-bdbd47e721",
@@ -7603,7 +7711,8 @@
         "fit_reason": "申请人具有计算机背景，可尝试认知科学中的计算建模方向。",
         "risk_alert": "偏向心理学与哲学范畴，缺乏认知科学核心理论背景。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-186cdd4cf1",
@@ -7665,7 +7774,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-cfac2803cc",
@@ -7735,7 +7845,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "dtu-2ebdb17dce",
@@ -7797,7 +7908,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "chalmers-7c31525c8a",
@@ -7859,7 +7971,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-3d7d9f96a4",
@@ -7921,7 +8034,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "uppsala-1fc628d9b6",
@@ -7991,7 +8105,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-db5d05df4e",
@@ -8053,7 +8168,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-aa654a4a2c",
@@ -8119,7 +8235,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-4cbfb82531",
@@ -8190,7 +8307,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-125f4c65b4",
@@ -8252,7 +8370,8 @@
         "fit_reason": "",
         "risk_alert": "属于典型的纯生物化学湿实验，违反边界条件。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-7318cfafbe",
@@ -8314,7 +8433,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "kth-ae96c4ad42",
@@ -8376,7 +8496,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-f21a71f61f",
@@ -8438,7 +8559,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-e8e21a404c",
@@ -8500,7 +8622,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-75b1f464f0",
@@ -8562,7 +8685,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-d0a7532558",
@@ -8624,7 +8748,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-ddc17963e5",
@@ -8690,7 +8815,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-8c53bccce7",
@@ -8752,7 +8878,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-8b001eefe6",
@@ -8814,7 +8941,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-57b7cb4ae4",
@@ -8876,7 +9004,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-414089ff0b",
@@ -8942,7 +9071,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "ntnu-836be61b5a",
@@ -9004,7 +9134,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-c5af9f0e6b",
@@ -9066,7 +9197,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-89e88e62e3",
@@ -9128,7 +9260,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-c2488ec699",
@@ -9194,7 +9327,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "ntnu-ce088789ac",
@@ -9256,7 +9390,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-339be830dc",
@@ -9318,7 +9453,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-88da015476",
@@ -9380,7 +9516,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-c8c8745dc4",
@@ -9442,7 +9579,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-4a409d2302",
@@ -9504,7 +9642,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "uppsala-17d2d33cc6",
@@ -9566,7 +9705,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "uppsala-438e68dbfb",
@@ -9628,7 +9768,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-7cd2443dcc",
@@ -9690,7 +9831,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-8cb3dcc941",
@@ -9752,7 +9894,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-eb2dd3914c",
@@ -9814,7 +9957,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-65c990fcae",
@@ -9876,7 +10020,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-8d0b16aa21",
@@ -9938,7 +10083,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "ntnu-7f5cfce0b8",
@@ -10000,7 +10146,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aalto-0cd94276f0",
@@ -10066,7 +10213,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "uppsala-6f4f25f564",
@@ -10132,7 +10280,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "kth-f460c68048",
@@ -10194,7 +10343,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "helsinki-eadfe007bd",
@@ -10263,7 +10413,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "oulu-4378fd20a1",
@@ -10325,7 +10476,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aarhus-18b55beb10",
@@ -10387,7 +10539,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-11-10"
     },
     {
       "id": "chalmers-aa4b9683a3",
@@ -10449,7 +10602,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-86aba7e6bf",
@@ -10511,7 +10665,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-21bb681843",
@@ -10573,7 +10728,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-01"
     },
     {
       "id": "lund-19943de681",
@@ -10635,7 +10791,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-04448fce4d",
@@ -10697,7 +10854,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-4ef6ba2ad5",
@@ -10759,7 +10917,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-ffaf85cc6f",
@@ -10821,7 +10980,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-7ec0fed400",
@@ -10883,7 +11043,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-cd447adbef",
@@ -10945,7 +11106,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-27e78d745d",
@@ -11007,7 +11169,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-5f3d418ddc",
@@ -11069,7 +11232,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-a9908f7c2d",
@@ -11131,7 +11295,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-8fd7a3d458",
@@ -11193,7 +11358,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-17a0ff1754",
@@ -11255,7 +11421,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-5ba4353c29",
@@ -11317,7 +11484,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-7dc7308549",
@@ -11379,7 +11547,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-f634247f57",
@@ -11441,7 +11610,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-5879e122fe",
@@ -11503,7 +11673,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-6ab9f4fb5f",
@@ -11565,7 +11736,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-90ad8bc630",
@@ -11627,7 +11799,8 @@
         "fit_reason": "",
         "risk_alert": "属于材料物理与化学湿实验范畴，与背景不符。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-03"
     },
     {
       "id": "lund-ea318968d3",
@@ -11689,7 +11862,8 @@
         "fit_reason": "",
         "risk_alert": "未明确具体研究方向，需进一步确认课题。",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-954358516a",
@@ -11751,7 +11925,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-e47125e4fa",
@@ -11813,7 +11988,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "lund-07a17468a1",
@@ -11875,7 +12051,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-27dee2cd13",
@@ -11937,7 +12114,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-78344a09f5",
@@ -11999,7 +12177,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-82895d5b74",
@@ -12061,7 +12240,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-393208f5fc",
@@ -12123,7 +12303,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-ad8ab65317",
@@ -12185,7 +12366,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "uppsala-8574d953dd",
@@ -12247,7 +12429,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "kth-cb716ccd36",
@@ -12309,7 +12492,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "kth-a9a40e8d22",
@@ -12371,7 +12555,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-9b9ddaf278",
@@ -12433,7 +12618,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-8cce5d3f38",
@@ -12495,7 +12681,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "dtu-64a590a469",
@@ -12557,7 +12744,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "uppsala-a7e0271d92",
@@ -12619,7 +12807,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-6d7475f3bb",
@@ -12681,7 +12870,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "aarhus-5139003fc4",
@@ -12743,7 +12933,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "ntnu-e4a9db15d9",
@@ -12805,7 +12996,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-448a2b55e5",
@@ -12867,7 +13059,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-627535ceb2",
@@ -12929,7 +13122,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "aarhus-0300a5a20f",
@@ -12991,7 +13185,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "ntnu-98697e1834",
@@ -13053,7 +13248,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "id": "liu-a0a18f8c40",
@@ -13115,7 +13311,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-0e54d16ac6",
@@ -13177,7 +13374,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-7ee5580dd8",
@@ -13239,7 +13437,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "chalmers-f272fb7419",
@@ -13309,7 +13508,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "lund-a4cb6a2641",
@@ -13371,7 +13571,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "lund-f4284d286a",
@@ -13433,7 +13634,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-0bdf7e5e08",
@@ -13495,7 +13697,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "uppsala-f6a6be0347",
@@ -13557,7 +13760,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-2327837203",
@@ -13619,7 +13823,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-2a1d1c5784",
@@ -13681,7 +13886,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-f90fbc7b14",
@@ -13743,7 +13949,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-f95a59b3a5",
@@ -13813,7 +14020,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "chalmers-0d3984ba74",
@@ -13875,7 +14083,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-10"
     },
     {
       "id": "lund-a5a0b356dc",
@@ -13937,7 +14146,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "uppsala-e540b290ce",
@@ -13999,7 +14209,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "chalmers-18c838861d",
@@ -14061,7 +14272,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "oulu-f1e10a0dd6",
@@ -14123,7 +14335,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-e9bb851b0e",
@@ -14185,7 +14398,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-c6c38a5ad1",
@@ -14247,7 +14461,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "liu-412a2879f7",
@@ -14309,7 +14524,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-03e3d93eee",
@@ -14371,7 +14587,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-a1073df2a1",
@@ -14433,7 +14650,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-61aadef039",
@@ -14495,7 +14713,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-5d07a95eb4",
@@ -14557,7 +14776,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "lund-97215e4b49",
@@ -14619,7 +14839,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "ntnu-d32a8e2a26",
@@ -14681,7 +14902,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-13"
     },
     {
       "id": "lund-ff55700f79",
@@ -14743,7 +14965,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "lund-45f67b06e5",
@@ -14805,7 +15028,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "uppsala-031ad49a87",
@@ -14867,7 +15091,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uppsala-4f20757f27",
@@ -14929,7 +15154,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-83c3c36b1d",
@@ -14991,7 +15217,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-4bb8ef1f92",
@@ -15053,7 +15280,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-43ef37a150",
@@ -15115,7 +15343,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     },
     {
       "id": "uio-d564253dfb",
@@ -15177,7 +15406,8 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
-      }
+      },
+      "first_seen": "2026-12-05"
     }
   ],
   "ai_classified_count": 230

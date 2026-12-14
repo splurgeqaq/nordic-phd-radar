@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nordic PhD Radar · 北欧四国理工科博士岗位雷达</title>
-  <meta name="description" content="自动化采集与筛选北欧四国（瑞典、芬兰、丹麦、挪威）理工科带薪博士岗位，聚焦 AI Systems / AI Infra / Edge AI 方向。" />
+  <meta name="description" content="自动化采集与筛选北欧四国（瑞典、芬兰、丹麦、挪威）理工科带薪博士岗位，支持五大赛道语义分类、DDL 日历视图与个人申请追踪。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,15 +17,24 @@
         <div class="brand-mark" aria-hidden="true">N</div>
         <div>
           <h1 class="brand-title">Nordic PhD Radar</h1>
-          <p class="brand-subtitle">北欧四国理工科带薪博士岗位雷达 · 四大目标赛道 × 12 所核心高校</p>
+          <p class="brand-subtitle">北欧四国理工科带薪博士岗位雷达 · 五大目标赛道 × 12 所核心高校</p>
         </div>
       </div>
 
       <div class="header-actions">
         <div class="sync-meta" id="sync-meta">正在加载数据...</div>
-        <button type="button" class="btn btn-secondary" id="export-btn" title="导出已收藏与标注的岗位为 CSV">
-          导出收藏 CSV
-        </button>
+        <div class="action-btn-group">
+          <button type="button" class="btn btn-secondary btn-sm" id="backup-json-btn" title="备份所有收藏、申请状态与笔记为 JSON">
+            备份 JSON
+          </button>
+          <button type="button" class="btn btn-secondary btn-sm" id="import-json-btn" title="从 JSON 备份恢复收藏与笔记">
+            恢复备份
+          </button>
+          <input type="file" id="import-json-input" accept=".json,application/json" hidden />
+          <button type="button" class="btn btn-secondary btn-sm" id="export-btn" title="导出已收藏与标注的岗位为 CSV">
+            导出 CSV
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -40,12 +49,12 @@
     <!-- KPI Summary -->
     <section class="stats-grid" aria-label="岗位概览统计">
       <article class="stat-card">
-        <div class="stat-label">四大方向命中岗位</div>
+        <div class="stat-label">五大方向命中岗位</div>
         <div class="stat-value" id="stat-matched">—</div>
-        <div class="stat-hint">AI Infra · 医疗 · 6G/CPS · SE/HCI</div>
+        <div class="stat-hint">AI Infra · 医工 · 具身 · AI4S · 6G/SE</div>
       </article>
       <article class="stat-card">
-        <div class="stat-label">全部已采集 PhD</div>
+        <div class="stat-label">全部在招 PhD</div>
         <div class="stat-value" id="stat-total">—</div>
         <div class="stat-hint">覆盖北欧四国 12 所理工强校</div>
       </article>
@@ -57,7 +66,7 @@
       <article class="stat-card">
         <div class="stat-label">我的收藏 / 追踪</div>
         <div class="stat-value" id="stat-saved">0</div>
-        <div class="stat-hint">保存在本地浏览器</div>
+        <div class="stat-hint">支持 JSON 备份与 .ics 日历导出</div>
       </article>
     </section>
 
@@ -82,7 +91,7 @@
           <input
             type="search"
             id="search-input"
-            placeholder="搜索标题、院校、院系或技术关键词（如 edge, medical, 6g, software, compiler）..."
+            placeholder="搜索标题、院校、院系或技术关键词（如 edge, medical, robotics, 6g, compiler）..."
             autocomplete="off"
           />
         </div>
@@ -95,10 +104,22 @@
         </div>
 
         <div class="sort-box">
+          <label for="status-filter" class="sr-only">按追踪状态筛选</label>
+          <select id="status-filter">
+            <option value="ALL">全部追踪状态</option>
+            <option value="evaluating">待评估</option>
+            <option value="preparing">准备材料中</option>
+            <option value="contacted">已套磁/咨询</option>
+            <option value="applied">已投递</option>
+          </select>
+        </div>
+
+        <div class="sort-box">
           <label for="sort-select" class="sr-only">排序方式</label>
           <select id="sort-select">
             <option value="score">按当前赛道匹配度排序</option>
             <option value="deadline">按截止日期最近排序</option>
+            <option value="newest">按最新发现排序 (NEW)</option>
             <option value="university">按院校名称排序</option>
           </select>
         </div>
@@ -115,6 +136,14 @@
 
         <div class="toggle-group">
           <label class="toggle-item">
+            <input type="checkbox" id="toggle-hide-expired" checked />
+            <span>隐藏已截止</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-new" />
+            <span>仅看近 3 天新增 (NEW)</span>
+          </label>
+          <label class="toggle-item">
             <input type="checkbox" id="toggle-salaried" checked />
             <span>仅看带薪雇员岗</span>
           </label>
@@ -126,17 +155,61 @@
       </div>
     </section>
 
-    <!-- Results Count -->
+    <!-- Results Bar & View Switcher -->
     <div class="results-bar">
       <div id="results-count">正在载入岗位...</div>
-      <div class="results-legend">
-        <span class="legend-dot dot-salaried"></span>带薪雇员
-        <span class="legend-dot dot-warning"></span>120 ECTS / 1年硕提示
+      <div class="results-right-tools">
+        <div class="results-legend">
+          <span class="legend-dot dot-salaried"></span>带薪雇员
+          <span class="legend-dot dot-warning"></span>120 ECTS 提示
+        </div>
+        <div class="view-switcher" role="tablist" aria-label="切换列表或日历视图">
+          <button type="button" class="view-btn active" id="view-list-btn" data-view="list">列表视图</button>
+          <button type="button" class="view-btn" id="view-cal-btn" data-view="calendar">📅 日历视图</button>
+        </div>
       </div>
     </div>
 
-    <!-- Position List -->
+    <!-- Position List View -->
     <section class="job-list" id="job-list" aria-live="polite"></section>
+
+    <!-- Deadline Calendar View -->
+    <section class="calendar-view" id="calendar-view" hidden aria-label="截止日期日历视图">
+      <div class="calendar-main">
+        <div class="calendar-header">
+          <div class="cal-nav-group">
+            <button type="button" class="btn btn-secondary btn-sm" id="cal-prev-btn" aria-label="上个月">‹ 上月</button>
+            <h2 class="cal-month-title" id="cal-month-title">2026 年 12 月</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="cal-next-btn" aria-label="下个月">下月 ›</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="cal-today-btn">今天</button>
+          </div>
+          <div class="cal-tools-group">
+            <button type="button" class="btn btn-primary btn-sm" id="export-ics-btn" title="将已收藏岗位的截止日期导出到 Apple/Google/Outlook 日历">
+              📅 导出收藏 DDL (.ics)
+            </button>
+          </div>
+        </div>
+
+        <div class="cal-legend">
+          <span class="cal-legend-item"><span class="cal-pill-sample starred">★ 收藏岗位</span> 直接显示关键信息</span>
+          <span class="cal-legend-item"><span class="cal-pill-sample count">N 岗</span> 普通岗位仅显示截止数</span>
+        </div>
+
+        <div class="cal-weekdays" aria-hidden="true">
+          <div>周一</div><div>周二</div><div>周三</div><div>周四</div><div>周五</div><div>周六</div><div>周日</div>
+        </div>
+
+        <div class="cal-grid" id="cal-grid"></div>
+      </div>
+
+      <aside class="calendar-sidebar" aria-label="选中日期截止岗位明细">
+        <div class="cal-side-header">
+          <h3 id="cal-selected-title">请选择日期</h3>
+          <div class="cal-side-sub" id="cal-selected-sub">点击左侧任意日期查看当天截止岗位</div>
+        </div>
+        <div class="cal-day-list" id="cal-day-list"></div>
+      </aside>
+    </section>
   </main>
 
   <!-- Slide-over Detail Drawer -->

@@ -23,11 +23,20 @@ const STATUS_LABELS = {
   applied: "已投递",
 };
 
+const WEEKDAY_ZH = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
+
 let dataset = { positions: [], sources: [], tracks_meta: [], updated_at: null };
 let userState = loadUserState();
 let activeCountry = "ALL";
-let activeTrack = "MATCHED"; // "MATCHED" | "track1" | "track2" | "track3" | "track4" | "track5" | "ALL"
+let activeTrack = "MATCHED"; // "MATCHED" | "track1".."track5" | "ALL"
+let activeView = "list"; // "list" | "calendar"
 let activeJobId = null;
+
+// Calendar state
+const nowInit = new Date();
+let calYear = nowInit.getFullYear();
+let calMonth = nowInit.getMonth(); // 0-indexed
+let selectedCalDate = toIsoDate(nowInit);
 
 const els = {
   syncMeta: document.getElementById("sync-meta"),
@@ -39,12 +48,30 @@ const els = {
   trackTabs: document.getElementById("track-tabs"),
   searchInput: document.getElementById("search-input"),
   uniSelect: document.getElementById("uni-select"),
+  statusFilter: document.getElementById("status-filter"),
   sortSelect: document.getElementById("sort-select"),
   countryTabs: document.getElementById("country-tabs"),
+  toggleHideExpired: document.getElementById("toggle-hide-expired"),
+  toggleNew: document.getElementById("toggle-new"),
   toggleSalaried: document.getElementById("toggle-salaried"),
   toggleSaved: document.getElementById("toggle-saved"),
   resultsCount: document.getElementById("results-count"),
+  viewListBtn: document.getElementById("view-list-btn"),
+  viewCalBtn: document.getElementById("view-cal-btn"),
   jobList: document.getElementById("job-list"),
+  calendarView: document.getElementById("calendar-view"),
+  calPrevBtn: document.getElementById("cal-prev-btn"),
+  calNextBtn: document.getElementById("cal-next-btn"),
+  calTodayBtn: document.getElementById("cal-today-btn"),
+  calMonthTitle: document.getElementById("cal-month-title"),
+  calGrid: document.getElementById("cal-grid"),
+  calSelectedTitle: document.getElementById("cal-selected-title"),
+  calSelectedSub: document.getElementById("cal-selected-sub"),
+  calDayList: document.getElementById("cal-day-list"),
+  exportIcsBtn: document.getElementById("export-ics-btn"),
+  backupJsonBtn: document.getElementById("backup-json-btn"),
+  importJsonBtn: document.getElementById("import-json-btn"),
+  importJsonInput: document.getElementById("import-json-input"),
   exportBtn: document.getElementById("export-btn"),
   drawerBackdrop: document.getElementById("drawer-backdrop"),
   drawer: document.getElementById("detail-drawer"),
@@ -55,6 +82,13 @@ const els = {
   drawerStarBtn: document.getElementById("drawer-star-btn"),
   drawerApplyLink: document.getElementById("drawer-apply-link"),
 };
+
+function toIsoDate(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
 
 function loadUserState() {
   try {
@@ -84,6 +118,39 @@ function daysUntil(dateStr) {
   if (Number.isNaN(target.getTime())) return null;
   const now = new Date();
   return Math.ceil((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
+}
+
+function isExpired(job) {
+  const d = daysUntil(job.deadline);
+  return d !== null && d < 0;
+}
+
+function isNewPosition(job) {
+  const fs = job.first_seen || job.posted_date;
+  if (!fs) return false;
+  const refIso = dataset.updated_at ? dataset.updated_at.slice(0, 10) : toIsoDate(new Date());
+  const refDate = new Date(`${refIso}T00:00:00`);
+  const seenDate = new Date(`${fs}T00:00:00`);
+  if (Number.isNaN(refDate.getTime()) || Number.isNaN(seenDate.getTime())) return false;
+  const diffDays = Math.floor((refDate.getTime() - seenDate.getTime()) / (1000 * 60 * 60 * 24));
+  return diffDays >= 0 && diffDays <= 3;
+}
+
+function shortUniName(uni) {
+  if (!uni) return "";
+  if (uni.includes("KTH")) return "KTH";
+  if (uni.includes("Chalmers")) return "Chalmers";
+  if (uni.includes("Uppsala")) return "Uppsala";
+  if (uni.includes("Lund")) return "Lund";
+  if (uni.includes("Linköping")) return "LiU";
+  if (uni.includes("Aalto")) return "Aalto";
+  if (uni.includes("Helsinki")) return "Helsinki";
+  if (uni.includes("Oulu")) return "Oulu";
+  if (uni.includes("DTU")) return "DTU";
+  if (uni.includes("Aarhus")) return "AU";
+  if (uni.includes("NTNU")) return "NTNU";
+  if (uni.includes("Oslo")) return "UiO";
+  return uni.split(" ")[0];
 }
 
 function escapeHtml(str) {
@@ -126,7 +193,8 @@ function renderSources() {
 }
 
 function renderTrackTabs() {
-  const positions = dataset.positions || [];
+  const hideExp = els.toggleHideExpired.checked;
+  const positions = (dataset.positions || []).filter((p) => !hideExp || !isExpired(p));
   const matchedAny = positions.filter((p) => (p.matched_tracks || []).length > 0).length;
   const counts = {
     MATCHED: matchedAny,
@@ -159,7 +227,8 @@ function renderTrackTabs() {
 }
 
 function updateStats() {
-  const positions = dataset.positions || [];
+  const hideExp = els.toggleHideExpired.checked;
+  const positions = (dataset.positions || []).filter((p) => !hideExp || !isExpired(p));
   const matched = positions.filter((p) => (p.matched_tracks || []).length > 0).length;
   const urgent = positions.filter((p) => {
     const d = daysUntil(p.deadline);
@@ -189,11 +258,16 @@ function populateUniversities() {
 function getFilteredPositions() {
   const q = els.searchInput.value.trim().toLowerCase();
   const selectedUni = els.uniSelect.value;
+  const selectedStatus = els.statusFilter.value;
+  const hideExpired = els.toggleHideExpired.checked;
+  const onlyNew = els.toggleNew.checked;
   const onlySalaried = els.toggleSalaried.checked;
   const onlySaved = els.toggleSaved.checked;
   const sortBy = els.sortSelect.value;
 
   let list = (dataset.positions || []).filter((p) => {
+    if (hideExpired && isExpired(p)) return false;
+    if (onlyNew && !isNewPosition(p)) return false;
     if (activeCountry !== "ALL" && p.country_code !== activeCountry) return false;
     if (selectedUni !== "ALL" && p.university !== selectedUni) return false;
 
@@ -202,12 +276,14 @@ function getFilteredPositions() {
     if (activeTrack.startsWith("track") && !matchedTracks.includes(activeTrack)) return false;
 
     if (onlySalaried && p.contract_type !== "salaried_employment") return false;
-    if (onlySaved) {
-      const meta = getJobUserMeta(p.id);
-      if (!meta.starred && meta.status === "none") return false;
-    }
+
+    const meta = getJobUserMeta(p.id);
+    if (selectedStatus !== "ALL" && meta.status !== selectedStatus) return false;
+    if (onlySaved && !meta.starred && meta.status === "none") return false;
+
     if (q) {
-      const hay = `${p.title} ${p.university} ${p.department} ${p.city} ${(p.matched_keywords || []).join(" ")} ${p.summary || ""}`.toLowerCase();
+      const zh = p.ai_analysis?.zh_summary || "";
+      const hay = `${p.title} ${p.university} ${p.department} ${p.city} ${(p.matched_keywords || []).join(" ")} ${p.summary || ""} ${zh}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -218,6 +294,11 @@ function getFilteredPositions() {
       const da = a.deadline || "9999-12-31";
       const db = b.deadline || "9999-12-31";
       return da.localeCompare(db) || getActiveScore(b) - getActiveScore(a);
+    }
+    if (sortBy === "newest") {
+      const fa = a.first_seen || "0000-00-00";
+      const fb = b.first_seen || "0000-00-00";
+      return fb.localeCompare(fa) || getActiveScore(b) - getActiveScore(a);
     }
     if (sortBy === "university") {
       return (a.university || "").localeCompare(b.university || "") || getActiveScore(b) - getActiveScore(a);
@@ -231,15 +312,27 @@ function getFilteredPositions() {
   return list;
 }
 
-function renderList() {
+function renderActiveView() {
   const list = getFilteredPositions();
-  els.resultsCount.textContent = `当前显示 ${list.length} 个博士岗位（共采集 ${dataset.positions.length} 个）`;
+  els.resultsCount.textContent = `当前显示 ${list.length} 个博士岗位（总库 ${dataset.positions.length} 个）`;
 
+  if (activeView === "calendar") {
+    els.jobList.hidden = true;
+    els.calendarView.hidden = false;
+    renderCalendar(list);
+  } else {
+    els.calendarView.hidden = true;
+    els.jobList.hidden = false;
+    renderList(list);
+  }
+}
+
+function renderList(list) {
   if (!list.length) {
     els.jobList.innerHTML = `
       <div class="empty-state">
         <p style="margin:0 0 6px;font-weight:600;color:var(--text-primary)">暂无符合当前筛选条件的岗位</p>
-        <p style="margin:0;font-size:12.5px">可以尝试切换到“全部四大方向”或“全部理工 PhD”，或放宽国家/院校筛选条件。</p>
+        <p style="margin:0;font-size:12.5px">可以尝试切换到“全部五大方向”或“全部理工 PhD”，或取消勾选“仅看近 3 天新增 / 隐藏已截止”。</p>
       </div>
     `;
     return;
@@ -263,6 +356,8 @@ function renderList() {
           dlSub = `剩 ${d} 天`;
         }
       }
+
+      const newChip = isNewPosition(p) ? `<span class="chip chip-new">NEW</span>` : "";
 
       const trackChips = (p.matched_tracks || [])
         .map((tid) => {
@@ -321,6 +416,7 @@ function renderList() {
             <h3 class="job-title">${escapeHtml(p.title)}</h3>
             <p class="job-summary">${escapeHtml(displaySummary)}</p>
             <div class="badge-row">
+              ${newChip}
               ${trackChips}
               ${contractChip}
               ${ectsChip}
@@ -362,6 +458,144 @@ function renderList() {
     .join("");
 }
 
+/* ---------------------------------------------------------------------------
+ * Calendar View
+ * ------------------------------------------------------------------------- */
+
+function renderCalendar(filteredList) {
+  els.calMonthTitle.textContent = `${calYear} 年 ${calMonth + 1} 月`;
+
+  // Group filtered jobs by deadline YYYY-MM-DD
+  // Also ALWAYS include starred jobs (even if outside current track filter? Respect current filters,
+  // but also ensure starred jobs in the filtered list are highlighted prominently).
+  const byDate = new Map();
+  for (const p of filteredList) {
+    if (!p.deadline) continue;
+    if (!byDate.has(p.deadline)) byDate.set(p.deadline, []);
+    byDate.get(p.deadline).push(p);
+  }
+
+  // Sort each date bucket: starred first, then active score desc
+  for (const [dateKey, arr] of byDate.entries()) {
+    arr.sort((a, b) => {
+      const sa = getJobUserMeta(a.id).starred ? 1 : 0;
+      const sb = getJobUserMeta(b.id).starred ? 1 : 0;
+      return sb - sa || getActiveScore(b) - getActiveScore(a);
+    });
+    byDate.set(dateKey, arr);
+  }
+
+  const todayStr = toIsoDate(new Date());
+  const firstDay = new Date(calYear, calMonth, 1);
+  const startOffset = (firstDay.getDay() + 6) % 7; // Monday = 0
+  const gridStart = new Date(calYear, calMonth, 1 - startOffset);
+
+  const cellsHtml = [];
+  for (let i = 0; i < 42; i++) {
+    const cellDate = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + i);
+    const iso = toIsoDate(cellDate);
+    const inMonth = cellDate.getMonth() === calMonth;
+    const jobs = byDate.get(iso) || [];
+    const starredJobs = jobs.filter((j) => getJobUserMeta(j.id).starred);
+    const regularCount = jobs.length - starredJobs.length;
+
+    const classes = ["cal-cell"];
+    if (!inMonth) classes.push("outside");
+    if (iso === todayStr) classes.push("today");
+    if (iso === selectedCalDate) classes.push("selected");
+
+    const dLeft = daysUntil(iso);
+    const isUrgentDay = dLeft !== null && dLeft >= 0 && dLeft <= 7;
+
+    const countBadge =
+      regularCount > 0
+        ? `<span class="cal-count-badge ${isUrgentDay ? "has-urgent" : ""}" title="${regularCount} 个普通岗位截止">${regularCount} 岗</span>`
+        : "";
+
+    const starredHtml = starredJobs
+      .slice(0, 2)
+      .map((j) => {
+        const label = `★ ${shortUniName(j.university)} · ${j.title}`;
+        return `<div class="cal-starred-pill" title="${escapeHtml(label)}">${escapeHtml(label)}</div>`;
+      })
+      .join("");
+
+    const moreTag =
+      starredJobs.length > 2
+        ? `<div class="cal-more-tag">+${starredJobs.length - 2} 收藏</div>`
+        : "";
+
+    cellsHtml.push(`
+      <button type="button" class="${classes.join(" ")}" data-cal-date="${iso}">
+        <div class="cal-cell-top">
+          <span class="cal-day-num">${cellDate.getDate()}</span>
+          ${countBadge}
+        </div>
+        <div class="cal-starred-list">
+          ${starredHtml}
+          ${moreTag}
+        </div>
+      </button>
+    `);
+  }
+
+  els.calGrid.innerHTML = cellsHtml.join("");
+  renderCalendarSidebar(selectedCalDate, byDate);
+}
+
+function renderCalendarSidebar(dateStr, byDate) {
+  const jobs = byDate.get(dateStr) || [];
+  const dObj = new Date(`${dateStr}T12:00:00`);
+  const wd = Number.isNaN(dObj.getTime()) ? "" : WEEKDAY_ZH[dObj.getDay()];
+  const dLeft = daysUntil(dateStr);
+  let leftText = "";
+  if (dLeft !== null) {
+    leftText = dLeft < 0 ? "（已截止）" : dLeft === 0 ? "（今天截止！）" : `（还有 ${dLeft} 天）`;
+  }
+
+  els.calSelectedTitle.textContent = `${dateStr} ${wd}`;
+  els.calSelectedSub.textContent = jobs.length
+    ? `当天共有 ${jobs.length} 个符合筛选条件的岗位截止 ${leftText}`
+    : `当天无符合筛选条件的截止岗位 ${leftText}`;
+
+  if (!jobs.length) {
+    els.calDayList.innerHTML = `
+      <div class="empty-state" style="padding:24px 14px">
+        <p style="margin:0 0 6px;font-weight:600;color:var(--text-primary)">这一天没有截止岗位</p>
+        <p style="margin:0;font-size:12px">点击左侧带有数量徽标或 ★ 收藏标签的日期，即可查看当天截止明细。</p>
+      </div>
+    `;
+    return;
+  }
+
+  els.calDayList.innerHTML = jobs
+    .map((p) => {
+      const meta = getJobUserMeta(p.id);
+      const summary = p.ai_analysis?.zh_summary || p.summary || "";
+      const newTag = isNewPosition(p) ? `<span class="chip chip-new">NEW</span>` : "";
+      const starMark = meta.starred ? "★ 已收藏" : `${FLAGS[p.country_code] || ""} ${p.country}`;
+      return `
+        <article class="cal-day-item ${meta.starred ? "starred-item" : ""}" data-cal-job-id="${escapeHtml(p.id)}">
+          <div class="cal-day-item-top">
+            <span><strong>${escapeHtml(shortUniName(p.university))}</strong> · ${starMark}</span>
+            <span style="font-family:var(--font-mono);color:var(--accent);font-weight:600">${getActiveScore(p)} 分</span>
+          </div>
+          <h4 class="cal-day-item-title">${escapeHtml(p.title)}</h4>
+          <p class="cal-day-item-summary">${escapeHtml(summary)}</p>
+          <div class="badge-row" style="margin-top:6px">
+            ${newTag}
+            ${meta.status && meta.status !== "none" ? `<span class="chip chip-neutral">${escapeHtml(STATUS_LABELS[meta.status])}</span>` : ""}
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+/* ---------------------------------------------------------------------------
+ * Detail Drawer
+ * ------------------------------------------------------------------------- */
+
 function openDrawer(jobId) {
   const job = (dataset.positions || []).find((p) => p.id === jobId);
   if (!job) return;
@@ -396,8 +630,8 @@ function openDrawer(jobId) {
         <h3>AI Agent 深度评估</h3>
         <div class="check-list">
           <div class="check-item ok"><strong>中文速览：</strong>${escapeHtml(job.ai_analysis.zh_summary)}</div>
-          <div class="check-item"><strong>匹配切入点：</strong>${escapeHtml(job.ai_analysis.fit_reason)}</div>
-          <div class="check-item warn"><strong>风险提示：</strong>${escapeHtml(job.ai_analysis.risk_alert)}</div>
+          ${job.ai_analysis.fit_reason ? `<div class="check-item"><strong>匹配切入点：</strong>${escapeHtml(job.ai_analysis.fit_reason)}</div>` : ""}
+          ${job.ai_analysis.risk_alert ? `<div class="check-item warn"><strong>风险提示：</strong>${escapeHtml(job.ai_analysis.risk_alert)}</div>` : ""}
         </div>
       </div>
     `
@@ -414,12 +648,12 @@ function openDrawer(jobId) {
         <div class="info-cell-val" style="font-family:var(--font-mono)">${escapeHtml(job.deadline || "滚动 / 见官网")}</div>
       </div>
       <div class="info-cell">
-        <div class="info-cell-label">工作地点 / 院系</div>
-        <div class="info-cell-val">${escapeHtml(job.city)} · ${escapeHtml(job.department)}</div>
+        <div class="info-cell-label">首次发现日期</div>
+        <div class="info-cell-val" style="font-family:var(--font-mono)">${escapeHtml(job.first_seen || "—")}${isNewPosition(job) ? " (NEW)" : ""}</div>
       </div>
       <div class="info-cell">
-        <div class="info-cell-label">合同年限</div>
-        <div class="info-cell-val">${escapeHtml(job.duration)}</div>
+        <div class="info-cell-label">工作地点 / 院系</div>
+        <div class="info-cell-val">${escapeHtml(job.city)} · ${escapeHtml(job.department)}</div>
       </div>
       <div class="info-cell">
         <div class="info-cell-label">综合最高匹配度</div>
@@ -428,7 +662,7 @@ function openDrawer(jobId) {
     </div>
 
     <div class="drawer-section">
-      <h3>四大赛道匹配分布</h3>
+      <h3>五大赛道匹配分布</h3>
       <div class="track-breakdown">${breakdownHtml}</div>
     </div>
 
@@ -478,7 +712,7 @@ function openDrawer(jobId) {
 
   document.getElementById("drawer-status-select").addEventListener("change", (e) => {
     setJobUserMeta(jobId, { status: e.target.value });
-    renderList();
+    renderActiveView();
   });
 
   document.getElementById("drawer-notes").addEventListener("input", (e) => {
@@ -496,6 +730,10 @@ function closeDrawer() {
   els.drawer.classList.remove("open");
   els.drawer.setAttribute("aria-hidden", "true");
 }
+
+/* ---------------------------------------------------------------------------
+ * Exports & Backups (CSV, .ics Calendar, JSON Backup/Restore)
+ * ------------------------------------------------------------------------- */
 
 function exportSavedCsv() {
   const saved = (dataset.positions || []).filter((p) => {
@@ -526,20 +764,209 @@ function exportSavedCsv() {
       .join(",");
   });
   const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = `nordic-phd-saved-${new Date().toISOString().slice(0, 10)}.csv`;
-  a.click();
+  downloadBlob(new Blob([csv], { type: "text/csv;charset=utf-8;" }), `nordic-phd-saved-${toIsoDate(new Date())}.csv`);
 }
 
-// Event wiring
-els.searchInput.addEventListener("input", renderList);
-els.uniSelect.addEventListener("change", renderList);
-els.sortSelect.addEventListener("change", renderList);
-els.toggleSalaried.addEventListener("change", renderList);
-els.toggleSaved.addEventListener("change", renderList);
+function escapeIcsText(str) {
+  return String(str || "")
+    .replace(/\\/g, "\\\\")
+    .replace(/\n/g, "\\n")
+    .replace(/,/g, "\\,")
+    .replace(/;/g, "\\;");
+}
+
+function exportStarredIcs() {
+  const starred = (dataset.positions || []).filter((p) => getJobUserMeta(p.id).starred && p.deadline);
+  if (!starred.length) {
+    alert("暂无带有明确截止日期的已收藏岗位。先收藏几个心仪岗位再导出 .ics 日历吧！");
+    return;
+  }
+
+  const dtStamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//Nordic PhD Radar//DDL Calendar//CN",
+    "CALSCALE:GREGORIAN",
+    "X-WR-CALNAME:Nordic PhD 收藏截止日历",
+  ];
+
+  for (const p of starred) {
+    const startCompact = p.deadline.replace(/-/g, "");
+    const nextDay = new Date(`${p.deadline}T12:00:00`);
+    nextDay.setDate(nextDay.getDate() + 1);
+    const endCompact = toIsoDate(nextDay).replace(/-/g, "");
+    const meta = getJobUserMeta(p.id);
+    const descParts = [
+      `学校：${p.university}（${p.country}）`,
+      `院系：${p.department}`,
+      p.ai_analysis?.zh_summary ? `摘要：${p.ai_analysis.zh_summary}` : "",
+      meta.notes ? `个人备注：${meta.notes}` : "",
+      `申请链接：${p.url}`,
+    ].filter(Boolean);
+
+    lines.push(
+      "BEGIN:VEVENT",
+      `UID:${p.id}@nordic-phd-radar`,
+      `DTSTAMP:${dtStamp}`,
+      `DTSTART;VALUE=DATE:${startCompact}`,
+      `DTEND;VALUE=DATE:${endCompact}`,
+      `SUMMARY:${escapeIcsText(`[PhD DDL] ${shortUniName(p.university)} - ${p.title}`)}`,
+      `DESCRIPTION:${escapeIcsText(descParts.join("\n"))}`,
+      `URL:${p.url}`,
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:PhD 申请还有 7 天截止",
+      "TRIGGER:-P7D",
+      "END:VALARM",
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:PhD 申请还有 2 天截止",
+      "TRIGGER:-P2D",
+      "END:VALARM",
+      "END:VEVENT"
+    );
+  }
+
+  lines.push("END:VCALENDAR");
+  const blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8;" });
+  downloadBlob(blob, `nordic-phd-deadlines-${toIsoDate(new Date())}.ics`);
+}
+
+function backupUserStateJson() {
+  const payload = {
+    version: 1,
+    exported_at: new Date().toISOString(),
+    source: "nordic-phd-radar",
+    userState,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8;" });
+  downloadBlob(blob, `nordic-phd-backup-${toIsoDate(new Date())}.json`);
+}
+
+function handleImportJson(file) {
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(String(reader.result || "{}"));
+      const incoming = parsed.userState && typeof parsed.userState === "object" ? parsed.userState : parsed;
+      if (!incoming || typeof incoming !== "object" || Array.isArray(incoming)) {
+        throw new Error("无效的备份文件格式");
+      }
+      // Merge incoming entries into current userState
+      let mergedCount = 0;
+      for (const [id, meta] of Object.entries(incoming)) {
+        if (meta && typeof meta === "object") {
+          userState[id] = {
+            starred: Boolean(meta.starred),
+            status: STATUS_LABELS[meta.status] ? meta.status : "none",
+            notes: typeof meta.notes === "string" ? meta.notes : "",
+          };
+          mergedCount++;
+        }
+      }
+      saveUserState();
+      updateSavedStat();
+      renderActiveView();
+      alert(`备份恢复成功！已合并 ${mergedCount} 条收藏与追踪记录。`);
+    } catch (err) {
+      alert(`导入失败：${err.message}`);
+    } finally {
+      els.importJsonInput.value = "";
+    }
+  };
+  reader.readAsText(file);
+}
+
+function downloadBlob(blob, filename) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+
+/* ---------------------------------------------------------------------------
+ * Event Wiring
+ * ------------------------------------------------------------------------- */
+
+els.searchInput.addEventListener("input", renderActiveView);
+els.uniSelect.addEventListener("change", renderActiveView);
+els.statusFilter.addEventListener("change", renderActiveView);
+els.sortSelect.addEventListener("change", renderActiveView);
+els.toggleNew.addEventListener("change", renderActiveView);
+els.toggleSalaried.addEventListener("change", renderActiveView);
+els.toggleSaved.addEventListener("change", renderActiveView);
+
+els.toggleHideExpired.addEventListener("change", () => {
+  renderTrackTabs();
+  updateStats();
+  renderActiveView();
+});
+
 els.exportBtn.addEventListener("click", exportSavedCsv);
+els.exportIcsBtn.addEventListener("click", exportStarredIcs);
+els.backupJsonBtn.addEventListener("click", backupUserStateJson);
+els.importJsonBtn.addEventListener("click", () => els.importJsonInput.click());
+els.importJsonInput.addEventListener("change", (e) => handleImportJson(e.target.files?.[0]));
+
+els.viewListBtn.addEventListener("click", () => {
+  activeView = "list";
+  els.viewListBtn.classList.add("active");
+  els.viewCalBtn.classList.remove("active");
+  renderActiveView();
+});
+
+els.viewCalBtn.addEventListener("click", () => {
+  activeView = "calendar";
+  els.viewCalBtn.classList.add("active");
+  els.viewListBtn.classList.remove("active");
+  renderActiveView();
+});
+
+els.calPrevBtn.addEventListener("click", () => {
+  calMonth -= 1;
+  if (calMonth < 0) {
+    calMonth = 11;
+    calYear -= 1;
+  }
+  renderActiveView();
+});
+
+els.calNextBtn.addEventListener("click", () => {
+  calMonth += 1;
+  if (calMonth > 11) {
+    calMonth = 0;
+    calYear += 1;
+  }
+  renderActiveView();
+});
+
+els.calTodayBtn.addEventListener("click", () => {
+  const now = new Date();
+  calYear = now.getFullYear();
+  calMonth = now.getMonth();
+  selectedCalDate = toIsoDate(now);
+  renderActiveView();
+});
+
+els.calGrid.addEventListener("click", (e) => {
+  const cell = e.target.closest("[data-cal-date]");
+  if (!cell) return;
+  selectedCalDate = cell.dataset.calDate;
+  const dObj = new Date(`${selectedCalDate}T12:00:00`);
+  if (!Number.isNaN(dObj.getTime()) && (dObj.getMonth() !== calMonth || dObj.getFullYear() !== calYear)) {
+    calYear = dObj.getFullYear();
+    calMonth = dObj.getMonth();
+  }
+  renderActiveView();
+});
+
+els.calDayList.addEventListener("click", (e) => {
+  const item = e.target.closest("[data-cal-job-id]");
+  if (item) openDrawer(item.dataset.calJobId);
+});
 
 els.trackTabs.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-track]");
@@ -547,7 +974,7 @@ els.trackTabs.addEventListener("click", (e) => {
   activeTrack = btn.dataset.track;
   els.trackTabs.querySelectorAll(".track-btn").forEach((b) => b.classList.remove("active"));
   btn.classList.add("active");
-  renderList();
+  renderActiveView();
 });
 
 els.countryTabs.addEventListener("click", (e) => {
@@ -556,7 +983,7 @@ els.countryTabs.addEventListener("click", (e) => {
   activeCountry = btn.dataset.country;
   els.countryTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   btn.classList.add("active");
-  renderList();
+  renderActiveView();
 });
 
 els.jobList.addEventListener("click", (e) => {
@@ -566,7 +993,7 @@ els.jobList.addEventListener("click", (e) => {
     const id = starBtn.dataset.starId;
     const cur = getJobUserMeta(id);
     setJobUserMeta(id, { starred: !cur.starred });
-    renderList();
+    renderActiveView();
     return;
   }
   const card = e.target.closest("[data-job-id]");
@@ -586,7 +1013,7 @@ els.drawerStarBtn.addEventListener("click", () => {
   const cur = getJobUserMeta(activeJobId);
   setJobUserMeta(activeJobId, { starred: !cur.starred });
   els.drawerStarBtn.textContent = !cur.starred ? "★ 取消收藏" : "☆ 收藏岗位";
-  renderList();
+  renderActiveView();
 });
 
 async function init() {
@@ -599,7 +1026,7 @@ async function init() {
     renderTrackTabs();
     populateUniversities();
     updateStats();
-    renderList();
+    renderActiveView();
   } catch (err) {
     els.syncMeta.textContent = "数据加载失败";
     els.jobList.innerHTML = `<div class="empty-state">无法加载 <code>data/positions.json</code>（${escapeHtml(err.message)}）。请先运行 <code>python3 scripts/collect.py</code>。</div>`;

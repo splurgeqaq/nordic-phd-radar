@@ -982,9 +982,25 @@ def main() -> int:
                 }
             )
 
+    # Load existing first_seen dates so newly discovered jobs can be flagged as NEW
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    prev_first_seen: dict[str, str] = {}
+    if OUTPUT_PATH.exists():
+        try:
+            prev_data = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+            fallback_date = (prev_data.get("updated_at") or today_str)[:10]
+            for old_p in prev_data.get("positions", []):
+                old_url = old_p.get("url")
+                if old_url:
+                    prev_first_seen[old_url] = old_p.get("first_seen") or fallback_date
+        except Exception:
+            pass
+
     deduped: dict[str, dict[str, Any]] = {}
     for p in all_positions:
-        deduped[p["url"]] = p
+        url = p["url"]
+        p["first_seen"] = prev_first_seen.get(url) or p.get("posted_date") or today_str
+        deduped[url] = p
     positions = list(deduped.values())
 
     positions.sort(
