@@ -4396,5 +4396,259 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "liu-729c95e272": {
+    "id": "liu-729c95e272",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 75
+    },
+    "zh_summary": "研究软件供应链安全的持续合规性与软件工程方法。",
+    "fit_reason": "契合申请人的计算机背景及软件工程方向。",
+    "risk_alert": "偏向传统软件工程与安全合规，缺少AI核心技术。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-6da8b286f8": {
+    "id": "chalmers-6da8b286f8",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "利用计算流体力学研究水轮机中空蚀侵蚀的现象。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-d9c929b671": {
+    "id": "dtu-d9c929b671",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 85,
+      "track5": 0
+    },
+    "zh_summary": "结合计算流体力学、粒子建模与机器学习开发粉末喷雾干燥数字孪生。",
+    "fit_reason": "高度契合申请人的计算建模与机器学习背景。",
+    "risk_alert": "领域偏化工与过程工程，需补充相关物理仿真知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "aalto-d7379bc6a9": {
+    "id": "aalto-d7379bc6a9",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 20,
+      "track3": 60,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "研究液体环境中软材料接触与黏附的实验物理学及其在软体机器人中的应用。",
+    "fit_reason": "软体机器人应用方向可衔接机器人本体与实验联调经验。",
+    "risk_alert": "以基础软物质物理实验为主，计算与AI属性较弱。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-c19a4699e0": {
+    "id": "uppsala-c19a4699e0",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 60
+    },
+    "zh_summary": "研究面向低资源语言的文化接地语言模型的计算语言学博士生项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-e49e8f030b": {
+    "id": "uppsala-e49e8f030b",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究肥大细胞及其前体在哮喘等炎症性疾病中作用的实验医学免疫学。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "helsinki-39ca8e9411": {
+    "id": "helsinki-39ca8e9411",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "微生物学与分子生物学领域的欧盟玛丽居里学者博士后或博士研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-868366e916": {
+    "id": "dtu-868366e916",
+    "matched_tracks": [
+      "track2",
+      "track3"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 85,
+      "track3": 75,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "在混合现实中研究肌电假肢的用户训练与反馈评估。",
+    "fit_reason": "完美契合医疗器械、康复假肢及嵌入式系统联调背景。",
+    "risk_alert": "涉及较多临床用户实验与人机交互，需具备医疗领域合作意识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-badf3f4d1d": {
+    "id": "uppsala-badf3f4d1d",
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 80,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "研究正电子发射断层扫描（PET）数据的贝叶斯建模与量化成像分析。",
+    "fit_reason": "契合医学影像信号处理及计算建模背景。",
+    "risk_alert": "偏医学物理与统计建模，需补充生物医学统计学知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-00b62f26db": {
+    "id": "lund-00b62f26db",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 55,
+      "track5": 0
+    },
+    "zh_summary": "结合理论、建模与实验技术在基础层面上研究食品加工的工程学方向。",
+    "fit_reason": "计算建模与系统仿真背景可部分迁移。",
+    "risk_alert": "应用场景为食品工程，与主流AI/EE方向有一定偏离。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-a080e91228": {
+    "id": "ntnu-a080e91228",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "临床护理与卫生服务研究领域的博士生岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-f73ef93f82": {
+    "id": "uppsala-f73ef93f82",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "专注于特定语系语言描述、语言接触与类型的语言学博士项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-500c4436ff": {
+    "id": "uppsala-500c4436ff",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究瑞典少数族裔语言习得与使用的语言学博士生项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-06846ab47e": {
+    "id": "uppsala-06846ab47e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "英语语言文学方向的博士研究生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-b5050ee25f": {
+    "id": "uppsala-b5050ee25f",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 40
+    },
+    "zh_summary": "结合当代叙事与数字方法的东方语言与突厥语系博士研究项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
