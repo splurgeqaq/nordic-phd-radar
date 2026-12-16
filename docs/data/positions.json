@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:15:42Z",
+  "updated_at": "2026-12-16T02:09:43Z",
   "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
   "tracks_meta": [
     {
@@ -7,14 +7,14 @@
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 29
+      "count": 28
     },
     {
       "id": "track2",
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 16
+      "count": 17
     },
     {
       "id": "track3",
@@ -28,14 +28,14 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 47
+      "count": 46
     },
     {
       "id": "track5",
       "short_name": "6G 通信 / LLM4SE / HCI",
       "name": "方向五（备选）：AI-Native 6G 通信 & LLM4SE / HCI",
       "icon": "📡",
-      "count": 12
+      "count": 11
     }
   ],
   "sources": [
@@ -50,21 +50,21 @@
       "name": "Chalmers",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 26,
-      "matched_any": 11
+      "total_phd": 28,
+      "matched_any": 13
     },
     {
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 36,
-      "matched_any": 6
+      "total_phd": 40,
+      "matched_any": 8
     },
     {
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 49,
+      "total_phd": 51,
       "matched_any": 1
     },
     {
@@ -78,14 +78,14 @@
       "name": "Aalto",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 9,
-      "matched_any": 3
+      "total_phd": 6,
+      "matched_any": 2
     },
     {
       "name": "Helsinki",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 8,
+      "total_phd": 6,
       "matched_any": 0
     },
     {
@@ -99,35 +99,118 @@
       "name": "DTU",
       "country": "Denmark",
       "status": "ok",
-      "total_phd": 18,
+      "total_phd": 17,
       "matched_any": 3
     },
     {
       "name": "Aarhus (AU)",
       "country": "Denmark",
       "status": "ok",
-      "total_phd": 3,
+      "total_phd": 2,
       "matched_any": 0
     },
     {
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 30,
-      "matched_any": 4
+      "total_phd": 32,
+      "matched_any": 3
     },
     {
       "name": "Oslo (UiO)",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 7,
+      "total_phd": 6,
       "matched_any": 0
     }
   ],
-  "total_count": 235,
-  "matched_any_count": 93,
-  "track1_count": 29,
+  "total_count": 237,
+  "matched_any_count": 91,
+  "track1_count": 28,
   "positions": [
+    {
+      "id": "uppsala-a3e0410f21",
+      "title": "PhD Position in Medical Imaging with a Focus on Cancer",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala University, Department of Surgical Sciences",
+      "deadline": "2027-01-12",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:997090/",
+      "source": "Uppsala (Varbi)",
+      "summary": "The project has been awarded funding by the Swedish Cancer Society (Cancerfonden) under the title \"Advancing Clinical Management of Metastatic Neuroendocrine Tumors Through AI-based Whole-body CT Analysis.\" The project aims to improve how treatment effects are evaluated in patients with advanced cancer. Current imaging assessments mainly rely on measuring a small number of selected tumors and often fail to capture...",
+      "tracks": {
+        "track1": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track2": {
+          "score": 90,
+          "matched": true,
+          "keywords": [
+            "medical imaging",
+            "clinical",
+            "medical",
+            "radiology",
+            "artificial intelligence"
+          ]
+        },
+        "track3": {
+          "score": 10,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track4": {
+          "score": 40,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 90,
+      "track1_score": 20,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical imaging",
+        "clinical",
+        "medical",
+        "radiology",
+        "artificial intelligence"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用 AI 技术分析全身 CT 影像，以改善转移性神经内分泌肿瘤的临床疗效评估。",
+        "fit_reason": "契合申请人的医疗影像与 AI 结合背景，研究方向高度相关。",
+        "risk_alert": "偏向临床医学影像应用，可能需要补充一定的医学领域专业知识。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
     {
       "id": "kth-2ae9fe5411",
       "title": "Doctoral student in scalable machine learning",
@@ -1251,6 +1334,85 @@
       }
     },
     {
+      "id": "chalmers-6af0114c16",
+      "title": "Doctoral student in Prediction of degradation of manganese-steel railway crossings using machine learning",
+      "university": "Chalmers University of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "20260629",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15281",
+      "source": "Chalmers (ReachMee)",
+      "tracks": {
+        "track1": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track3": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "computational",
+            "numerical methods",
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 85,
+      "track1_score": 20,
+      "is_track1": false,
+      "matched_keywords": [
+        "computational",
+        "numerical methods",
+        "machine learning"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4-year",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doctoral student in Prediction of degradation of manganese-steel railway crossings using machine learning Are you interested in combining computational mechanics, material modelling and machine learning to solve real-world engineering challenges? Join our research team to develop novel methods for predicting material degradation and fatigue in railway crossings. About us The Division of...",
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "结合计算力学、材料建模与机器学习预测铁路辙叉的退化情况。",
+        "fit_reason": "契合计算建模与机器学习背景，可开展工程系统的数据驱动预测。",
+        "risk_alert": "强依赖计算力学和材料学基础，缺乏力学背景可能需要恶补领域知识。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "dtu-868366e916",
       "title": "PhD scholarship in training and feedback for myoelectric prosthetics - DTU Engineering Technology",
       "university": "Technical University of Denmark (DTU)",
@@ -1317,79 +1479,6 @@
         "zh_summary": "在混合现实中研究肌电假肢的用户训练与反馈评估。",
         "fit_reason": "完美契合医疗器械、康复假肢及嵌入式系统联调背景。",
         "risk_alert": "涉及较多临床用户实验与人机交互，需具备医疗领域合作意识。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "aalto-17fa7bb41a",
-      "title": "Doctoral researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network)",
-      "university": "Aalto University",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Espoo / Helsinki",
-      "department": "Aalto University",
-      "deadline": "2026-12-15",
-      "posted_date": null,
-      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleets-msca-doctoral-network",
-      "source": "Aalto 官网",
-      "tracks": {
-        "track1": {
-          "score": 80,
-          "matched": true,
-          "keywords": [
-            "edge datacenter",
-            "datacenter"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 20,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 40,
-          "matched": false,
-          "keywords": [
-            "software"
-          ]
-        }
-      },
-      "matched_tracks": [
-        "track1"
-      ],
-      "best_track": "track1",
-      "best_score": 80,
-      "track1_score": 80,
-      "is_track1": true,
-      "matched_keywords": [
-        "edge datacenter",
-        "datacenter"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "3 years",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Open positions Doctoral researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network) 12.10.2026 Application closes on 15.12.2026 Unit School of Electrical Engineering Job category Doctoral Researchers We are recruiting one doctoral researcher (3 years) to the AEGIS network AEGIS — Adaptive Grid-Interactive Edge Datacenter Fleets — is a European research and training...",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究自适应电网交互式边缘数据中心集群的软硬件协同与调度。",
-        "fit_reason": "嵌入式及分布式系统经验切入边缘计算与分布式数据中心架构。",
-        "risk_alert": "偏向电网与数据中心协同调度，需补充能源系统相关知识。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -2308,21 +2397,21 @@
       }
     },
     {
-      "id": "ntnu-5bba70a31f",
-      "title": "PhD Candidate in Resilient Service Continuity Across Mobile Networks",
+      "id": "ntnu-75b7920085",
+      "title": "PhD Candidate in AI for Industrial Ecology, Chemical Systems and Supply Chain Modelling",
       "university": "NTNU (Norwegian Univ. of Science & Tech.)",
       "country": "挪威",
       "country_code": "NO",
       "city": "Trondheim",
-      "department": "Department of Information Security and Communication Technology",
-      "deadline": "2026-12-15",
+      "department": "Department of Energy and Process Engineering",
+      "deadline": "2027-02-02",
       "posted_date": null,
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/310630/phd-candidate-in-resilient-service-continuity-across-mobile-networks",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312857/phd-candidate-in-ai-for-industrial-ecology-chemical-systems-and-supply-chain-modelling",
       "source": "NTNU (Jobbnorge)",
-      "summary": "Job title: PhD Candidate in Resilient Service Continuity Across Mobile Networks (310630), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Tuesday, December 15, 2026",
+      "summary": "Job title: PhD Candidate in AI for Industrial Ecology, Chemical Systems and Supply Chain Modelling (312857), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Tuesday, February 2, 2027",
       "tracks": {
         "track1": {
-          "score": 45,
+          "score": 30,
           "matched": false,
           "keywords": []
         },
@@ -2332,33 +2421,29 @@
           "keywords": []
         },
         "track3": {
-          "score": 0,
+          "score": 10,
           "matched": false,
           "keywords": []
         },
         "track4": {
-          "score": 0,
-          "matched": false,
+          "score": 80,
+          "matched": true,
           "keywords": []
         },
         "track5": {
-          "score": 75,
-          "matched": true,
-          "keywords": [
-            "mobile networks"
-          ]
+          "score": 0,
+          "matched": false,
+          "keywords": []
         }
       },
       "matched_tracks": [
-        "track5"
+        "track4"
       ],
-      "best_track": "track5",
-      "best_score": 75,
-      "track1_score": 45,
+      "best_track": "track4",
+      "best_score": 80,
+      "track1_score": 30,
       "is_track1": false,
-      "matched_keywords": [
-        "mobile networks"
-      ],
+      "matched_keywords": [],
       "contract_type": "salaried_employment",
       "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
       "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
@@ -2367,12 +2452,12 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "first_seen": "2026-12-05",
+      "first_seen": "2026-12-16",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "研究移动网络中具备韧性的服务连续性与通信机制。",
-        "fit_reason": "契合分布式网络与系统软件背景。",
-        "risk_alert": "偏向传统电信与移动网络通信底层，缺乏无线通信专业直接对口。",
+        "zh_summary": "应用 AI 方法研究工业生态学、化工系统和供应链建模与系统仿真。",
+        "fit_reason": "匹配 AI4Science 与系统建模背景，可发挥数据驱动建模能力。",
+        "risk_alert": "偏向工业生态与化工供应链系统，需适应非传统 CS 领域的应用场景。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -4496,144 +4581,6 @@
       }
     },
     {
-      "id": "aalto-a5728666bc",
-      "title": "Doctoral Researcher in Risk Assessment for Offshore Wind Energy Installations and Winter Navigation Ship Operations",
-      "university": "Aalto University",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Espoo / Helsinki",
-      "department": "Aalto University",
-      "deadline": "2026-12-15",
-      "posted_date": null,
-      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-risk-assessment-for-offshore-wind-energy-installations-and-winter-navigation",
-      "source": "Aalto 官网",
-      "summary": "At the Department of Energy and Mechanical Engineering, our Marine and Arctic Technology group study the analysis of risks in the dynamic interactions of maritime shipping and the functionality of critical maritime infrastructure in extreme weather conditions. We are seeking a motivated doctoral researcher to join our research group and contribute to an interdisciplinary project on the safety and resilience of...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 50,
-          "matched": false,
-          "keywords": [
-            "navigation"
-          ]
-        },
-        "track4": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 70,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "navigation"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "开展海上风电安装与极地航行船舶运营的风险评估研究。",
-        "fit_reason": "契合复杂系统建模与风险仿真计算背景。",
-        "risk_alert": "偏向海洋工程与极地航运，技术栈不够通用。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "aalto-d443b2e46d",
-      "title": "Doctoral researcher in cascading energy system risk pathways related to climate change impacts on offshore wind energy",
-      "university": "Aalto University",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Espoo / Helsinki",
-      "department": "Aalto University",
-      "deadline": "2026-12-15",
-      "posted_date": null,
-      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-cascading-energy-system-risk-pathways-related-to-climate-change-impacts-on",
-      "source": "Aalto 官网",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "mechatronics"
-          ]
-        },
-        "track4": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 70,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "mechatronics"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "通常 4 年全职",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Open positions Doctoral researcher in cascading energy system risk pathways related to climate change impacts on offshore wind energy 26.11.2026 Application closes on 15.12.2026 Unit School of Engineering Job category Doctoral Researchers At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and...",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究气候变化影响下海上风电系统能源风险级联路径的博士生岗位。",
-        "fit_reason": "契合复杂系统计算建模与仿真分析方向。",
-        "risk_alert": "偏向能源系统风险与气候影响评估，计算机系统底层结合较少。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "liu-8045205328",
       "title": "PhD Student in Automatic Control with focus on complex networks and multiagent dynamics",
       "university": "Linköping University (LiU)",
@@ -5870,71 +5817,6 @@
         "zh_summary": "奥斯陆大学实验质子治疗方向博士研究员岗位",
         "fit_reason": "其医学影像/医疗机器人相关背景可切入质子治疗的计算建模与信号处理",
         "risk_alert": "物理实验与医学放射治疗结合紧密，纯计算机背景需恶补物理知识",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uio-bfcd299c51",
-      "title": "PhD Research Fellow position in Climate Risk and Energy Systems, two positions",
-      "university": "University of Oslo (UiO)",
-      "country": "挪威",
-      "country_code": "NO",
-      "city": "Oslo",
-      "department": "University of Oslo (UiO)",
-      "deadline": null,
-      "posted_date": null,
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311337/phd-research-fellow-position-in-climate-risk-and-energy-systems-two-positions",
-      "source": "UiO (Jobbnorge)",
-      "summary": "Job title: PhD Research Fellow position in Climate Risk and Energy Systems, two positions (311337), Employer: University of Oslo, Deadline: Tuesday, December 15, 2026",
-      "tracks": {
-        "track1": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 20,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 65,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 65,
-      "track1_score": 30,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
-      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
-      "duration": "通常 3–4 年（4 年含 25% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "奥斯陆大学气候风险与能源系统方向两个博士研究员岗位",
-        "fit_reason": "其计算建模与系统仿真背景可切入能源系统数字孪生与风险建模",
-        "risk_alert": "偏向气候经济与能源系统宏观分析，AI算法深度可能不足",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -7923,69 +7805,6 @@
       }
     },
     {
-      "id": "ntnu-ce93175646",
-      "title": "PhD Candidate within thermal cycling of compact steam cycles",
-      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
-      "country": "挪威",
-      "country_code": "NO",
-      "city": "Trondheim",
-      "department": "Department of Energy and Process Engineering",
-      "deadline": "2026-12-15",
-      "posted_date": null,
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311478/phd-candidate-within-thermal-cycling-of-compact-steam-cycles",
-      "source": "NTNU (Jobbnorge)",
-      "summary": "Job title: PhD Candidate within thermal cycling of compact steam cycles (311478), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Tuesday, December 15, 2026",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 30,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
-      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
-      "duration": "通常 3–4 年（4 年含 25% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "紧凑型蒸汽循环热循环研究方向的博士候选人岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "liu-9d1bec4bb8",
       "title": "PhD student in Medical Science",
       "university": "Linköping University (LiU)",
@@ -8185,6 +8004,69 @@
       }
     },
     {
+      "id": "ntnu-b3b979ef57",
+      "title": "PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Department of Mechanical and Industrial Engineering",
+      "deadline": "2027-01-08",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313626/phd-candidate-in-safe-design-and-operation-of-liquid-hydrogen-carrier-ships",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships (313626), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Friday, January 8, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 30,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究液氢运输船的安全设计与船舶自主航行及系统操作。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-cfac2803cc",
       "title": "1-2 PhD students in Molecular Biophysics",
       "university": "Uppsala University",
@@ -8250,6 +8132,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "利用分子生物物理学研究细胞内的蛋白质相分离及相互作用。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ntnu-565f653203",
+      "title": "PhD Candidates in Nuclear Powered Ships (Up to 2 positions)",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Ålesund",
+      "department": "Department of Ocean Operations and Civil Engineering",
+      "deadline": "2027-01-20",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311239/phd-candidates-in-nuclear-powered-ships-up-to-2-positions",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: PhD Candidates in Nuclear Powered Ships (Up to 2 positions) (311239), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Wednesday, January 20, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 30,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "NTNU 招收核动力船舶设计与海洋工程方向的博士研究生。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -8327,38 +8272,48 @@
       }
     },
     {
-      "id": "dtu-2ebdb17dce",
-      "title": "PhD scholarship in Strength, Microstructure, Heat Transfer and Corrosion in a 2-Metal AM Component (MultiMAM DC-3) - DTU Construct",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUConstruct",
-      "deadline": "2027-02-05",
-      "posted_date": "2026-12-02",
-      "summary": "Join DTU and the European MultiMAM Doctoral Network to develop next-generation large-scale multi-material 3D printing (MMAM). You will. quantify the potential in MMAM for development of advanced cooling components by addressing the underexplored area of heat transfer and corrosion in multilayered MMAM parts.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8740",
-      "source": "DTU (Oracle API)",
+      "id": "chalmers-159f4b0032",
+      "title": "Doctoral student in Vehicle Aerodynamics",
+      "university": "Chalmers University of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "20260622",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15274",
+      "source": "Chalmers (ReachMee)",
+      "summary": "corresponding to 10 percent of working hours. Contract terms The Doctoral student positions are fully funded from start The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years A starting salary of 35,725 SEK per month (valid from May 1, 2026) Doctoral studies require physical presence throughout the entire study period. A valid...",
       "tracks": {
         "track1": {
           "score": 0,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "artificial intelligence"
+          ]
         },
         "track2": {
           "score": 0,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "artificial intelligence"
+          ]
         },
         "track3": {
           "score": 10,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "autonomous systems",
+            "robotics",
+            "artificial intelligence"
+          ]
         },
         "track4": {
           "score": 30,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "artificial intelligence"
+          ]
         },
         "track5": {
           "score": 0,
@@ -8371,19 +8326,23 @@
       "best_score": 30,
       "track1_score": 0,
       "is_track1": false,
-      "matched_keywords": [],
+      "matched_keywords": [
+        "autonomous systems",
+        "robotics",
+        "artificial intelligence"
+      ],
       "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4-year",
       "ects_warning": false,
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-16",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "DTU关于多金属3D打印中强度与热传导研究的博士生奖学金",
+        "zh_summary": "研究车辆空气动力学相关的工程与流体数值仿真问题。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -8510,77 +8469,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究病毒在膜上复制过程的生物物理学机制。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uppsala-1fc628d9b6",
-      "title": "PhD student in Tumour Immunology",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Department of Immunology, Genetics and Pathology",
-      "deadline": "2026-12-15",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:993807/",
-      "source": "Uppsala (Varbi)",
-      "summary": "In this project, the prospective PhD student will combine advanced single cell transcriptomics and spatial transcriptomics tools and advanced genetic modification cell and animal models, to elucidate how to sensitize triple-negative breast cancer (TNBC) cells to immunotherapy. As a PhD student, you will plan and perform experiments, analyse data, including with bioinformatic methods, and compile and present your...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 25,
-          "matched": false,
-          "keywords": [
-            "clinical",
-            "medical",
-            "pathology"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 25,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "clinical",
-        "medical",
-        "pathology"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "原文提及：SEK 500（参考：瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金））",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "结合单细胞及空间转录组学研究三阴性乳腺癌免疫疗法的博士生岗位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -9167,6 +9055,69 @@
       }
     },
     {
+      "id": "chalmers-6274b53a9d",
+      "title": "Doctoral student in Environmental Assessment of Rare Earth Magnet Supply Chains and Electric Motors",
+      "university": "Chalmers University of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "20260624",
+      "deadline": "2027-01-15",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15276",
+      "source": "Chalmers (ReachMee)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 20,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4-year",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doctoral student in Environmental Assessment of Rare Earth Magnet Supply Chains and Electric Motors Reference number REF 2026-0619 Join us for an exciting and excellent PhD journey! The transition to electric transport creates new sustainability challenges related to material supply, resource use and end-of-life management. This research explores how environmental sustainability can be assessed...",
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "评估稀土永磁供应链及电动汽车电机的环境足迹与可持续性。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-ae96c4ad42",
       "title": "Doctoral student in mathematics",
       "university": "KTH Royal Institute of Technology",
@@ -9291,6 +9242,88 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究多系统互动政治动态的创新与转型学博士生岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uppsala-d6ceede5f1",
+      "title": "Three PhD positions in theoretical physics",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala University, Department of Physics and Astronomy",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:1001004/",
+      "source": "Uppsala (Varbi)",
+      "summary": "(20%), including teaching and administrative responsibilities. The starting date is September 1, 2027, or as otherwise agreed. Duties The division plans to recruit three ambitious PhD students in theoretical physics. The main responsibility will be to carry out research: on mathematical aspects of scattering amplitudes in gravitational physics, quantum field theory and string theory; or on mathematical aspects of...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "deep learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "deep learning"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "autonomous systems",
+            "machine learning",
+            "deep learning"
+          ]
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "deep learning"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "software"
+          ]
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 20,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "autonomous systems",
+        "machine learning",
+        "deep learning"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "在物理系从事理论物理与数学物理方向的研究工作。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -9873,7 +9906,7 @@
     },
     {
       "id": "uppsala-4a409d2302",
-      "title": "PhD position in Biochemistry",
+      "title": "PhD position in biochemistry – molecular mechanisms of enzyme catalysis",
       "university": "Uppsala University",
       "country": "瑞典",
       "country_code": "SE",
@@ -9936,7 +9969,7 @@
     },
     {
       "id": "uppsala-17d2d33cc6",
-      "title": "PhD position in Biochemistry",
+      "title": "PhD position in biochemistry – protein dynamics studied by time-resolved cryo-EM",
       "university": "Uppsala University",
       "country": "瑞典",
       "country_code": "SE",
@@ -9999,7 +10032,7 @@
     },
     {
       "id": "uppsala-438e68dbfb",
-      "title": "PhD position in Biochemistry",
+      "title": "PhD position in biochemistry – photoactive proteins studied by femtosecond crystallography",
       "university": "Uppsala University",
       "country": "瑞典",
       "country_code": "SE",
@@ -10181,132 +10214,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "查尔斯顿理工有机光催化降解PFAS化学方向的博士生岗位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "helsinki-eb2dd3914c",
-      "title": "Doctoral Researcher (MSCA), Russia's Role in Promoting Illiberal Governance",
-      "university": "University of Helsinki",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "department": "University of Helsinki",
-      "deadline": "2026-12-04",
-      "posted_date": null,
-      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-%28MSCA%29%2C-Russia&apos;s-Role-in-Promoting-Illiberal-Governance/1374164457/",
-      "source": "Helsinki (SuccessFactors)",
-      "summary": "Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 10,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "通常 4 年全职",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "MSCA 博士研究员岗位，研究俄罗斯在推动非自由主义治理中的角色。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "helsinki-65c990fcae",
-      "title": "Doctoral Researcher (MSCA), Exploiting Migration to Influence and Destabilise Societies",
-      "university": "University of Helsinki",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "department": "University of Helsinki",
-      "deadline": "2026-12-11",
-      "posted_date": null,
-      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-%28MSCA%29%2C-Exploiting-Migration-to-Influence-and-Destabilise-Societies/1374784157/",
-      "source": "Helsinki (SuccessFactors)",
-      "summary": "Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 10,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "通常 4 年全职",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "MSCA 博士研究员岗位，研究利用移民影响和破坏社会稳定。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -10510,6 +10417,132 @@
       }
     },
     {
+      "id": "lund-e755c84049",
+      "title": "Doctoral student in Biotechnology",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University",
+      "deadline": "2027-01-07",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:999226/",
+      "source": "Lund (Varbi)",
+      "summary": "of the workplace The Division of Biotechnology and Applied Microbiology (BAM) is located at Kemicentrum in Lund and comprises approximately 50 researchers and teaching staff. Kemicentrum is part of the LTH campus, situated close to the university's central campus in Lund, the Biomedical Centre, Ideon Science Park, and Medicon Village, as well as MAX IV, ESS, and Science Village in Brunnshög. This location provides...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 10,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "隆德大学应用微生物学与生物技术系的纯生化湿实验博士生职位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "lund-fa4fd02e3b",
+      "title": "Doctoral student in marine environmental science by Department of earth and environmental science",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University",
+      "deadline": "2027-01-12",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:1001187/",
+      "source": "Lund (Varbi)",
+      "summary": "of the workplace The position is based at the Department of Earth and Environmental Sciences (MGeo) at Lund University. The department has over 300 employees, making it one of the largest departments in environmental and geosciences in the Nordic region. It hosts a wide range of research areas and expertise across its five divisions, creating a creative and stimulating work environment. The PhD project is part of...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 10,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "隆德大学地球与环境科学系开展海洋环境科学相关研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-f460c68048",
       "title": "Doctoral student in philosophy",
       "university": "KTH Royal Institute of Technology",
@@ -10567,73 +10600,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "KTH现代经济学中计算机技术认识论方向的哲学博士生岗位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "helsinki-39ca8e9411",
-      "title": "Doctoral Researcher (MSCA) in Microbiology / Molecular biology",
-      "university": "University of Helsinki",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "department": "University of Helsinki",
-      "deadline": "2026-11-11",
-      "posted_date": null,
-      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-%28MSCA%29-in-Microbiology-Molecular-biology/1377231357/",
-      "source": "Helsinki (SuccessFactors)",
-      "summary": "Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "clinical"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "clinical"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "3-year",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-15",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "微生物学与分子生物学领域的欧盟玛丽居里学者博士后或博士研究。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -10710,81 +10676,18 @@
       }
     },
     {
-      "id": "aarhus-18b55beb10",
-      "title": "PhD in Econometrics at the Aarhus Center for Econometrics",
-      "university": "Aarhus University (AU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Aarhus C",
-      "department": "",
-      "deadline": "2026-12-15",
-      "posted_date": "2026-11-10",
-      "summary": "The successful applicant will join the Aarhus Center for Econometrics (ACE) and develop an independent PhD project in collaboration with researchers at the center. The research will involve formulating research questions, developing econometric methods, establishing their theoretical properties, and communicating the results through research papers and presentations. Depending on the project, the work may also...",
-      "url": "https://international.au.dk/about/profile/vacant-positions/job/phd-in-econometrics-at-the-aarhus-center-for-econometrics",
-      "source": "Aarhus 官网",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "原文提及：EUR 1.106（参考：丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前））",
-      "duration": "3-year",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-11-10",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "在奥胡斯计量经济学中心开展计量经济学方法与理论的独立博士研究项目。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "chalmers-aa4b9683a3",
-      "title": "Doctoral student in synthesis and processing of solid-state electrolyte for battery",
-      "university": "Chalmers University of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "department": "20260520",
+      "id": "helsinki-39ca8e9411",
+      "title": "Doctoral Researcher (MSCA) in Microbiology / Molecular biology",
+      "university": "University of Helsinki",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Helsinki",
+      "department": "University of Helsinki",
       "deadline": "2026-12-15",
       "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15165",
-      "source": "Chalmers (ReachMee)",
-      "summary": "corresponding to 20 percent of working hours Contract terms The Doctoral student positions are fully funded from start. The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years. A starting salary of 35,725 SEK per month (valid from May 1, 2026). Doctoral studies require physical presence throughout the entire study period. A valid...",
+      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-%28MSCA%29-in-Microbiology-Molecular-biology/1377231357/",
+      "source": "Helsinki (SuccessFactors)",
+      "summary": "Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -10794,7 +10697,9 @@
         "track2": {
           "score": 0,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "clinical"
+          ]
         },
         "track3": {
           "score": 0,
@@ -10817,19 +10722,21 @@
       "best_score": 0,
       "track1_score": 0,
       "is_track1": false,
-      "matched_keywords": [],
+      "matched_keywords": [
+        "clinical"
+      ],
       "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4-year",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "3-year",
       "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "first_seen": "2026-12-05",
+      "first_seen": "2026-12-15",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "固态电池固态电解质合成与加工工艺研究的博士生岗位。",
+        "zh_summary": "微生物学与分子生物学领域的欧盟玛丽居里学者博士后或博士研究。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -11644,7 +11551,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral student in Historical Archeology Login and apply Lund University, Department of Archeology and Ancient History, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the...",
+      "summary": "Doctoral student in Historical Archeology Lund University, Department of Archeology and Ancient History, HT",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -11707,7 +11614,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral student in East and Southeast Asian Studies with a Specialisation in Korean and/or Japanese Studies Login and apply Lund University, Department of History, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to...",
+      "summary": "Doctoral student in East and Southeast Asian Studies with a Specialisation in Korean and/or Japanese Studies Lund University, Department of History, HT",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -12342,69 +12249,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "硝化纤维素加工与表征方向的化工博士生",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-82895d5b74",
-      "title": "Doctoral student (licentiate) in connection techniques for timber structures",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Architecture and Built Environment",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/992917?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Civil and Architectural Engineering with specialization in Building Materials The position is related to an EU project to research the use of lower-engineered wood into architectural structures. The current design practices favour the use of highly processed wood products (EWPs) that are narrowly optimized solutions serving as substitute to more carbon-intensive materials like concrete or...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "木结构连接技术方向的建筑材料学博士生",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -13291,6 +13135,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "专注于盐沼碳储存的地理学博士生",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "kth-82895d5b74",
+      "title": "Doctoral student (licentiate) in connection techniques for timber structures",
+      "university": "KTH Royal Institute of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Stockholm",
+      "department": "KTH Royal Institute of Technology, School of Architecture and Built Environment",
+      "deadline": "2027-01-08",
+      "posted_date": null,
+      "url": "https://www.kth.se/lediga-jobb/992917?l=en",
+      "source": "KTH (Varbi)",
+      "summary": "Third-cycle subject: Civil and Architectural Engineering with specialization in Building Materials The position is related to an EU project to research the use of lower-engineered wood into architectural structures. The current design practices favour the use of highly processed wood products (EWPs) that are narrowly optimized solutions serving as substitute to more carbon-intensive materials like concrete or...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-05",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "木结构连接技术方向的建筑材料学博士生",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -14699,6 +14606,69 @@
       }
     },
     {
+      "id": "uppsala-c5dcc55979",
+      "title": "Doktorand i genusvetenskap",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala universitet, Centrum för genusvetenskap",
+      "deadline": "2027-01-29",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:1000170/",
+      "source": "Uppsala (Varbi)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doktorand i genusvetenskap Logga in och sök jobbet Uppsala universitet, Centrum för genusvetenskap Centrum för genusvetenskap vid Uppsala universitet är en tvärvetenskaplig forsknings- och utbildningsmiljö med fokus på hur kön och genus samspelar med andra maktordningar. Här verkar närmare trettio forskare från olika discipliner, vilket skapar en dynamisk och tvärvetenskaplig forskningsmiljö....",
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "乌普萨拉大学性别研究中心招收的社会科学与人文社科类博士生。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-cb716ccd36",
       "title": "Doctoral student in sustainable environment measures for hydro power",
       "university": "KTH Royal Institute of Technology",
@@ -15329,6 +15299,69 @@
       }
     },
     {
+      "id": "ntnu-55c6b5c5a1",
+      "title": "Up to two PhD positions in artistic research",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Faculty of humanities",
+      "deadline": "2027-02-08",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313705/up-to-two-phd-positions-in-artistic-research",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: Up to two PhD positions in artistic research (313705), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Monday, February 8, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "NTNU 人文学院招收艺术研究方向的博士生职位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-031ad49a87",
       "title": "At least five PhD positions at the Department of Theology",
       "university": "Uppsala University",
@@ -15449,6 +15482,136 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "乌普萨拉大学神学系犹太思想方向博士生岗位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uppsala-3e2fd064ce",
+      "title": "PhD positions at the Faculty of Languages",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala University, Faculty of Languages",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:987056/",
+      "source": "Uppsala (Varbi)",
+      "summary": "may add up to 20%, whereby the employment is extended by the corresponding time. Please submit your application by 15 February 2027. Doctoral position in English at the Department of English Doctoral position in language description, language contact and typology, with a specialisation in Semitic, Turkic, Papuan, Austronesian or Tibeto-Burman languages at the Department of Linguistics and Philology Doctoral...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "computational"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "computational"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "乌普萨拉大学语言学与英语系招收的语言学方向博士生职位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uppsala-7cf3f8c2a0",
+      "title": "Doktorand i nordiska språk",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Språkvetenskapliga fakulteten, Institutionen för nordiska språk",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:973076/",
+      "source": "Uppsala (Varbi)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doktorand i nordiska språk Logga in och sök jobbet Språkvetenskapliga fakulteten, Institutionen för nordiska språk Beskrivning Vill du gå en forskarutbildning med stöd av kompetenta och trevliga kollegor i en internationell miljö? Letar du efter en arbetsgivare som investerar i hållbart medarbetarskap och erbjuder säkra, gynnsamma arbetsförhållanden? Vi välkomnar dig att ansöka om en...",
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "乌普萨拉大学现代语言学与北欧语言学方向的博士生职位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -15770,5 +15933,5 @@
       }
     }
   ],
-  "ai_classified_count": 235
+  "ai_classified_count": 237
 }

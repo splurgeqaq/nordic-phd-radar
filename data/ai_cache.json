@@ -4650,5 +4650,235 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "uppsala-a3e0410f21": {
+    "id": "uppsala-a3e0410f21",
+    "matched_tracks": [
+      "track2"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 90,
+      "track3": 10,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "利用 AI 技术分析全身 CT 影像，以改善转移性神经内分泌肿瘤的临床疗效评估。",
+    "fit_reason": "契合申请人的医疗影像与 AI 结合背景，研究方向高度相关。",
+    "risk_alert": "偏向临床医学影像应用，可能需要补充一定的医学领域专业知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-6af0114c16": {
+    "id": "chalmers-6af0114c16",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 0,
+      "track3": 20,
+      "track4": 85,
+      "track5": 0
+    },
+    "zh_summary": "结合计算力学、材料建模与机器学习预测铁路辙叉的退化情况。",
+    "fit_reason": "契合计算建模与机器学习背景，可开展工程系统的数据驱动预测。",
+    "risk_alert": "强依赖计算力学和材料学基础，缺乏力学背景可能需要恶补领域知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-159f4b0032": {
+    "id": "chalmers-159f4b0032",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 10,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "研究车辆空气动力学相关的工程与流体数值仿真问题。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-d6ceede5f1": {
+    "id": "uppsala-d6ceede5f1",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "在物理系从事理论物理与数学物理方向的研究工作。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-3e2fd064ce": {
+    "id": "uppsala-3e2fd064ce",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "乌普萨拉大学语言学与英语系招收的语言学方向博士生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-e755c84049": {
+    "id": "lund-e755c84049",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 10,
+      "track5": 0
+    },
+    "zh_summary": "隆德大学应用微生物学与生物技术系的纯生化湿实验博士生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-b3b979ef57": {
+    "id": "ntnu-b3b979ef57",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 30,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "研究液氢运输船的安全设计与船舶自主航行及系统操作。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-fa4fd02e3b": {
+    "id": "lund-fa4fd02e3b",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 10,
+      "track5": 0
+    },
+    "zh_summary": "隆德大学地球与环境科学系开展海洋环境科学相关研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-6274b53a9d": {
+    "id": "chalmers-6274b53a9d",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "评估稀土永磁供应链及电动汽车电机的环境足迹与可持续性。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-565f653203": {
+    "id": "ntnu-565f653203",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 20,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "NTNU 招收核动力船舶设计与海洋工程方向的博士研究生。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-c5dcc55979": {
+    "id": "uppsala-c5dcc55979",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "乌普萨拉大学性别研究中心招收的社会科学与人文社科类博士生。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-75b7920085": {
+    "id": "ntnu-75b7920085",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 0,
+      "track3": 10,
+      "track4": 80,
+      "track5": 0
+    },
+    "zh_summary": "应用 AI 方法研究工业生态学、化工系统和供应链建模与系统仿真。",
+    "fit_reason": "匹配 AI4Science 与系统建模背景，可发挥数据驱动建模能力。",
+    "risk_alert": "偏向工业生态与化工供应链系统，需适应非传统 CS 领域的应用场景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-55c6b5c5a1": {
+    "id": "ntnu-55c6b5c5a1",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "NTNU 人文学院招收艺术研究方向的博士生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-7cf3f8c2a0": {
+    "id": "uppsala-7cf3f8c2a0",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "乌普萨拉大学现代语言学与北欧语言学方向的博士生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
