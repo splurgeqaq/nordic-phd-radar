@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:09:43Z",
+  "updated_at": "2026-12-16T16:58:42Z",
   "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
   "tracks_meta": [
     {
@@ -7,14 +7,14 @@
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 28
+      "count": 30
     },
     {
       "id": "track2",
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 17
+      "count": 19
     },
     {
       "id": "track3",
@@ -28,14 +28,14 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 46
+      "count": 48
     },
     {
       "id": "track5",
       "short_name": "6G 通信 / LLM4SE / HCI",
       "name": "方向五（备选）：AI-Native 6G 通信 & LLM4SE / HCI",
       "icon": "📡",
-      "count": 11
+      "count": 12
     }
   ],
   "sources": [
@@ -50,21 +50,21 @@
       "name": "Chalmers",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 28,
-      "matched_any": 13
+      "total_phd": 30,
+      "matched_any": 14
     },
     {
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 40,
+      "total_phd": 41,
       "matched_any": 8
     },
     {
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 51,
+      "total_phd": 54,
       "matched_any": 1
     },
     {
@@ -99,7 +99,7 @@
       "name": "DTU",
       "country": "Denmark",
       "status": "ok",
-      "total_phd": 17,
+      "total_phd": 18,
       "matched_any": 3
     },
     {
@@ -113,7 +113,7 @@
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 32,
+      "total_phd": 33,
       "matched_any": 3
     },
     {
@@ -124,9 +124,9 @@
       "matched_any": 0
     }
   ],
-  "total_count": 237,
-  "matched_any_count": 91,
-  "track1_count": 28,
+  "total_count": 245,
+  "matched_any_count": 95,
+  "track1_count": 30,
   "positions": [
     {
       "id": "uppsala-a3e0410f21",
@@ -1413,6 +1413,75 @@
       }
     },
     {
+      "id": "lund-ea74d95495",
+      "title": "Doctoral student within information richness in biological tissue and how the brain networks draw advantage",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University, Department of experimental medical science",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:1000898/",
+      "source": "Lund (Varbi)",
+      "summary": "of the workplace The lab Neural Basis for Sensorimotor Control, at the Department of Experimental Medical Science, investigates neurophysiological aspects of how the brain works. One crucial aspect is how the brain interacts through the body to build world models. The work at the lab is conducted using advanced methods in neurophysiology and biomechanics, and the dynamics within those domains. We also conduct...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "medical"
+          ]
+        },
+        "track3": {
+          "score": 60,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 50,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 85,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究生物组织信息丰富度及大脑神经网络如何构建世界模型。",
+        "fit_reason": "匹配申请人的医疗机器人及神经工程交叉背景。",
+        "risk_alert": "偏向神经生理学实验，需增强生物医学数据分析能力。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "dtu-868366e916",
       "title": "PhD scholarship in training and feedback for myoelectric prosthetics - DTU Engineering Technology",
       "university": "Technical University of Denmark (DTU)",
@@ -1479,6 +1548,89 @@
         "zh_summary": "在混合现实中研究肌电假肢的用户训练与反馈评估。",
         "fit_reason": "完美契合医疗器械、康复假肢及嵌入式系统联调背景。",
         "risk_alert": "涉及较多临床用户实验与人机交互，需具备医疗领域合作意识。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "chalmers-f475ac6b47",
+      "title": "Doctoral student in privacy-preserving data stream processing for cloud and edge systems",
+      "university": "Chalmers University of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "20260615",
+      "deadline": "2027-02-28",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15267",
+      "source": "Chalmers (ReachMee)",
+      "summary": "corresponding to 20 percent of working hours Contract terms The Doctoral student positions are fully funded from start The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years A starting salary of 35,725 SEK per month (valid from May 1, 2026) Doctoral studies require physical presence throughout the entire study period. A valid...",
+      "tracks": {
+        "track1": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "distributed systems",
+            "computer architecture",
+            "edge computing",
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "cyber-physical",
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track1"
+      ],
+      "best_track": "track1",
+      "best_score": 85,
+      "track1_score": 85,
+      "is_track1": true,
+      "matched_keywords": [
+        "distributed systems",
+        "computer architecture",
+        "edge computing",
+        "machine learning",
+        "cyber-physical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4-year",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "专注于云边协同系统中的隐私保护数据流处理算法与架构研究。",
+        "fit_reason": "契合申请人在分布式系统与边缘计算领域的背景。",
+        "risk_alert": "隐私密码学理论要求较高，需补充相关数学基础。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -1627,6 +1779,80 @@
         "zh_summary": "结合密度泛函理论与机器学习构建原子间势能用于多尺度材料建模。",
         "fit_reason": "AI4Science及计算建模背景契合机器学习材料模拟。",
         "risk_alert": "涉及量子化学与材料物理底层计算，非纯AI/软件系统研究。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "dtu-f6af27784e",
+      "title": "PhD scholarship in AI-Driven Optimization of Optical Links based on Nano-Lasers - DTU Electro",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUElectro",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-12-16",
+      "summary": "As a PhD student at DTU Electro, you will develop an AI-driven optimization framework — spanning gradient-based learning, reinforcement learning, and physics-informed neural networks. And apply it to realize power-efficient transmitter and receiver architectures through both algorithm development and experimental testing.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8847",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "reinforcement learning"
+          ]
+        },
+        "track4": {
+          "score": 75,
+          "matched": true,
+          "keywords": [
+            "physics-informed"
+          ]
+        },
+        "track5": {
+          "score": 80,
+          "matched": true,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track5",
+        "track4",
+        "track1"
+      ],
+      "best_track": "track5",
+      "best_score": 80,
+      "track1_score": 70,
+      "is_track1": true,
+      "matched_keywords": [
+        "reinforcement learning",
+        "physics-informed"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用强化学习与 PINN 优化纳米激光器光通信链路及收发器架构。",
+        "fit_reason": "结合了 AI 算法与硬件通信系统的优化设计。",
+        "risk_alert": "偏向光通信物理层，需恶补光学与激光器件相关知识。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -1911,6 +2137,76 @@
         "zh_summary": "开发求解复杂时变域随机偏微分方程的新型有限元方法。",
         "fit_reason": "契合高级科学计算与数值算法背景。",
         "risk_alert": "偏应用数学与数值分析理论，工程落地属性较弱。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "lund-71b00f78fd",
+      "title": "Doctoral position in medical radiation physics",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University, unit for medical radiation physics",
+      "deadline": "2027-01-07",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:1002113/",
+      "source": "Lund (Varbi)",
+      "summary": "of the workplace At the Department of Medical Radiation Physics, both education and research are conducted across the various fields of medical radiation physics ( www.msf.lu.se/ ). In the research group for “Bio-Medical Experimental X-ray Imaging” (BEXIM) at Medical Radiation Physics, Lund University, the main focus is to develop methods and applications for x-ray microscopy and microtomography of biological...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 80,
+          "matched": true,
+          "keywords": [
+            "medical"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2",
+        "track4"
+      ],
+      "best_track": "track2",
+      "best_score": 80,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "医学辐射物理与生物医学实验 X 射线成像技术研究。",
+        "fit_reason": "契合医疗影像与计算建模的交叉背景。",
+        "risk_alert": "涉及医学放射物理学，纯 CS 背景在理论深度上存在缺口。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -7553,6 +7849,69 @@
       }
     },
     {
+      "id": "lund-97d626bbdf",
+      "title": "Post-doctoral fellow in Physics; Nanofocused X-ray Diffraction for Ferroelectric Domain Dynamics",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University, Science Faculty, Physics Department",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:981019/",
+      "source": "Lund (Varbi)",
+      "summary": "The postdoc will develop on-chip sample environments for nanoscale X-ray methods, to image domain dynamics in ferroelectric materials. These materials are characterized by the existence of domains in which there is an aligned polarization, similar to the aligned magnetic domains in ferromagnetics. In recent years, the spatial resolution of nanoscale X-ray methods has become sufficient to image individual domains,...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 40,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用纳米聚焦 X 射线衍射研究铁电材料的畴动力学。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-b5050ee25f",
       "title": "PhD student in Indology, Iranian Languages, Semitic Languages or Turkic Languages, with a specialisation in contemporary storytelling and digital methods",
       "university": "Uppsala University",
@@ -11362,7 +11721,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral student in Information Studies Login and apply Lund University, Department of Arts and Cultural Sciences, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human...",
+      "summary": "Doctoral student in Information Studies Lund University, Department of Arts and Cultural Sciences, HT",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -11425,7 +11784,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral student in Book History Login and apply Lund University, Department of Arts and Cultural Sciences, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human...",
+      "summary": "Doctoral student in Book History Lund University, Department of Arts and Cultural Sciences, HT",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -11488,7 +11847,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral student in Ethnology Login and apply Lund University, Department of Arts and Cultural Sciences, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human...",
+      "summary": "Doctoral student in Ethnology Lund University, Department of Arts and Cultural Sciences, HT",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -14302,7 +14661,6 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:985215/",
       "source": "Uppsala (Varbi)",
-      "summary": "The PhD project will address central current questions about plant life history and population dynamics, with focus on how demographic parameters (survival and reproduction) are affected by plant ageing and how environmental factors influence the same “vital rates” and thus the dynamics and distribution patterns of populations. The goals of the research will be to address key basic ecological questions and to...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -14344,6 +14702,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
+      "summary": "PhD student in plant demography Uppsala University, Department of Ecology and Genetics",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -14411,6 +14770,76 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "查尔姆斯理工大学博士生岗位，专注于高熵陶瓷材料的研究与实验。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "chalmers-0f6e50c7ea",
+      "title": "Doctoral student in Chemical-Looping reforming (CLR)",
+      "university": "Chalmers University of Technology",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "20260608",
+      "deadline": "2027-01-20",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15255",
+      "source": "Chalmers (ReachMee)",
+      "summary": "corresponding to 20 percent of working hours Contract terms The Doctoral student positions are fully funded from start The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years A starting salary of 35,725 SEK per month (valid from May 1, 2026) Doctoral studies require physical presence throughout the entire study period. A valid...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "medical"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "computational"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical",
+        "computational"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "化学链燃烧与重整（CLR）技术的博士生岗位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -14537,6 +14966,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "林雪平大学材料工程博士生，专注于燃气轮机部件的混合制造与增材修复。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uppsala-bb7c2dabe3",
+      "title": "PhD student in Microbiology",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala University, Department of Cell and Molecular Biology",
+      "deadline": "2027-01-22",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:1003025/",
+      "source": "Uppsala (Varbi)",
+      "summary": "The position involves independently conducting scientific research projects within the field of microbiology. The work includes traditional microbiological, biochemical, and molecular biological laboratory techniques, as well as bioinformatic analyses of genomic, transcriptomic, proteomic, and metabolic data. Responsibilities include: Planning, performing, and evaluating experimental research in the laboratory....",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "微生物学领域的科学研究与分子生物学、基因组学分析。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -15173,6 +15665,69 @@
       }
     },
     {
+      "id": "ntnu-68ea2b888b",
+      "title": "PhD Candidate in Quantum Mathematics",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Department of Mathematical Sciences",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312412/phd-candidate-in-quantum-mathematics",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: PhD Candidate in Quantum Mathematics (312412), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Sunday, January 31, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-16",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "量子数学方向的博士研究生岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "lund-ff55700f79",
       "title": "PhD student in Political Science, CREST-project",
       "university": "Lund University",
@@ -15499,7 +16054,7 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:987056/",
       "source": "Uppsala (Varbi)",
-      "summary": "may add up to 20%, whereby the employment is extended by the corresponding time. Please submit your application by 15 February 2027. Doctoral position in English at the Department of English Doctoral position in language description, language contact and typology, with a specialisation in Semitic, Turkic, Papuan, Austronesian or Tibeto-Burman languages at the Department of Linguistics and Philology Doctoral...",
+      "summary": "may add up to 20%, whereby the employment is extended by the corresponding time. You will find more details about the positions as well as the application requirements in the individual calls. Please apply by following one of the links below. Please submit your application by 15 February 2027. Doctoral position in English at the Department of English Doctoral position in language description, language contact and...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -15933,5 +16488,5 @@
       }
     }
   ],
-  "ai_classified_count": 237
+  "ai_classified_count": 245
 }
