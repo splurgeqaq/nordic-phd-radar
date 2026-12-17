@@ -5019,5 +5019,517 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "gu-ea465a34fe": {
+    "id": "gu-ea465a34fe",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 15,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "临床医学与医学影像前沿研究，侧重PET/SPECT/MRI/CT扫描技术。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-6f7c102e46": {
+    "id": "ltu-6f7c102e46",
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 0,
+      "track3": 80,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "面向分布式嵌入式系统的网络物理系统（CPS）与自主解决方案架构研究。",
+    "fit_reason": "契合嵌入式系统与分布式架构背景，可衔接系统软硬件设计。",
+    "risk_alert": "偏向系统架构与分布式网络，算法及AI应用侧重较少。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-fe76e81227": {
+    "id": "gu-fe76e81227",
+    "matched_tracks": [
+      "track1"
+    ],
+    "scores": {
+      "track1": 95,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 50
+    },
+    "zh_summary": "开发具有理论支撑的高效算法，加速大语言模型及推理模型的推理过程。",
+    "fit_reason": "高度契合LLM与AI系统优化主线，有较强的计算机软件与算法基础。",
+    "risk_alert": "偏向底层理论与算法证明，对系统工程实现要求较高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-df3127553e": {
+    "id": "ume-df3127553e",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 85
+    },
+    "zh_summary": "研究欺诈检测与决策支持中具有因果可信赖性的AI系统及其法律伦理问题。",
+    "fit_reason": "符合可信AI与算法应用方向，计算背景能够支持模型分析。",
+    "risk_alert": "侧重法律、政策与社会学交叉，纯技术深度可能受限。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-56a3d5c715": {
+    "id": "ltu-56a3d5c715",
+    "matched_tracks": [
+      "track1"
+    ],
+    "scores": {
+      "track1": 70,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "基于物理建模与测量节点的本地配电网电子系统设计与监测研究。",
+    "fit_reason": "契合嵌入式硬件与电子系统设计经验，能够支撑测量节点开发。",
+    "risk_alert": "强烈的电力电子与硬件背景要求，与纯AI/软件主线有一定跨度。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-5c89bd0c84": {
+    "id": "ltu-5c89bd0c84",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "利用密度泛函理论计算对化学PFAS降解过程进行计算建模与基础仿真。",
+    "fit_reason": "具备科学计算与仿真模拟能力，可切入物理化学建模。",
+    "risk_alert": "属于量子化学/材料计算领域，缺乏化学专业背景会面临理论壁垒。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-f4c61aaa82": {
+    "id": "gu-f4c61aaa82",
+    "matched_tracks": [
+      "track1",
+      "track5"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 85
+    },
+    "zh_summary": "大语言推理模型的机械可解释性研究，旨在理解高级推理的内部机制。",
+    "fit_reason": "与LLM研究背景完美匹配，具备良好的大模型算法探索切入点。",
+    "risk_alert": "偏向大模型可解释性理论研究，顶会发表竞争激烈。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-a3e2ca1aec": {
+    "id": "ume-a3e2ca1aec",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究参与先天免疫反应和宿主病原体相互作用的新型微小蛋白质功能。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-94bd9ff258": {
+    "id": "ume-94bd9ff258",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "未明确具体方向的医学与生命科学领域通用博士生招聘岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-ceb78e454e": {
+    "id": "lund-ceb78e454e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 10,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "在糖尿病与内分泌代谢板块开展脂肪细胞生物学相关实验研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-2469e45bb0": {
+    "id": "gu-2469e45bb0",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 70,
+      "track5": 0
+    },
+    "zh_summary": "利用遥感技术监测北极景观生态与水文变化的自然科学博士研究。",
+    "fit_reason": "可应用计算建模与数据分析技能处理遥感大数据。",
+    "risk_alert": "属于地理学与遥感领域，缺乏地球科学领域专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-d2414deeaf": {
+    "id": "ltu-d2414deeaf",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 70,
+      "track5": 0
+    },
+    "zh_summary": "大气科学领域的行星大气动力学、化学与物理过程建模与遥感观测。",
+    "fit_reason": "符合科学计算与数值模拟背景，可参与大气模型开发。",
+    "risk_alert": "强烈的地球与大气物理背景要求，偏离计算机主线。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-81bbc94d52": {
+    "id": "ume-81bbc94d52",
+    "matched_tracks": [
+      "track2"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 70,
+      "track3": 0,
+      "track4": 50,
+      "track5": 0
+    },
+    "zh_summary": "聚焦于颅脊髓液动力学的医学与工程交叉方向博士研究。",
+    "fit_reason": "计算建模背景可用于流体动力学与生物医学信号仿真分析。",
+    "risk_alert": "医疗生医工领域，需补充大量医学与流体力学领域专业知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-086256c4ee": {
+    "id": "ntnu-086256c4ee",
+    "matched_tracks": [
+      "track1",
+      "track5"
+    ],
+    "scores": {
+      "track1": 70,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 85
+    },
+    "zh_summary": "采用生物启发式AI方法来减缓和抑制虚假信息传播的研究。",
+    "fit_reason": "契合AI算法与自然语言/图网络处理背景，方向高度相关。",
+    "risk_alert": "社会计算与网络传播方向，顶会发表路径需结合计算社会学。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-106a63faad": {
+    "id": "ume-106a63faad",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 40,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "利用新型高通量单细胞宏基因组测序技术解决乳品腐败问题的分子生物学研究。",
+    "fit_reason": "计算生物信息学方向可利用数据分析与建模技能。",
+    "risk_alert": "属于生物信息/湿实验交叉，缺乏生物学基础难以独立开展。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-de3fd01bfd": {
+    "id": "gu-de3fd01bfd",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "海洋科学领域的Kosterhavet海带林恢复、制图与监测研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-ddc404ed6f": {
+    "id": "ume-ddc404ed6f",
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 75,
+      "track3": 0,
+      "track4": 75,
+      "track5": 0
+    },
+    "zh_summary": "利用生物物理化学方法探究膜蛋白转运背后的结构动力学机制。",
+    "fit_reason": "计算模拟与建模背景可用于分子动力学计算。",
+    "risk_alert": "属于纯生物物理实验与计算化学交叉，生物化学背景要求高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-4a16bd4c55": {
+    "id": "gu-4a16bd4c55",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "牙医学科学领域的以人为本口腔健康干预随机对照试验研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-eb3c4ecf87": {
+    "id": "gu-eb3c4ecf87",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "考古学领域的独立学术研究与知识体系构建。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-5c598e4b10": {
+    "id": "gu-5c598e4b10",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "历史学领域的历史考证与学术论文撰写。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-dbfd9632fd": {
+    "id": "ltu-dbfd9632fd",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 65,
+      "track5": 0
+    },
+    "zh_summary": "木质与生物纳米复合材料的节能制造工艺及过程-结构-性能关系研究。",
+    "fit_reason": "可应用材料多尺度仿真与计算建模背景。",
+    "risk_alert": "属于林业工程与材料科学湿实验/制备方向，不符合计算机主线。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-f703b19f0a": {
+    "id": "ume-f703b19f0a",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "社会科学领域的通用博士生招聘岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-b759978407": {
+    "id": "gu-b759978407",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "政治学领域的独立研究与学科知识发展贡献。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-44a43d44a6": {
+    "id": "gu-44a43d44a6",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 75
+    },
+    "zh_summary": "犯罪预防战略研究，聚焦儿童脆弱性、毒品市场及新兴技术应用。",
+    "fit_reason": "新兴技术分析方向可切入社会学与信息技术的交叉应用。",
+    "risk_alert": "属于社会工作与犯罪学领域，深度偏离理工科主线。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-5e50c081e4": {
+    "id": "gu-5e50c081e4",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "社会工作学领域的学术论文与博士课程研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-a5eabd91dd": {
+    "id": "gu-a5eabd91dd",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "哥德堡大学面向教学学位合作博士生的多学科研究岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-2b047c4c6e": {
+    "id": "ltu-2b047c4c6e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "吕勒奥理工大学应用地球物理学博士生岗位，结合物理与地质信息进行研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-2d9169c5ac": {
+    "id": "gu-2d9169c5ac",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "哥德堡大学经济学方向多达六个的博士生职位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-cbf3a0ffec": {
+    "id": "ume-cbf3a0ffec",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "于默奥大学分子生物学博士生岗位，研究基因组完整性与DNA修复途径。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-2e23726c71": {
+    "id": "ume-2e23726c71",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "于默奥大学法学（ rättsvetenskap ）方向博士生岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }

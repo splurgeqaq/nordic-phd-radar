@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16T16:58:42Z",
-  "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
+  "updated_at": "2026-12-17T03:36:14Z",
+  "phase": "Phase 3 (16 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
       "id": "track1",
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 30
+      "count": 35
     },
     {
       "id": "track2",
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 19
+      "count": 21
     },
     {
       "id": "track3",
       "short_name": "具身智能 / 机器人 / 自主系统",
       "name": "方向三：具身智能、机器人控制与自主系统",
       "icon": "🤖",
-      "count": 21
+      "count": 20
     },
     {
       "id": "track4",
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 48
+      "count": 54
     },
     {
       "id": "track5",
       "short_name": "6G 通信 / LLM4SE / HCI",
       "name": "方向五（备选）：AI-Native 6G 通信 & LLM4SE / HCI",
       "icon": "📡",
-      "count": 12
+      "count": 16
     }
   ],
   "sources": [
@@ -50,15 +50,15 @@
       "name": "Chalmers",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 30,
+      "total_phd": 29,
       "matched_any": 14
     },
     {
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 41,
-      "matched_any": 8
+      "total_phd": 40,
+      "matched_any": 7
     },
     {
       "name": "Lund",
@@ -71,8 +71,36 @@
       "name": "Linköping (LiU)",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 10,
-      "matched_any": 6
+      "total_phd": 9,
+      "matched_any": 5
+    },
+    {
+      "name": "Umeå",
+      "country": "Sweden",
+      "status": "ok",
+      "total_phd": 9,
+      "matched_any": 1
+    },
+    {
+      "name": "Luleå (LTU)",
+      "country": "Sweden",
+      "status": "ok",
+      "total_phd": 6,
+      "matched_any": 2
+    },
+    {
+      "name": "Karolinska (KI)",
+      "country": "Sweden",
+      "status": "ok",
+      "total_phd": 0,
+      "matched_any": 0
+    },
+    {
+      "name": "Gothenburg (GU)",
+      "country": "Sweden",
+      "status": "ok",
+      "total_phd": 13,
+      "matched_any": 2
     },
     {
       "name": "Aalto",
@@ -113,7 +141,7 @@
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 33,
+      "total_phd": 34,
       "matched_any": 3
     },
     {
@@ -124,10 +152,83 @@
       "matched_any": 0
     }
   ],
-  "total_count": 245,
-  "matched_any_count": 95,
-  "track1_count": 30,
+  "total_count": 271,
+  "matched_any_count": 107,
+  "track1_count": 35,
   "positions": [
+    {
+      "id": "gu-fe76e81227",
+      "title": "Doctoral student in algorithms for efficient large language model inference",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-04",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42048",
+      "source": "GU (ReachMee)",
+      "summary": "You will join the project Algorithmic Methods for Efficient Large Language Model Inference , led by Matti Karppa. The project develops theoretically grounded algorithms to make inference in large language models and large reasoning models faster and less resource-intensive. The research combines theoretical computer science with algorithm engineering and empirical algorithmics. Relevant tools include algebraic and...",
+      "tracks": {
+        "track1": {
+          "score": 95,
+          "matched": true,
+          "keywords": [
+            "model inference"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "large language model"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 50,
+          "matched": false,
+          "keywords": [
+            "large language model"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track1"
+      ],
+      "best_track": "track1",
+      "best_score": 95,
+      "track1_score": 95,
+      "is_track1": true,
+      "matched_keywords": [
+        "model inference"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "开发具有理论支撑的高效算法，加速大语言模型及推理模型的推理过程。",
+        "fit_reason": "高度契合LLM与AI系统优化主线，有较强的计算机软件与算法基础。",
+        "risk_alert": "偏向底层理论与算法证明，对系统工程实现要求较高。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
     {
       "id": "uppsala-a3e0410f21",
       "title": "PhD Position in Medical Imaging with a Focus on Cancer",
@@ -742,6 +843,72 @@
       }
     },
     {
+      "id": "ntnu-086256c4ee",
+      "title": "PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Department of Computer Science",
+      "deadline": "2027-01-04",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313759/phd-candidate-in-biological-inspired-ai-approaches-for-mitigating-the-spread-of-misinformation",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation (313759), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Monday, January 4, 2027",
+      "tracks": {
+        "track1": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 85,
+          "matched": true,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track5",
+        "track1"
+      ],
+      "best_track": "track5",
+      "best_score": 85,
+      "track1_score": 70,
+      "is_track1": true,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "采用生物启发式AI方法来减缓和抑制虚假信息传播的研究。",
+        "fit_reason": "契合AI算法与自然语言/图网络处理背景，方向高度相关。",
+        "risk_alert": "社会计算与网络传播方向，顶会发表路径需结合计算社会学。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-e017b249ce",
       "title": "PhD student in Machine Learning focusing on Multimodal Learning",
       "university": "Uppsala University",
@@ -1040,6 +1207,75 @@
       }
     },
     {
+      "id": "ume-df3127553e",
+      "title": "Post-doctoral researcher (2 years) within computer science with focus on causally trustworthy AI for fraud detection and decision support",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå University, Faculty of Science and Technology",
+      "deadline": "2027-01-15",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:992689/",
+      "source": "Umeå (Varbi)",
+      "summary": "and working tasks Public authorities increasingly rely on AI systems to determine whom to investigate for welfare fraud. However, the distinction between acceptable and unacceptable suspicion is not merely a statistical question but fundamentally a legal one. Despite substantial advances in fairness, uncertainty quantification, and explainable AI, determining where this boundary should be drawn remains challenging....",
+      "tracks": {
+        "track1": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "trustworthy ai"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track5"
+      ],
+      "best_track": "track5",
+      "best_score": 85,
+      "track1_score": 40,
+      "is_track1": false,
+      "matched_keywords": [
+        "trustworthy ai"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究欺诈检测与决策支持中具有因果可信赖性的AI系统及其法律伦理问题。",
+        "fit_reason": "符合可信AI与算法应用方向，计算背景能够支持模型分析。",
+        "risk_alert": "侧重法律、政策与社会学交叉，纯技术深度可能受限。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-e454dad306",
       "title": "PhD student in Scientific Computing focusing on Mixed-Precision and Energy-Efficient Algorithms",
       "university": "Uppsala University",
@@ -1192,6 +1428,84 @@
         "zh_summary": "研究深度学习与计算机视觉，处理图像几何变换的影响。",
         "fit_reason": "高度契合计算机视觉与深度学习算法背景。",
         "risk_alert": "竞争激烈，对顶会发表记录有较高期待。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-6f7c102e46",
+      "title": "PhD Student in Cyber-Physical Systems",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6137-2026",
+      "deadline": "2027-01-20",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10763",
+      "source": "LTU (ReachMee)",
+      "summary": "Cyber-Physical Systems focuses on integrated software and application architectures with implementations of massively distributed embedded systems that interact with each other and their environment to enable secure, goal-driven, autonomous and evolvable solutions. Project description How can we connect knowledge about how a battery is made with how it performs? We are seeking a PhD student to investigate this...",
+      "tracks": {
+        "track1": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "embedded systems"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "embedded"
+          ]
+        },
+        "track3": {
+          "score": 80,
+          "matched": true,
+          "keywords": [
+            "cyber-physical",
+            "embedded"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "software"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track1",
+        "track3"
+      ],
+      "best_track": "track1",
+      "best_score": 85,
+      "track1_score": 85,
+      "is_track1": true,
+      "matched_keywords": [
+        "cyber-physical",
+        "embedded"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "面向分布式嵌入式系统的网络物理系统（CPS）与自主解决方案架构研究。",
+        "fit_reason": "契合嵌入式系统与分布式架构背景，可衔接系统软硬件设计。",
+        "risk_alert": "偏向系统架构与分布式网络，算法及AI应用侧重较少。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -1548,6 +1862,78 @@
         "zh_summary": "在混合现实中研究肌电假肢的用户训练与反馈评估。",
         "fit_reason": "完美契合医疗器械、康复假肢及嵌入式系统联调背景。",
         "risk_alert": "涉及较多临床用户实验与人机交互，需具备医疗领域合作意识。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-f4c61aaa82",
+      "title": "Doctoral student in large language model interpretability",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42268",
+      "source": "GU (ReachMee)",
+      "summary": "The doctoral student will join the project Mechanistic interpretability of large reasoning models , funded by the Swedish Research Council and led by Richard Johansson. The project aims to develop methods for understanding the internal mechanisms that enable advanced reasoning capabilities in the latest generation of large language models. The research combines natural language processing and machine learning, with...",
+      "tracks": {
+        "track1": {
+          "score": 85,
+          "matched": true,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "large language model"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "large language model"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track1",
+        "track5"
+      ],
+      "best_track": "track1",
+      "best_score": 85,
+      "track1_score": 85,
+      "is_track1": true,
+      "matched_keywords": [
+        "large language model"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "大语言推理模型的机械可解释性研究，旨在理解高级推理的内部机制。",
+        "fit_reason": "与LLM研究背景完美匹配，具备良好的大模型算法探索切入点。",
+        "risk_alert": "偏向大模型可解释性理论研究，顶会发表竞争激烈。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -2758,94 +3144,6 @@
       }
     },
     {
-      "id": "uppsala-4f1c2990b3",
-      "title": "MSCA Doctoral Student in Automatic Control with a Focus on Secure Control Systems under Uncertainty",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Department of Information Technology",
-      "deadline": "2026-12-16",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:993679/",
-      "source": "Uppsala (Varbi)",
-      "summary": "The project aims to develop new theories and methods for enhancing the security of control systems in the presence of strategic, realistically constrained adversaries and probabilistic uncertainty. We seek to develop control-theoretic analysis and design algorithms that incorporate cross-layer information and account for trade-offs among nominal performance, resilience to undetectable attacks, and uncertainty for...",
-      "tracks": {
-        "track1": {
-          "score": 30,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning",
-            "embedded"
-          ]
-        },
-        "track3": {
-          "score": 75,
-          "matched": true,
-          "keywords": [
-            "cyber-physical",
-            "automatic control",
-            "control theory",
-            "control systems",
-            "embedded",
-            "machine learning"
-          ]
-        },
-        "track4": {
-          "score": 30,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track5": {
-          "score": 20,
-          "matched": false,
-          "keywords": [
-            "software"
-          ]
-        }
-      },
-      "matched_tracks": [
-        "track3"
-      ],
-      "best_track": "track3",
-      "best_score": 75,
-      "track1_score": 30,
-      "is_track1": false,
-      "matched_keywords": [
-        "cyber-physical",
-        "automatic control",
-        "control theory",
-        "control systems",
-        "embedded",
-        "machine learning"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "3 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究不确定性与恶意对抗环境下的控制系统安全理论与设计算法。",
-        "fit_reason": "具备系统控制与算法设计基础，契选自主系统的控制安全方向。",
-        "risk_alert": "偏向控制理论证明，软硬件系统实现和AI应用相对较少。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "lund-46ae87d4a9",
       "title": "Doctoral student in Traffic Safety focusing on Autonomous Vehicles and Pedestrian Safety",
       "university": "Lund University",
@@ -3602,6 +3900,71 @@
       }
     },
     {
+      "id": "ume-106a63faad",
+      "title": "PhD-student in Molecular Biology, Umeå University",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå University, Faculty of Science and Technology",
+      "deadline": "2027-01-05",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:989650/",
+      "source": "Umeå (Varbi)",
+      "summary": "of work Dairy spoilage imposes a burden on the environment and economy. This project aims to tackle dairy spoilage using a novel, high-throughput single-cell metagenomic sequencing (scMetaG) method developed by our group. Specifically, the PhD student will use scMetaG to characterize the bovine milk microbiome, with the goal of identifying single-cell biomarkers[AB1] (e.g., strains, species, genes) predictive of...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 75,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用新型高通量单细胞宏基因组测序技术解决乳品腐败问题的分子生物学研究。",
+        "fit_reason": "计算生物信息学方向可利用数据分析与建模技能。",
+        "risk_alert": "属于生物信息/湿实验交叉，缺乏生物学基础难以独立开展。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-3438acca19",
       "title": "Doctoral student in control theory for resilient dynamical systems",
       "university": "KTH Royal Institute of Technology",
@@ -3882,6 +4245,72 @@
         "zh_summary": "设计用于海洋三维成像和分类的多光谱共聚焦激光雷达系统。",
         "fit_reason": "匹配信号处理与光学系统嵌入式联调背景。",
         "risk_alert": "偏向海洋光学与硬件系统搭建，非纯软件AI方向。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ume-ddc404ed6f",
+      "title": "PhD position in Chemistry, with a specialization in Biophysical Chemistry",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå universitet, Faculty of Science and Technology",
+      "deadline": "2027-01-10",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:997206/",
+      "source": "Umeå (Varbi)",
+      "summary": "and tasks Thesis subject: Probing the structural dynamics underlying membrane protein transport. We are seeking a highly motivated PhD student to join our research group at the Department of Chemistry, Umeå University. The project focuses on understanding the molecular mechanisms of ion transporters, membrane proteins that are essential for maintaining cellular ion balance, generating electrochemical gradients, and...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2",
+        "track4"
+      ],
+      "best_track": "track2",
+      "best_score": 75,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用生物物理化学方法探究膜蛋白转运背后的结构动力学机制。",
+        "fit_reason": "计算模拟与建模背景可用于分子动力学计算。",
+        "risk_alert": "属于纯生物物理实验与计算化学交叉，生物化学背景要求高。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -4254,6 +4683,75 @@
       }
     },
     {
+      "id": "ltu-5c89bd0c84",
+      "title": "PhD Student in computational modeling of chemical PFAS destruction",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6402-2026",
+      "deadline": "2027-01-24",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10814",
+      "source": "LTU (ReachMee)",
+      "summary": "The subject comprises physics with an emphasis on calculations and simulations that are closely and widely related to applications and applied research. Project Description As PhD student you will use density functional theory computations to develop a fundamental understanding of reaction paths for the electrochemical and mechanochemical destruction of short chained PFAS and use the fundamental understanding to...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 75,
+          "matched": true,
+          "keywords": [
+            "computational"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 75,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "computational"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "command of English is mandatory.",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用密度泛函理论计算对化学PFAS降解过程进行计算建模与基础仿真。",
+        "fit_reason": "具备科学计算与仿真模拟能力，可切入物理化学建模。",
+        "risk_alert": "属于量子化学/材料计算领域，缺乏化学专业背景会面临理论壁垒。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ntnu-8a313b670e",
       "title": "PhD Candidate in Applied Perception and Appearance",
       "university": "NTNU (Norwegian Univ. of Science & Tech.)",
@@ -4526,6 +5024,71 @@
         "zh_summary": "挪威科技大学计算机系博士生，专注于复杂材质外观的计算机建模技术。",
         "fit_reason": "契合计算建模背景",
         "risk_alert": "重图形学与物理建模，深度学习算法应用比重可能较低",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-44a43d44a6",
+      "title": "Doctoral student position in Social Work with a focus on Crime Prevention (BRiC)",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-28",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41845",
+      "source": "GU (ReachMee)",
+      "summary": "This doctoral student position is part of the strategic research programme Building Resilience in Crime Prevention (BRiC): Advancing Professional Knowledge of Child Vulnerability, Drug Markets and Emerging Technologies, a collaboration between Lund University, the University of Gothenburg, Malmö University and Linnaeus University. BRiC aims to strengthen and integrate professional expertise across Sweden's crime...",
+      "tracks": {
+        "track1": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track5"
+      ],
+      "best_track": "track5",
+      "best_score": 75,
+      "track1_score": 40,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "犯罪预防战略研究，聚焦儿童脆弱性、毒品市场及新兴技术应用。",
+        "fit_reason": "新兴技术分析方向可切入社会学与信息技术的交叉应用。",
+        "risk_alert": "属于社会工作与犯罪学领域，深度偏离理工科主线。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -4877,62 +5440,53 @@
       }
     },
     {
-      "id": "liu-8045205328",
-      "title": "PhD Student in Automatic Control with focus on complex networks and multiagent dynamics",
-      "university": "Linköping University (LiU)",
+      "id": "gu-2469e45bb0",
+      "title": "Doctoral student in Natural Science, specialising in Physical Geography: Remote Sensing of Arctic Landscape Change",
+      "university": "University of Gothenburg (GU)",
       "country": "瑞典",
       "country_code": "SE",
-      "city": "Linköping",
-      "department": "LiU-2026-05148",
-      "deadline": "2026-12-16",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2026-12-18",
       "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789&job_id=30296",
-      "source": "LiU (ReachMee)",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41894",
+      "source": "GU (ReachMee)",
+      "summary": "The Arctic is warming rapidly and landscapes in the region are undergoing profound ecological and hydrological changes, particularly at the highest latitudes. These changes have implications for the uniquely cold-adapted biodiversity of the Arctic and alter ecosystem function, influencing the Earth Systems through climate-feedbacks. Two of the most widely studied processes of Arctic landscape change are “greening”...",
       "tracks": {
         "track1": {
-          "score": 40,
+          "score": 0,
           "matched": false,
           "keywords": []
         },
         "track2": {
           "score": 0,
           "matched": false,
-          "keywords": [
-            "llm"
-          ]
+          "keywords": []
         },
         "track3": {
-          "score": 70,
-          "matched": true,
-          "keywords": [
-            "automatic control"
-          ]
+          "score": 0,
+          "matched": false,
+          "keywords": []
         },
         "track4": {
-          "score": 40,
-          "matched": false,
-          "keywords": [
-            "computational"
-          ]
+          "score": 70,
+          "matched": true,
+          "keywords": []
         },
         "track5": {
           "score": 0,
           "matched": false,
-          "keywords": [
-            "llm"
-          ]
+          "keywords": []
         }
       },
       "matched_tracks": [
-        "track3"
+        "track4"
       ],
-      "best_track": "track3",
+      "best_track": "track4",
       "best_score": 70,
-      "track1_score": 40,
+      "track1_score": 0,
       "is_track1": false,
-      "matched_keywords": [
-        "automatic control"
-      ],
+      "matched_keywords": [],
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
       "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
@@ -4941,13 +5495,12 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "PhD Student in Automatic Control with focus on complex networks and multiagent dynamics Linkoping Reference number LiU-2026-05148 We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By having the courage to...",
-      "first_seen": "2026-12-05",
+      "first_seen": "2026-12-17",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "研究面向复杂网络与多智能体动态的自动控制理论与方法。",
-        "fit_reason": "契合自主系统与控制理论背景。",
-        "risk_alert": "数学理论推导要求极高，偏控制理论而非纯AI/系统。",
+        "zh_summary": "利用遥感技术监测北极景观生态与水文变化的自然科学博士研究。",
+        "fit_reason": "可应用计算建模与数据分析技能处理遥感大数据。",
+        "risk_alert": "属于地理学与遥感领域，缺乏地球科学领域专业背景。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -5093,6 +5646,71 @@
       }
     },
     {
+      "id": "ltu-d2414deeaf",
+      "title": "Two PhD Students in Atmospheric science",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "5868-2026",
+      "deadline": "2026-12-28",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10714",
+      "source": "LTU (ReachMee)",
+      "summary": "Atmospheric science deals with research on the atmosphere of Earth and other planets by modelling along with development and use of instruments for remote sensing and in situ observations. Special focus is on the atmosphere's dynamical, chemical, and physical processes, as well as better weather and climate predictions. Project description Both PhD projects address the evolution of volatile-rich surfaces on...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 70,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "大气科学领域的行星大气动力学、化学与物理过程建模与遥感观测。",
+        "fit_reason": "符合科学计算与数值模拟背景，可参与大气模型开发。",
+        "risk_alert": "强烈的地球与大气物理背景要求，偏离计算机主线。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "lund-20cbe0d3fc",
       "title": "Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies",
       "university": "Lund University",
@@ -5154,6 +5772,71 @@
         "zh_summary": "研究阿尔茨海默病中神经回路的微胶质细胞调节机制与治疗策略。",
         "fit_reason": "契合课题组生医与神经工程交叉方向。",
         "risk_alert": "涉及大量生物医学湿实验，缺乏生化背景。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ume-81bbc94d52",
+      "title": "Doktorand med inriktning kraniospinal vätskedynamik",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå universitet, Medicinska fakulteten",
+      "deadline": "2026-12-31",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:999801/",
+      "source": "Umeå (Varbi)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 50,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 70,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doktorand med inriktning kraniospinal vätskedynamik Logga in och sök jobbet Umeå universitet, Medicinska fakulteten Umeå universitet är ett av Sveriges största lärosäten med över 41 500 studenter och cirka 4 600 anställda. Vid universitetet finns en mångfald av utbildningar av hög kvalitet och världsledande forskning inom flera vetenskapsområden, och här gjordes den banbrytande upptäckten av...",
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "聚焦于颅脊髓液动力学的医学与工程交叉方向博士研究。",
+        "fit_reason": "计算建模背景可用于流体动力学与生物医学信号仿真分析。",
+        "risk_alert": "医疗生医工领域，需补充大量医学与流体力学领域专业知识。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -5376,6 +6059,85 @@
         "zh_summary": "研究电力电子驱动储能系统的自适应绝缘技术。",
         "fit_reason": "契合电力电子与嵌入式系统底层硬件联调背景。",
         "risk_alert": "偏向电力电子硬件和绝缘材料，软件算法比重较低。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-56a3d5c715",
+      "title": "PhD Student in Electronic systems with focus on physics-based modelling and measurement nodes in local distribution grids",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "5982-2026",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10746",
+      "source": "LTU (ReachMee)",
+      "summary": "Electronics systems include electronics design, measurement technology and electromagnetic compatibility for control, monitoring and instrumentation of technical processes and systems, with close connection to applications and applied research. Project description The electrification of vehicles, heating and services means that local power grids and buildings need to interact in new ways. Power is often lacking in...",
+      "tracks": {
+        "track1": {
+          "score": 70,
+          "matched": true,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "cyber-physical",
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 40,
+          "matched": false,
+          "keywords": [
+            "digital twins",
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track1"
+      ],
+      "best_track": "track1",
+      "best_score": 70,
+      "track1_score": 70,
+      "is_track1": true,
+      "matched_keywords": [
+        "cyber-physical",
+        "machine learning",
+        "digital twins"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "基于物理建模与测量节点的本地配电网电子系统设计与监测研究。",
+        "fit_reason": "契合嵌入式硬件与电子系统设计经验，能够支撑测量节点开发。",
+        "risk_alert": "强烈的电力电子与硬件背景要求，与纯AI/软件主线有一定跨度。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -5913,6 +6675,71 @@
         "zh_summary": "电池电极制造过程中的X射线成像与数据分析博士后研究",
         "fit_reason": "契合大规模数据分析、科学计算与算法建模背景",
         "risk_alert": "高度绑定同步辐射实验设施与材料物理领域，偏向物理学系",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-dbfd9632fd",
+      "title": "PhD-student in Wood and Bionanocomposites – Process-structure-property relationship of novel biobased composites",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6298-2026",
+      "deadline": "2027-01-15",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10798",
+      "source": "LTU (ReachMee)",
+      "summary": "Wood and Bionanocomposites covers the development of energy-efficient manufacturing processes of eco-friendly composite materials and products based on various biofibers in nano- and micrometer scale. More information about the subject is found here . Project description We want to expand our successful work in the field of biobased materials and increase their fundamental understanding to use in composites. This...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 65,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 65,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "木质与生物纳米复合材料的节能制造工艺及过程-结构-性能关系研究。",
+        "fit_reason": "可应用材料多尺度仿真与计算建模背景。",
+        "risk_alert": "属于林业工程与材料科学湿实验/制备方向，不符合计算机主线。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -10453,6 +11280,77 @@
       }
     },
     {
+      "id": "gu-ea465a34fe",
+      "title": "Doctoral student in Medical Science - Preclinical medical imaging – PET/SPECT/MRI/CT",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-13",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42261",
+      "source": "GU (ReachMee)",
+      "summary": "The PhD education in Medical Science comprises carrying out a scientific project and completing at least 30 credits of courses at third-cycle level. The doctoral student must also write a scientific compilation thesis or monograph corresponding to at least 120 credits. For more information about third-cycle studies at Sahlgrenska Academy, see https://www.gu.se/en/sahlgrenska-akademin/doctoral-studies Doctoral...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 15,
+          "matched": false,
+          "keywords": [
+            "medical imaging",
+            "medical",
+            "mri"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 15,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical imaging",
+        "medical",
+        "mri"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "临床医学与医学影像前沿研究，侧重PET/SPECT/MRI/CT扫描技术。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "lund-7cd2443dcc",
       "title": "Doctoral student in chemistry",
       "university": "Lund University",
@@ -10770,6 +11668,73 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究自身免疫和1型糖尿病中的免疫调节机制（免疫学与生理学）。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "lund-ceb78e454e",
+      "title": "Doctoral student in adipocyte biology",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University, Department of experimental medical science",
+      "deadline": "2027-01-06",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:1001111/",
+      "source": "Lund (Varbi)",
+      "summary": "of the workplace The PhD project will be conducted in the field of adipocyte biology led by Senior lecturer Karin Stenkula. The research group is located at the Biomedical Centre within the Diabetes, metabolism and endocrinology section, Department of Experimental Medical Sciences, Medical Faculty, Lund University, offering a stimulating and collaborative research environment with expertise in adipocyte biology,...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 10,
+          "matched": false,
+          "keywords": [
+            "medical"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 10,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "在糖尿病与内分泌代谢板块开展脂肪细胞生物学相关实验研究。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -11096,69 +12061,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "微生物学与分子生物学领域的欧盟玛丽居里学者博士后或博士研究。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "chalmers-86aba7e6bf",
-      "title": "Doctoral student in self-assembled optical microcavities",
-      "university": "Chalmers University of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "department": "20260547",
-      "deadline": "2026-12-16",
-      "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15197",
-      "source": "Chalmers (ReachMee)",
-      "summary": "corresponding to 20 percent of working hours Perform research tasks in accordance with the position details (to be discussed with the supervisor) Contract terms The Doctoral student positions are fully funded from the start. The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years. A starting salary of 35,725 SEK per month (valid...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4-year",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "自组装光学微腔研究任务的博士生岗位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -12236,6 +13138,73 @@
       }
     },
     {
+      "id": "ume-94bd9ff258",
+      "title": "PhD-student",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå University, Faculty Office of Medicine",
+      "deadline": "2026-12-20",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:995824/",
+      "source": "Umeå (Varbi)",
+      "summary": "of work About the position Eligibility requirements Other qualifications Application A complete application must include: 1. A cover letter summarizing your qualifications, scientific interests and motives for applying (max two pages) 2. CV 3. Diplomas of bachelor and Master level degrees 4. Bachelor/Master theses work/other relevant publications 5. Other merits of relevance for the position 6. Contact information...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "biomedical"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "biomedical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "未明确具体方向的医学与生命科学领域通用博士生招聘岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "lund-ea318968d3",
       "title": "Doktorand",
       "university": "Lund University",
@@ -12797,6 +13766,73 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "教育社会学方向的两个博士生职位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ume-a3e2ca1aec",
+      "title": "PhD position in Medical Science with orientation towards Molecular Biology",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå University, Faculty Office of Medicine",
+      "deadline": "2026-12-29",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:997232/",
+      "source": "Umeå (Varbi)",
+      "summary": "of tasks The PhD student will aim to discover and study the function of new small proteins (microproteins) involved in innate immune responses and host-pathogen interactions. A person who is employed as a PhD student shall primarily devote his-/or herself to his/her own education. The project and research environment will give the dedicated student the opportunity to train as a first-class researcher. Eligibility...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "medical"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "medical"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究参与先天免疫反应和宿主病原体相互作用的新型微小蛋白质功能。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -13500,6 +14536,69 @@
       }
     },
     {
+      "id": "gu-de3fd01bfd",
+      "title": "Doctoral student in Marine Science",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-07",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42152",
+      "source": "GU (ReachMee)",
+      "summary": "The doctoral project focuses on the restoration, mapping and monitoring of kelp forests in Kosterhavet, and how these activities can be developed through citizen science and collaboration between researchers, the national park administration and regional businesses. Kelp forests are important marine habitats, and the project will generate knowledge about how restoration activities can be implemented and monitored...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "海洋科学领域的Kosterhavet海带林恢复、制图与监测研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-82895d5b74",
       "title": "Doctoral student (licentiate) in connection techniques for timber structures",
       "university": "KTH Royal Institute of Technology",
@@ -14006,6 +15105,195 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究电力系统中的多种储能技术建模、实验与混合储能系统性能分析。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-4a16bd4c55",
+      "title": "Doctoral student in Odontological Science - Person-Centred Oral Health Intervention: an RCT",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-13",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42199",
+      "source": "GU (ReachMee)",
+      "summary": "The PhD education in Odontological Science comprises carrying out a scientific project and completing at least 30 credits of courses at third-cycle level. The doctoral student must also write a scientific compilation thesis or monograph corresponding to at least 120 credits. For more information about third-cycle studies at Sahlgrenska Academy, see https://www.gu.se/en/sahlgrenska-akademin/doctoral-studies Doctoral...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "牙医学科学领域的以人为本口腔健康干预随机对照试验研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-eb3c4ecf87",
+      "title": "Doctoral student in archaeology",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-14",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42244",
+      "source": "GU (ReachMee)",
+      "summary": "A doctoral student is expected to conduct research and to contribute to the development of knowledge within the discipline. Expectations towards a doctoral student include the capacity to develop independent ideas and communicate research results in oral and written form. The aim of a PhD student position is for the doctoral candidate to acquire the knowledge and skills necessary to be able to conduct research...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "考古学领域的独立学术研究与知识体系构建。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-5c598e4b10",
+      "title": "Doctoral student in history",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-14",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42246",
+      "source": "GU (ReachMee)",
+      "summary": "A doctoral student is expected to conduct research and to contribute to the development of knowledge within the discipline. Expectations towards a doctoral student include the capacity to develop independent ideas and communicate research results in oral and written form. Parts of the doctoral programme are carried out in collaboration with the National Graduate School of Historical Studies at Lund University. The...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "历史学领域的历史考证与学术论文撰写。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -14587,69 +15875,6 @@
       }
     },
     {
-      "id": "lund-a5a0b356dc",
-      "title": "Post-doctoral position in international law in the Middle East",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University",
-      "deadline": "2027-01-18",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:997507/",
-      "source": "Lund (Varbi)",
-      "summary": "The Centre for Advanced Middle Eastern Studies (CMES) coordinates the Strategic Research Area (SRA) “The Middle East in the Contemporary World” (MECW). The research program consists of four research themes: 1) Environment and sustainable development; 2) Security and sustainable peace; 3) Democratization, migration and sustainable socio-economic development; and 4) Religion, identity and culture. For more details...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-08",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "隆德大学中东研究中心国际法方向博士后研究岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "uppsala-e540b290ce",
       "title": "PhD student in plant demography",
       "university": "Uppsala University",
@@ -14661,6 +15886,7 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:985215/",
       "source": "Uppsala (Varbi)",
+      "summary": "The PhD project will address central current questions about plant life history and population dynamics, with focus on how demographic parameters (survival and reproduction) are affected by plant ageing and how environmental factors influence the same “vital rates” and thus the dynamics and distribution patterns of populations. The goals of the research will be to address key basic ecological questions and to...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -14702,7 +15928,6 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "PhD student in plant demography Uppsala University, Department of Ecology and Genetics",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -14972,6 +16197,132 @@
       }
     },
     {
+      "id": "ume-f703b19f0a",
+      "title": "PhD-student",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå University, Faculty of Social Sciences",
+      "deadline": "2027-01-22",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:999519/",
+      "source": "Umeå (Varbi)",
+      "summary": "of work About the position Eligibility requirements Other qualifications Application A complete application must include: 1. A cover letter summarizing your qualifications, scientific interests and motives for applying (max two pages) 2. CV 3. Diplomas of bachelor and Master level degrees 4. Bachelor/Master theses work/other relevant publications 5. Other merits of relevance for the position 6. Contact information...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "社会科学领域的通用博士生招聘岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-b759978407",
+      "title": "Doctoral students in Political Science",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-22",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41896",
+      "source": "GU (ReachMee)",
+      "summary": "A doctoral student conducts research and contributes to the development of knowledge within the discipline. Doctoral students are expected to develop ideas independently and communicate research findings orally and in writing. The purpose of doctoral studies is to enable students to acquire the knowledge and skills needed to conduct independent research in political science and to contribute to the development of...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "政治学领域的独立研究与学科知识发展贡献。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-bb7c2dabe3",
       "title": "PhD student in Microbiology",
       "university": "Uppsala University",
@@ -15092,6 +16443,132 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "乌普萨拉大学政治学系博士生岗位，开展政治学领域的学术研究与教学。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-5e50c081e4",
+      "title": "Doctoral student position in Social Work",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-28",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41546",
+      "source": "GU (ReachMee)",
+      "summary": "During the programme, the doctoral student is expected to complete both a thesis component and a course component, comprising compulsory and elective doctoral courses in accordance with the general syllabus and an individual study plan. During the period of doctoral studies, the thesis work will be presented and discussed at a minimum of three seminars. The programme concludes with the doctoral student defending...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "社会工作学领域的学术论文与博士课程研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-a5eabd91dd",
+      "title": "Position for collaborative doctoral students with a teaching degree, multiple subjects",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-01-29",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41854",
+      "source": "GU (ReachMee)",
+      "summary": "Doctoral education comprises four years of full-time study and leads to a doctoral degree. Collaborative doctoral students normally pursue their studies at 50% of full-time, which means that the programme takes eight years to complete. Eligibility To be eligible for the CUL Research School, applicants must hold a teaching degree. Admission to doctoral education requires general eligibility and, where applicable,...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "哥德堡大学面向教学学位合作博士生的多学科研究岗位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -15281,6 +16758,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "林雪平大学环境科学系博士生岗位，从事环境科学相关交叉学科研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-2b047c4c6e",
+      "title": "PhD Student in Applied Geophysics",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "5921-2026",
+      "deadline": "2027-01-31",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10741",
+      "source": "LTU (ReachMee)",
+      "summary": "Applied Geophysics is a topic based on physical laws and practices, which combined with geological information can be used in a variety of applications. Geophysical research at the Division of Geosciences and Environmental Engineering includes both basic and applied research in exploration, environmental and engineering applications. Project description Rex project focuses on a full multi-scale geophysical...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "吕勒奥理工大学应用地球物理学博士生岗位，结合物理与地质信息进行研究。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -15722,6 +17262,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "量子数学方向的博士研究生岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-2d9169c5ac",
+      "title": "Up to Six PhD Positions in Economics",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-02-01",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41843",
+      "source": "GU (ReachMee)",
+      "summary": "such as teaching. Eligibility To be eligible for admission, applicants must meet the requirements for basic and special eligibility outlined below. These requirements are typically met by applicants holding a master's degree in economics or a closely related field, provided that the specific credit requirements below are satisfied. Basic eligibility : applicants must hold a degree at advanced level; or have...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "English proficiency certificates (e.",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "哥德堡大学经济学方向多达六个的博士生职位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -16362,6 +17965,132 @@
       }
     },
     {
+      "id": "ume-cbf3a0ffec",
+      "title": "PhD position in Molecular Biology",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå universitet, Faculty of Science and Technology",
+      "deadline": "2027-03-01",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:995248/",
+      "source": "Umeå (Varbi)",
+      "summary": "of tasks Integrity of the genome is critical to both the development and health of humans. Our chromosomes are constantly exposed to various types of DNA damage, which if unrepaired can cause diseases such as cancer. To meet these challenges, several DNA repair pathways have evolved. The Cohn laboratory is focused on understanding how these pathways work in human cells. We have discovered several new proteins...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "于默奥大学分子生物学博士生岗位，研究基因组完整性与DNA修复途径。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ume-2e23726c71",
+      "title": "Doktorand i rättsvetenskap",
+      "university": "Umeå University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Umeå",
+      "department": "Umeå universitet, Samhällsvetenskaplig fakultet",
+      "deadline": "2027-03-10",
+      "posted_date": null,
+      "url": "https://umu.varbi.com/en/what:job/jobID:999416/",
+      "source": "Umeå (Varbi)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "Doktorand i rättsvetenskap Logga in och sök jobbet Umeå universitet, Samhällsvetenskaplig fakultet Umeå universitet är ett av Sveriges största lärosäten med över 41 500 studenter och cirka 4 600 anställda. Vid universitetet finns en mångfald av utbildningar av hög kvalitet och världsledande forskning inom flera vetenskapsområden, och här gjordes den banbrytande upptäckten av gensaxen CRISPR-Cas9...",
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "于默奥大学法学（ rättsvetenskap ）方向博士生岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uio-83c3c36b1d",
       "title": "PhD-fellowship",
       "university": "University of Oslo (UiO)",
@@ -16488,5 +18217,5 @@
       }
     }
   ],
-  "ai_classified_count": 245
+  "ai_classified_count": 271
 }
