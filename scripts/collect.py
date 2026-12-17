@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
 Nordic PhD Radar — Multi-University Collector (Adapter Architecture)
-Collects live PhD positions from 12 flagship Nordic STEM universities across
+Collects live PhD positions from 16 flagship Nordic STEM universities across
 Sweden, Finland, Denmark, and Norway using reusable ATS adapters:
-  - Varbi adapter:        KTH, Uppsala, Lund, Oulu
-  - ReachMee adapter:     Chalmers, Linköping (LiU)
+  - Varbi adapter:        KTH, Uppsala, Lund, Umeå, Karolinska (KI), Oulu
+  - ReachMee adapter:     Chalmers, Linköping (LiU), Luleå (LTU), Gothenburg (GU)
   - Jobbnorge adapter:    NTNU, University of Oslo (UiO)
   - Oracle API adapter:   DTU
   - SuccessFactors:       University of Helsinki
@@ -37,9 +37,9 @@ OUTPUT_PATH = ROOT_DIR / "docs" / "data" / "positions.json"
 PHD_TITLE_RE = re.compile(
     r"\b(phd|ph\.d\.|doctoral|doktorand|stipendiat)\b", re.IGNORECASE
 )
-# Exclude non-PhD roles that merely mention "PhD" (e.g., "PhD retreat coordinator", "PhD administrator")
+# Exclude non-PhD roles that merely mention "PhD" (e.g., "PhD retreat coordinator", "Post-doctoral fellow")
 NON_PHD_ROLE_RE = re.compile(
-    r"\b(coordinator|administrator|advisor|adviser|secretary|officer|assistant\s+professor|associate\s+professor|postdoc|postdoctoral)\b",
+    r"\b(coordinator|administrator|advisor|adviser|secretary|officer|assistant\s+professor|associate\s+professor|postdoc|post-doc|postdoctoral|post-doctoral)\b",
     re.IGNORECASE,
 )
 
@@ -905,6 +905,50 @@ def build_registry() -> list[tuple[str, str, Any]]:
                 "Linköping",
             ),
         ),
+        (
+            "Umeå",
+            "Sweden",
+            lambda: collect_varbi(
+                "Umeå University",
+                "Umeå",
+                "SE",
+                "https://umu.varbi.com/en/",
+                "Umeå",
+            ),
+        ),
+        (
+            "Luleå (LTU)",
+            "Sweden",
+            lambda: collect_reachmee(
+                "Luleå University of Technology (LTU)",
+                "LTU",
+                "SE",
+                "https://web103.reachmee.com/ext/I003/583/main?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8",
+                "Luleå",
+            ),
+        ),
+        (
+            "Karolinska (KI)",
+            "Sweden",
+            lambda: collect_varbi(
+                "Karolinska Institutet (KI)",
+                "KI",
+                "SE",
+                "https://ki.varbi.com/en/",
+                "Stockholm",
+            ),
+        ),
+        (
+            "Gothenburg (GU)",
+            "Sweden",
+            lambda: collect_reachmee(
+                "University of Gothenburg (GU)",
+                "GU",
+                "SE",
+                "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
+                "Gothenburg",
+            ),
+        ),
         # Finland (3)
         ("Aalto", "Finland", collect_aalto),
         ("Helsinki", "Finland", collect_helsinki),
@@ -958,7 +1002,7 @@ def main() -> int:
         try:
             items = fn()
             matched_any = sum(1 for x in items if x.get("matched_tracks"))
-            print(f"  -> OK: {len(items)} PhD positions ({matched_any} matched 4 tracks)", flush=True)
+            print(f"  -> OK: {len(items)} PhD positions ({matched_any} matched 5 tracks)", flush=True)
             all_positions.extend(items)
             source_stats.append(
                 {
@@ -1026,7 +1070,7 @@ def main() -> int:
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "phase": "Phase 2 (12 Nordic Universities · 4 Tracks)",
+        "phase": "Phase 3 (16 Nordic Universities · 5 Tracks)",
         "tracks_meta": tracks_meta,
         "sources": source_stats,
         "total_count": len(positions),
