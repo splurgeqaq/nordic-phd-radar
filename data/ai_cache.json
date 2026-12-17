@@ -5531,5 +5531,176 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "tampere-c53dbcb67b": {
+    "id": "tampere-c53dbcb67b",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 45,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 85
+    },
+    "zh_summary": "坦佩雷大学计算科学系招聘软件工程、DataOps和MLOps方向的博士研究员岗位。",
+    "fit_reason": "契合软件工程及机器学习运维背景，可对接AI系统管理和软件工程优化。",
+    "risk_alert": "偏向软件工程运维，缺乏传统系统架构或大模型核心算法的深度。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "utu-003af1bddb": {
+    "id": "utu-003af1bddb",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "图尔库大学机械与材料工程系招聘计算软物质领域的博士或项目研究员。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "utu-2c13b3c083": {
+    "id": "utu-2c13b3c083",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "图尔库大学参与的MSCA国际博士网络，聚焦激光微纳制造物理学和光子学工程。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "utu-01be107531": {
+    "id": "utu-01be107531",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "图尔库大学MSCA博士网络项目，开展激光与材料相互作用物理及先进传感研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-14b1bac6d0": {
+    "id": "tampere-14b1bac6d0",
+    "matched_tracks": [
+      "track1"
+    ],
+    "scores": {
+      "track1": 80,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "坦佩雷大学招聘超低功耗微电子与集成电路设计方向博士，研究智能电源管理架构。",
+    "fit_reason": "契合嵌入式系统与硬件底层驱动背景，对接软硬件协同设计。",
+    "risk_alert": "偏向纯IC设计与微电子硬件，缺乏大芯片流片或深度嵌入式软件结合的背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-63e4a23bae": {
+    "id": "tampere-63e4a23bae",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "坦佩雷大学纤维增强复合材料的多尺度测试与数值分析方向博士研究员岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-2307501ef5": {
+    "id": "tampere-2307501ef5",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "坦佩雷大学高级微电子封装方向博士，侧重超导量子计算中光链路的器件设计与微纳加工。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-e2a67c0fb0": {
+    "id": "tampere-e2a67c0fb0",
+    "matched_tracks": [
+      "track1",
+      "track5"
+    ],
+    "scores": {
+      "track1": 70,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 70
+    },
+    "zh_summary": "坦佩雷大学参与的MSCA INSIGHT博士网络计划，提供相关领域的博士生职位。",
+    "fit_reason": "综合性MSCA网络可能包含AI系统或系统软件相关课题。",
+    "risk_alert": "具体课题方向尚不明确，需进一步确认子项目是否贴近AI系统。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-0f56430f85": {
+    "id": "tampere-0f56430f85",
+    "matched_tracks": [
+      "track1"
+    ],
+    "scores": {
+      "track1": 75,
+      "track2": 0,
+      "track3": 0,
+      "track4": 40,
+      "track5": 0
+    },
+    "zh_summary": "坦佩雷大学招聘射频电路人工智能辅助设计方向的博士研究员。",
+    "fit_reason": "契合AI优化与高性能系统设计背景，可切入AI for Circuit设计。",
+    "risk_alert": "强依赖射频和微波电路专业领域知识，对EE底层专业课要求较高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "tampere-fa57280ce0": {
+    "id": "tampere-fa57280ce0",
+    "matched_tracks": [
+      "track2"
+    ],
+    "scores": {
+      "track1": 0,
+      "track2": 70,
+      "track3": 0,
+      "track4": 0,
+      "track5": 60
+    },
+    "zh_summary": "坦佩雷大学孤独症与神经特征关联研究方向的博士研究员岗位。",
+    "fit_reason": "契合神经信号处理、生物医学信号分析及脑科学计算背景。",
+    "risk_alert": "偏向心理学与神经认知科学，计算与AI建模的比重可能不足。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }

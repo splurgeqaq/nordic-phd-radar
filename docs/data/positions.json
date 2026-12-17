@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T03:36:14Z",
-  "phase": "Phase 3 (16 Nordic Universities · 5 Tracks)",
+  "updated_at": "2026-12-17T07:37:07Z",
+  "phase": "Phase 3 (19 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
       "id": "track1",
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 35
+      "count": 37
     },
     {
       "id": "track2",
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 21
+      "count": 22
     },
     {
       "id": "track3",
@@ -28,14 +28,14 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 54
+      "count": 53
     },
     {
       "id": "track5",
       "short_name": "6G 通信 / LLM4SE / HCI",
       "name": "方向五（备选）：AI-Native 6G 通信 & LLM4SE / HCI",
       "icon": "📡",
-      "count": 16
+      "count": 18
     }
   ],
   "sources": [
@@ -124,11 +124,32 @@
       "matched_any": 0
     },
     {
+      "name": "Tampere (TAU)",
+      "country": "Finland",
+      "status": "ok",
+      "total_phd": 7,
+      "matched_any": 1
+    },
+    {
+      "name": "Turku (UTU)",
+      "country": "Finland",
+      "status": "ok",
+      "total_phd": 3,
+      "matched_any": 3
+    },
+    {
+      "name": "LUT",
+      "country": "Finland",
+      "status": "ok",
+      "total_phd": 0,
+      "matched_any": 0
+    },
+    {
       "name": "DTU",
       "country": "Denmark",
       "status": "ok",
-      "total_phd": 18,
-      "matched_any": 3
+      "total_phd": 16,
+      "matched_any": 2
     },
     {
       "name": "Aarhus (AU)",
@@ -152,9 +173,9 @@
       "matched_any": 0
     }
   ],
-  "total_count": 271,
-  "matched_any_count": 107,
-  "track1_count": 35,
+  "total_count": 279,
+  "matched_any_count": 111,
+  "track1_count": 37,
   "positions": [
     {
       "id": "gu-fe76e81227",
@@ -1432,6 +1453,88 @@
       }
     },
     {
+      "id": "tampere-c53dbcb67b",
+      "title": "Doctoral Researcher (Software Engineering, DataOps and MLOps) / Väitöskirjatutkija (ohjelmistotuotanto, DataOps ja MLOps)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2027-01-18",
+      "posted_date": null,
+      "summary": "The position will be placed within the unit of Computing Sciences in Tampere University's Faculty of Information Technology and Communication Sciences. Software engineering is one of the core areas of education and research of the faculty. Read more about the research group from here: the TASE - Software Engineering Research Center . Our research center develops efficient ways to produce better quality software in...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3239&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 45,
+          "matched": false,
+          "keywords": [
+            "ai systems",
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "software engineering",
+            "software"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track5"
+      ],
+      "best_track": "track5",
+      "best_score": 85,
+      "track1_score": 45,
+      "is_track1": false,
+      "matched_keywords": [
+        "software engineering",
+        "software",
+        "ai systems",
+        "machine learning"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学计算科学系招聘软件工程、DataOps和MLOps方向的博士研究员岗位。",
+        "fit_reason": "契合软件工程及机器学习运维背景，可对接AI系统管理和软件工程优化。",
+        "risk_alert": "偏向软件工程运维，缺乏传统系统架构或大模型核心算法的深度。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ltu-6f7c102e46",
       "title": "PhD Student in Cyber-Physical Systems",
       "university": "Luleå University of Technology (LTU)",
@@ -2086,6 +2189,78 @@
         "zh_summary": "研究智能建筑中的预测控制与能源灵活性优化算法。",
         "fit_reason": "系统建模与控制算法背景契合智能建筑预测控制与优化。",
         "risk_alert": "应用场景为土木建筑与暖通空调系统，偏离核心AI/CS主线。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "tampere-14b1bac6d0",
+      "title": "Doctoral Researcher / Väitöskirjatutkija (Microelectronics/IC Design)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2026-12-21",
+      "posted_date": null,
+      "summary": "We are now looking for a Doctoral Researcher in ultra-low-power microelectronics and integrated circuit design to join our research team. The position focuses on developing advanced predictive power delivery and intelligent power management architectures, including prediction-based voltage regulators and adaptive power delivery networks, for next-generation low-power SoCs and heterogeneous processing systems. The...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3244&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 80,
+          "matched": true,
+          "keywords": [
+            "microelectronics"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "wireless"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track1"
+      ],
+      "best_track": "track1",
+      "best_score": 80,
+      "track1_score": 80,
+      "is_track1": true,
+      "matched_keywords": [
+        "microelectronics",
+        "wireless"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学招聘超低功耗微电子与集成电路设计方向博士，研究智能电源管理架构。",
+        "fit_reason": "契合嵌入式系统与硬件底层驱动背景，对接软硬件协同设计。",
+        "risk_alert": "偏向纯IC设计与微电子硬件，缺乏大芯片流片或深度嵌入式软件结合的背景。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -5357,6 +5532,78 @@
       }
     },
     {
+      "id": "tampere-0f56430f85",
+      "title": "Doctoral Researcher (AI-Driven Design of Energy-Efficient RF Circuits) / Väitöskirjatutkija (energiatehokkaiden RF-piirien tekoälyavusteinen suunnittelu)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "summary": "Future wireless and sensing systems need radio hardware that is both energy-efficient and fast to design. Power amplifiers (PAs) are among the most power-hungry blocks in a radio transmitter, yet the design of high-performance RF and millimeter-wave (mm-wave) circuits still relies on long, expert-driven iterations of circuit and electromagnetic (EM) simulation. This doctoral project combines two research directions...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3237&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 75,
+          "matched": true,
+          "keywords": [
+            "microelectronics"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "wireless"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track1"
+      ],
+      "best_track": "track1",
+      "best_score": 75,
+      "track1_score": 75,
+      "is_track1": true,
+      "matched_keywords": [
+        "microelectronics",
+        "wireless"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学招聘射频电路人工智能辅助设计方向的博士研究员。",
+        "fit_reason": "契合AI优化与高性能系统设计背景，可切入AI for Circuit设计。",
+        "risk_alert": "强依赖射频和微波电路专业领域知识，对EE底层专业课要求较高。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "chalmers-9132933800",
       "title": "Doctoral student in geometric hydrodynamics",
       "university": "Chalmers University of Technology",
@@ -5501,6 +5748,71 @@
         "zh_summary": "利用遥感技术监测北极景观生态与水文变化的自然科学博士研究。",
         "fit_reason": "可应用计算建模与数据分析技能处理遥感大数据。",
         "risk_alert": "属于地理学与遥感领域，缺乏地球科学领域专业背景。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "tampere-fa57280ce0",
+      "title": "Väitöskirjatutkija / Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2026-12-20",
+      "posted_date": null,
+      "summary": "of your previous research experience a research idea related to the themes of the project and your doctoral research interests Master's degree certificate and transcript of records, or documentation demonstrating completion of the degree. Enquiries For further information about the position please contact the project PI Heini Saarimäki, PhD ( heini.saarimaki@tuni.fi ) Application period starts: 2026-11-30 15:30...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3242&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 60,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 70,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学孤独症与神经特征关联研究方向的博士研究员岗位。",
+        "fit_reason": "契合神经信号处理、生物医学信号分析及脑科学计算背景。",
+        "risk_alert": "偏向心理学与神经认知科学，计算与AI建模的比重可能不足。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -6207,6 +6519,89 @@
       }
     },
     {
+      "id": "tampere-e2a67c0fb0",
+      "title": "PhD Positions Available under the MSCA INSIGHT Doctoral Network | EURAXESS",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2027-02-15",
+      "posted_date": null,
+      "summary": "PhD Positions Available under the MSCA INSIGHT Doctoral Network | EURAXESS We use cookies to improve the user experience of the service and for statistics. By selecting \"Accept all\" you give your consent to the use of cookies. Modify settings Necessary (required cookies for the service to work) Statistics (cookies that measure the use of the service) suomeksi Back to the job list Want to update...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3220&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 70,
+          "matched": true,
+          "keywords": [
+            "machine learning",
+            "artificial intelligence"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "signal processing",
+            "artificial intelligence"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "artificial intelligence"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "artificial intelligence"
+          ]
+        },
+        "track5": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track1",
+        "track5"
+      ],
+      "best_track": "track1",
+      "best_score": 70,
+      "track1_score": 70,
+      "is_track1": true,
+      "matched_keywords": [
+        "machine learning",
+        "artificial intelligence",
+        "signal processing"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学参与的MSCA INSIGHT博士网络计划，提供相关领域的博士生职位。",
+        "fit_reason": "综合性MSCA网络可能包含AI系统或系统软件相关课题。",
+        "risk_alert": "具体课题方向尚不明确，需进一步确认子项目是否贴近AI系统。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uio-bde43b4448",
       "title": "PhD Research Fellow in Fluid Mechanics of Droplet Flow",
       "university": "University of Oslo (UiO)",
@@ -6740,76 +7135,6 @@
         "zh_summary": "木质与生物纳米复合材料的节能制造工艺及过程-结构-性能关系研究。",
         "fit_reason": "可应用材料多尺度仿真与计算建模背景。",
         "risk_alert": "属于林业工程与材料科学湿实验/制备方向，不符合计算机主线。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-4ecb5f6ac8",
-      "title": "PhD scholarship in AI Supported Modelling of Product Architecture and Configurator for Logistics Services - DTU Construct",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUConstruct",
-      "deadline": "2027-01-16",
-      "posted_date": "2026-12-03",
-      "summary": "Want to explore how AI can support the development of smarter configurators for global logistics? Join this PhD project and work with DTU, DSV and Aalto University at the intersection of AI, engineering design and industrial innovation.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8750",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 60,
-          "matched": true,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 65,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 50,
-          "matched": false,
-          "keywords": [
-            "product architecture"
-          ]
-        }
-      },
-      "matched_tracks": [
-        "track4",
-        "track1"
-      ],
-      "best_track": "track4",
-      "best_score": 65,
-      "track1_score": 60,
-      "is_track1": true,
-      "matched_keywords": [
-        "product architecture"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-03",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究支持全球物流服务架构与配置器的AI建模方法。",
-        "fit_reason": "契合数据驱动建模与AI系统应用背景。",
-        "risk_alert": "偏向工业工程与物流管理，CS技术深度可能不足。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -7884,18 +8209,18 @@
       }
     },
     {
-      "id": "dtu-b06429e09b",
-      "title": "PhD scholarship in Biopreservation and predictive modelling for safer, sustainable ready-to-eat foods - DTU Food",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUFood",
-      "deadline": "2026-12-23",
-      "posted_date": "2026-12-03",
-      "summary": "Join us as a PhD candidate and help our mission to improve food safety and public health. We will study the use of protective cultures (PCs) in ready-to-eat chilled foods, contributing to reduced food waste and improved food safety.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8744",
-      "source": "DTU (Oracle API)",
+      "id": "tampere-63e4a23bae",
+      "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites) / Väitöskirjatutkija (Kuitulujitettujen komposiittien moniskaalainen testaus ja simulointi)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2026-12-21",
+      "posted_date": null,
+      "summary": "We are looking for one (1) Doctoral Researcher in the areas of fibre reinforced composites, experimental testing and multi-scale numerical analysis. Successful candidates will pursue a doctoral degree at Tampere University. Full-time doctoral studies are expected to be completed in three to four years. You will focus on the development of a universal numerical and empirical methodology to determine full-scale...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3241&lang=en",
+      "source": "Tampere (LAURA)",
       "tracks": {
         "track1": {
           "score": 0,
@@ -7903,7 +8228,7 @@
           "keywords": []
         },
         "track2": {
-          "score": 35,
+          "score": 0,
           "matched": false,
           "keywords": []
         },
@@ -7915,7 +8240,9 @@
         "track4": {
           "score": 40,
           "matched": false,
-          "keywords": []
+          "keywords": [
+            "simulation"
+          ]
         },
         "track5": {
           "score": 0,
@@ -7928,21 +8255,23 @@
       "best_score": 40,
       "track1_score": 0,
       "is_track1": false,
-      "matched_keywords": [],
+      "matched_keywords": [
+        "simulation"
+      ],
       "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
       "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-17",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "即食食品中保护性培养物的生物保存与预测建模博士项目。",
-        "fit_reason": "包含预测建模方向，可应用计算建模技能。",
-        "risk_alert": "本质为食品微生物学与生物保藏研究，湿实验比重大。",
+        "zh_summary": "坦佩雷大学纤维增强复合材料的多尺度测试与数值分析方向博士研究员岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -9123,6 +9452,79 @@
         "zh_summary": "IRIS项目框架下的认知科学博士生岗位。",
         "fit_reason": "申请人具有计算机背景，可尝试认知科学中的计算建模方向。",
         "risk_alert": "偏向心理学与哲学范畴，缺乏认知科学核心理论背景。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "utu-003af1bddb",
+      "title": "Doctoral researcher or Project researcher in Computational Soft Matter",
+      "university": "University of Turku (UTU)",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Turku",
+      "department": "Department of Mechanical and Materials Engineering",
+      "deadline": "2026-12-21",
+      "posted_date": "2026-11-26",
+      "summary": "The University of Turku is a world-class multidisciplinary research university that offers interesting challenges and a unique vantage point to national and international research and education.\n\nWe are currently looking for\n\none doctoral researcher/project researcher in the field of soft matter modelling to join the Computational Soft Matter group lead by...",
+      "url": "https://ats.talentadore.com/apply/doctoral-researcher-or-project-researcher-in-computational-soft-matter/ZLnGJN",
+      "source": "UTU (TalentAdore)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "high-performance computing"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 30,
+          "matched": false,
+          "keywords": [
+            "simulation",
+            "computational",
+            "high-performance computing"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 30,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "simulation",
+        "computational",
+        "high-performance computing"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-11-26",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "图尔库大学机械与材料工程系招聘计算软物质领域的博士或项目研究员。",
+        "fit_reason": "",
+        "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -15875,6 +16277,73 @@
       }
     },
     {
+      "id": "tampere-2307501ef5",
+      "title": "Doctoral Researcher (Advanced Microelectronics Packaging) / Väitöskirjatutkija (edistyneet mikroelektroniikan pakkausteknologiat)",
+      "university": "Tampere University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Tampere",
+      "department": "Tampere University",
+      "deadline": "2027-01-18",
+      "posted_date": null,
+      "summary": "The position centers on the development, fabrication, and characterization of VCSELs and MLLs for low-energy-per-bit optical links in superconducting quantum computing architectures. The role involves device design using specialized software tools, hands-on microfabrication in cleanroom environments using standard semiconductor processing techniques, electrical and optical characterization at cryogenic...",
+      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3245&lang=en",
+      "source": "Tampere (LAURA)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "microelectronics"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "microelectronics"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "通常 4 年全职",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-17",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "坦佩雷大学高级微电子封装方向博士，侧重超导量子计算中光链路的器件设计与微纳加工。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-e540b290ce",
       "title": "PhD student in plant demography",
       "university": "Uppsala University",
@@ -16380,6 +16849,83 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "微生物学领域的科学研究与分子生物学、基因组学分析。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "utu-2c13b3c083",
+      "title": "Fully Funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE",
+      "university": "University of Turku (UTU)",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Turku",
+      "department": "Department of Mechanical and Materials Engineering",
+      "deadline": "2027-01-25",
+      "posted_date": "2026-11-26",
+      "summary": "INTELLASE is an interdisciplinary European research and training network that will recruit 15 doctoral candidates to advance next-generation laser-based micro- and nanomanufacturing. The project focuses on laser-material interaction physics, photonics engineering, advanced sensing, physics-based modelling, and AI-driven intelligent process control. Through...",
+      "url": "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
+      "source": "UTU (TalentAdore)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "multi-sensor",
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "physics-informed",
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "multi-sensor",
+        "machine learning",
+        "physics-informed"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "原文提及：€4,010 per month（参考：芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant））",
+      "duration": "3 years",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-26",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "图尔库大学参与的MSCA国际博士网络，聚焦激光微纳制造物理学和光子学工程。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -18028,6 +18574,82 @@
       }
     },
     {
+      "id": "utu-01be107531",
+      "title": "Fully funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE",
+      "university": "University of Turku (UTU)",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Turku",
+      "department": "Department of Mechanical and Materials Engineering",
+      "deadline": "2027-03-01",
+      "posted_date": "2026-12-14",
+      "summary": "INTELLASE is an interdisciplinary European research and training network that will recruit 15 doctoral candidates to advance next-generation laser-based micro- and nanomanufacturing. The project focuses on laser-material interaction physics, photonics engineering, advanced sensing, physics-based modelling, and AI-driven intelligent process control. Through...",
+      "url": "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY",
+      "source": "UTU (TalentAdore)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning",
+            "signal processing"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "machine learning"
+          ]
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "physics-informed",
+            "machine learning"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "physics-informed",
+        "machine learning"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "原文提及：€4,010 per month（参考：芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant））",
+      "duration": "3 years",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-14",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "图尔库大学MSCA博士网络项目，开展激光与材料相互作用物理及先进传感研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ume-2e23726c71",
       "title": "Doktorand i rättsvetenskap",
       "university": "Umeå University",
@@ -18217,5 +18839,5 @@
       }
     }
   ],
-  "ai_classified_count": 271
+  "ai_classified_count": 279
 }
