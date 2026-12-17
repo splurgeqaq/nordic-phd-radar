@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """
 Nordic PhD Radar — Multi-University Collector (Adapter Architecture)
-Collects live PhD positions from 16 flagship Nordic STEM universities across
+Collects live PhD positions from 19 flagship Nordic STEM universities across
 Sweden, Finland, Denmark, and Norway using reusable ATS adapters:
   - Varbi adapter:        KTH, Uppsala, Lund, Umeå, Karolinska (KI), Oulu
   - ReachMee adapter:     Chalmers, Linköping (LiU), Luleå (LTU), Gothenburg (GU)
+  - TalentAdore adapter:  University of Turku (UTU), LUT University
+  - LAURA / TUNI adapter: Tampere University (TAU)
   - Jobbnorge adapter:    NTNU, University of Oslo (UiO)
   - Oracle API adapter:   DTU
   - SuccessFactors:       University of Helsinki
@@ -853,13 +855,122 @@ def collect_aarhus() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# Registry of 12 Nordic STEM Universities
+# Adapter 7: Tampere University (tuni.fi + LAURA rekrytointi)
+# ---------------------------------------------------------------------------
+
+
+def collect_tampere() -> list[dict[str, Any]]:
+    list_url = "https://www.tuni.fi/en/tau/work-with-us/open-positions"
+    html = fetch_url(list_url, timeout=18)
+    candidates: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    cards = re.findall(
+        r"<h3[^>]*>\s*<a[^>]+href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>\s*</h3>.*?Application period ends:\s*([0-9-]+)",
+        html,
+        flags=re.S | re.I,
+    )
+    for raw_url, raw_title, raw_ddl in cards:
+        title = strip_html(raw_title)
+        if not is_phd_title(title):
+            continue
+        job_url = unescape(raw_url).strip()
+        if job_url.startswith("/"):
+            job_url = "https://www.tuni.fi" + job_url
+        if "rekrytointi.com" in job_url and "lang=" not in job_url:
+            sep = "&" if "?" in job_url else "?"
+            job_url = f"{job_url}{sep}lang=en"
+        if job_url in seen:
+            continue
+        seen.add(job_url)
+
+        candidates.append(
+            {
+                "id": make_id("tampere", job_url),
+                "title": title,
+                "university": "Tampere University",
+                "country": COUNTRY_NAMES["FI"]["zh"],
+                "country_code": "FI",
+                "city": "Tampere",
+                "department": "Tampere University",
+                "deadline": normalize_date(raw_ddl),
+                "posted_date": None,
+                "summary": "",
+                "url": job_url,
+                "source": "Tampere (LAURA)",
+            }
+        )
+
+    return enrich_detail_pages(candidates)
+
+
+# ---------------------------------------------------------------------------
+# Reusable Adapter 8: TalentAdore JSON v4 (University of Turku, LUT)
+# ---------------------------------------------------------------------------
+
+
+def collect_talentadore(
+    uni_name: str,
+    short_source: str,
+    country_code: str,
+    api_url: str,
+    default_city: str,
+    include_junior_researcher: bool = False,
+) -> list[dict[str, Any]]:
+    raw = fetch_url(api_url, headers={"Accept": "application/json"}, timeout=18)
+    payload = json.loads(raw)
+    jobs = payload.get("jobs", []) if isinstance(payload, dict) else payload
+    results: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for it in jobs:
+        if not isinstance(it, dict):
+            continue
+        title = (it.get("name") or "").strip()
+        is_phd = is_phd_title(title) or (
+            include_junior_researcher and bool(re.search(r"\bjunior\s+researcher\b", title, re.I))
+        )
+        if not is_phd:
+            continue
+        job_url = (it.get("link") or "").strip()
+        if not job_url or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        full_text = (it.get("description_text") or "").strip()
+        if not full_text:
+            full_text = strip_html(it.get("description_html") or "")
+        summary = ""
+        if full_text:
+            summary = full_text[:360].rsplit(" ", 1)[0] + ("..." if len(full_text) > 360 else "")
+
+        pos = {
+            "id": make_id(short_source, job_url),
+            "title": title,
+            "university": uni_name,
+            "country": COUNTRY_NAMES[country_code]["zh"],
+            "country_code": country_code,
+            "city": (it.get("city") or "").strip() or default_city,
+            "department": (it.get("business_unit_name") or "").strip() or uni_name,
+            "deadline": normalize_date(it.get("due_date")),
+            "posted_date": normalize_date(it.get("start_date")),
+            "summary": summary,
+            "url": job_url,
+            "source": f"{short_source} (TalentAdore)",
+        }
+        results.append(analyze_position(pos, full_text or title))
+
+    return results
+
+
+# ---------------------------------------------------------------------------
+# Registry of 19 Nordic STEM Universities
 # ---------------------------------------------------------------------------
 
 
 def build_registry() -> list[tuple[str, str, Any]]:
     return [
-        # Sweden (5)
+        # Sweden (9)
         ("KTH", "Sweden", collect_kth),
         (
             "Chalmers",
@@ -949,7 +1060,7 @@ def build_registry() -> list[tuple[str, str, Any]]:
                 "Gothenburg",
             ),
         ),
-        # Finland (3)
+        # Finland (6)
         ("Aalto", "Finland", collect_aalto),
         ("Helsinki", "Finland", collect_helsinki),
         (
@@ -961,6 +1072,30 @@ def build_registry() -> list[tuple[str, str, Any]]:
                 "FI",
                 "https://oulunyliopisto.varbi.com/en/",
                 "Oulu",
+            ),
+        ),
+        ("Tampere (TAU)", "Finland", collect_tampere),
+        (
+            "Turku (UTU)",
+            "Finland",
+            lambda: collect_talentadore(
+                "University of Turku (UTU)",
+                "UTU",
+                "FI",
+                "https://ats.talentadore.com/positions/3VMfJS4/json?v=4&language=en&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
+                "Turku",
+            ),
+        ),
+        (
+            "LUT",
+            "Finland",
+            lambda: collect_talentadore(
+                "LUT University",
+                "LUT",
+                "FI",
+                "https://ats.talentadore.com/positions/ky3C8S2/json?v=4&language=en&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
+                "Lappeenranta",
+                include_junior_researcher=True,
             ),
         ),
         # Denmark (2)
@@ -1070,7 +1205,7 @@ def main() -> int:
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "phase": "Phase 3 (16 Nordic Universities · 5 Tracks)",
+        "phase": "Phase 3 (19 Nordic Universities · 5 Tracks)",
         "tracks_meta": tracks_meta,
         "sources": source_stats,
         "total_count": len(positions),
