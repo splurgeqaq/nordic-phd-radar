@@ -250,8 +250,10 @@ function updateSavedStat() {
 
 function populateUniversities() {
   const unis = Array.from(new Set((dataset.positions || []).map((p) => p.university))).sort();
+  const totalSources = (dataset.sources || []).length;
+  const label = totalSources > unis.length ? `全部有岗院校 (${unis.length}/${totalSources})` : `全部院校 (${unis.length})`;
   els.uniSelect.innerHTML =
-    `<option value="ALL">全部院校 (${unis.length})</option>` +
+    `<option value="ALL">${label}</option>` +
     unis.map((u) => `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`).join("");
 }
 
