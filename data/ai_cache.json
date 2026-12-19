@@ -6415,5 +6415,233 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "utu-57b5cc2d32": {
+    "id": "utu-57b5cc2d32",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 30,
+      "track3": 90,
+      "track4": 10,
+      "track5": 30
+    },
+    "zh_summary": "研究面向触觉丰富的机器人操作的视觉-语言-动作（VLA）模型。",
+    "fit_reason": "契合具身智能与机器人操作的主线，且涉及多模态模型背景。",
+    "risk_alert": "缺乏直接的机器人学硕士学位及复杂控制系统开发经验。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-b99ccc7482": {
+    "id": "ltu-b99ccc7482",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 20,
+      "track3": 85,
+      "track4": 10,
+      "track5": 20
+    },
+    "zh_summary": "开发具有高级自主性、能与环境和人类交互的新型机器人系统。",
+    "fit_reason": "吻合具身智能与机器人自主系统方向。",
+    "risk_alert": "需补充机器人运动学与硬件底层联调相关项目经验。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-d468618411": {
+    "id": "ltu-d468618411",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 20,
+      "track3": 85,
+      "track4": 10,
+      "track5": 20
+    },
+    "zh_summary": "开发具备高级自主交互能力的新型机器人系统与人工智能算法。",
+    "fit_reason": "与机器人控制与自主系统赛道高度契合。",
+    "risk_alert": "缺乏专门的机器人系统工程背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ltu-fa05e83f07": {
+    "id": "ltu-fa05e83f07",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 20,
+      "track3": 85,
+      "track4": 10,
+      "track5": 20
+    },
+    "zh_summary": "专注于提升机器人环境交互和自主执行任务能力的智能系统研究。",
+    "fit_reason": "契合具身智能与机器人控制主线。",
+    "risk_alert": "需证明具备扎实的机器人算法或系统联调能力。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "utu-347a7a2174": {
+    "id": "utu-347a7a2174",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 20,
+      "track3": 10,
+      "track4": 10,
+      "track5": 85
+    },
+    "zh_summary": "研究多智能体工具增强的高质量多语言大语言模型合成数据生成。",
+    "fit_reason": "申请人有 LLM 相关论文经验，切入大语言模型与数据合成方向。",
+    "risk_alert": "偏向纯自然语言处理与数据生成，与系统软硬件主线有一定跨度。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-dd2b02e52d": {
+    "id": "uppsala-dd2b02e52d",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 10,
+      "track3": 10,
+      "track4": 80,
+      "track5": 10
+    },
+    "zh_summary": "开发和应用机器学习方法处理和解释矿产勘探地球物理数据集。",
+    "fit_reason": "符合 AI4Science 与大规模数据建模的交叉方向。",
+    "risk_alert": "缺乏地球物理学与地震数据处理的专业领域背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-886db4defd": {
+    "id": "dtu-886db4defd",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 30,
+      "track3": 0,
+      "track4": 10,
+      "track5": 0
+    },
+    "zh_summary": "结合器官芯片技术与核磁共振波谱进行代谢监测的跨学科研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "aalto-739ae2d25f": {
+    "id": "aalto-739ae2d25f",
+    "matched_tracks": [
+      "track5"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 10,
+      "track3": 10,
+      "track4": 10,
+      "track5": 80
+    },
+    "zh_summary": "研究自动化决策系统中可信、忠实的可解释性方法。",
+    "fit_reason": "契合 AI 可信度与算法解释性研究方向。",
+    "risk_alert": "偏向机器学习理论与可解释性研究，系统工程属性较弱。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-7a2dc00ad8": {
+    "id": "ntnu-7a2dc00ad8",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 10,
+      "track3": 10,
+      "track4": 75,
+      "track5": 10
+    },
+    "zh_summary": "开发用于内部腐蚀风险评估的预测性机器学习与工程模型。",
+    "fit_reason": "契合计算建模与预测性 AI 建模方向。",
+    "risk_alert": "高度依赖化工与腐蚀机理背景，缺乏工业领域知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-8c34786a02": {
+    "id": "ntnu-8c34786a02",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 10,
+      "track4": 30,
+      "track5": 0
+    },
+    "zh_summary": "钛合金绝热剪切带的测试与结构力学建模研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-e2d35bd52f": {
+    "id": "uppsala-e2d35bd52f",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 10,
+      "track3": 10,
+      "track4": 80,
+      "track5": 10
+    },
+    "zh_summary": "推进光纤分布式声波传感技术在矿产勘探地震调查中的应用与建模。",
+    "fit_reason": "切入科学计算与复杂信号处理建模。",
+    "risk_alert": "缺乏声学与光纤传感等硬件及地球物理专业知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-bd3d421dd7": {
+    "id": "ntnu-bd3d421dd7",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "实验性离子浮选过程的化学工程与物理实验研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ntnu-4f93c40236": {
+    "id": "ntnu-4f93c40236",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 10,
+      "track2": 20,
+      "track3": 10,
+      "track4": 75,
+      "track5": 10
+    },
+    "zh_summary": "海洋生物声学与生态系统数学建模研究。",
+    "fit_reason": "符合计算建模与生态系统仿真方向。",
+    "risk_alert": "缺乏海洋生物学与生态学领域专业背景。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
