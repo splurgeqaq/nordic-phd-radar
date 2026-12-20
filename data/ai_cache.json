@@ -6643,5 +6643,21 @@
     "risk_alert": "缺乏海洋生物学与生态学领域专业背景。",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "uio-f5057f6bcd": {
+    "id": "uio-f5057f6bcd",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "奥斯陆大学软物质方向博士后或博士研究岗位，主要从事材料科学与物理化学相关研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }

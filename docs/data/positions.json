@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:48:22Z",
+  "updated_at": "2026-12-20T11:55:07Z",
   "phase": "Phase 3 (19 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -14,7 +14,7 @@
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 25
+      "count": 26
     },
     {
       "id": "track3",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 62
+      "count": 63
     },
     {
       "id": "track5",
@@ -168,14 +168,13 @@
     {
       "name": "Oslo (UiO)",
       "country": "Norway",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden",
-      "total_phd": 0,
+      "status": "ok",
+      "total_phd": 10,
       "matched_any": 0
     }
   ],
-  "total_count": 319,
-  "matched_any_count": 134,
+  "total_count": 329,
+  "matched_any_count": 136,
   "track1_count": 39,
   "positions": [
     {
@@ -8015,6 +8014,71 @@
       }
     },
     {
+      "id": "uio-bde43b4448",
+      "title": "PhD Research Fellow in Fluid Mechanics of Droplet Flow",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313048/phd-research-fellow-in-fluid-mechanics-of-droplet-flow",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellow in Fluid Mechanics of Droplet Flow (313048), Employer: University of Oslo, Deadline: Monday, January 4, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 70,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究液滴流动的流体力学数值模拟与计算。",
+        "fit_reason": "契合计算建模与科学计算背景。",
+        "risk_alert": "属于流体力学传统物理建模，缺乏机器学习结合点。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "chalmers-f46194ec7f",
       "title": "Doctoral student in Glycemic Variability, Cardiometabolic Health and Personalized Nutrition",
       "university": "Chalmers University of Technology",
@@ -8767,6 +8831,71 @@
         "zh_summary": "KTH电力工程与计算机系READY能力中心鲁棒电网研究博士生岗位",
         "fit_reason": "其嵌入式系统与分布式计算背景可用于电网系统仿真与鲁棒控制",
         "risk_alert": "偏向传统电力系统工程，AI/计算核心占比较低",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-9da4a50fdf",
+      "title": "PhD Research Fellow in Experimental Proton Therapy",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311986/phd-research-fellow-in-experimental-proton-therapy",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellow in Experimental Proton Therapy (311986), Employer: University of Oslo, Deadline: Thursday, December 31, 2026",
+      "tracks": {
+        "track1": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 65,
+          "matched": true,
+          "keywords": []
+        },
+        "track3": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 65,
+      "track1_score": 20,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学实验质子治疗方向博士研究员岗位",
+        "fit_reason": "其医学影像/医疗机器人相关背景可切入质子治疗的计算建模与信号处理",
+        "risk_alert": "物理实验与医学放射治疗结合紧密，纯计算机背景需恶补物理知识",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -12015,6 +12144,69 @@
       }
     },
     {
+      "id": "uio-3d7d9f96a4",
+      "title": "PhD Research Fellowship in Biophysics of Virus Replication on Membranes",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313059/phd-research-fellowship-in-biophysics-of-virus-replication-on-membranes",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellowship in Biophysics of Virus Replication on Membranes (313059), Employer: University of Oslo, Deadline: Monday, January 4, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 30,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究病毒在膜上复制过程的生物物理学机制。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "kth-db5d05df4e",
       "title": "Doctoral student in space physics",
       "university": "KTH Royal Institute of Technology",
@@ -13116,6 +13308,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "隆德大学媒体与传播学研究博士生岗位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-57b7cb4ae4",
+      "title": "Doctoral Research Fellowships in Media and Communication",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/310425/doctoral-research-fellowships-in-media-and-communication",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: Doctoral Research Fellowships in Media and Communication (310425), Employer: University of Oslo, Deadline: Friday, January 22, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 20,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学媒体与传播学博士研究员岗位",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -21618,7 +21873,385 @@
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "id": "uio-5d42bcc891",
+      "title": "Doctoral Research Fellowship in Asian Studies",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312525/doctoral-research-fellowship-in-asian-studies",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: Doctoral Research Fellowship in Asian Studies (312525), Employer: University of Oslo, Deadline: Sunday, February 14, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学亚洲研究方向博士生研究员岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-83c3c36b1d",
+      "title": "PhD-fellowship",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311207/phd-fellowship",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD-fellowship (311207), Employer: University of Oslo, Deadline: Monday, January 11, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学综合博士研究员岗位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-b489b2c766",
+      "title": "PhD Research Fellow in Epigenetics and Reproductive Science",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312746/phd-research-fellow-in-epigenetics-and-reproductive-science",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellow in Epigenetics and Reproductive Science (312746), Employer: University of Oslo, Deadline: Thursday, January 7, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学表观遗传学与生殖科学方向博士研究员岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-f5057f6bcd",
+      "title": "PhD Research Fellow in Soft Matter",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313981/phd-research-fellow-in-soft-matter",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellow in Soft Matter (313981), Employer: University of Oslo, Deadline: Sunday, January 10, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学软物质方向博士后或博士研究岗位，主要从事材料科学与物理化学相关研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-d564253dfb",
+      "title": "PhD Research Fellowships in Economics",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311287/phd-research-fellowships-in-economics",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: PhD Research Fellowships in Economics (311287), Employer: University of Oslo, Deadline: Friday, January 15, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学经济学系博士研究员岗位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uio-5535a63e58",
+      "title": "Post doctoral position: Epigenetic and epitranscriptomic regulation of early Embryo Development",
+      "university": "University of Oslo (UiO)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Oslo",
+      "department": "University of Oslo (UiO)",
+      "deadline": null,
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312702/post-doctoral-position-epigenetic-and-epitranscriptomic-regulation-of-early-embryo-development",
+      "source": "UiO (Jobbnorge)",
+      "summary": "Job title: Post doctoral position: Epigenetic and epitranscriptomic regulation of early Embryo Development (312702), Employer: University of Oslo, Deadline: Thursday, January 7, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-20",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "奥斯陆大学早期胚胎发育的表观遗传与表观转录调控博士后岗位。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
-  "ai_classified_count": 319
+  "ai_classified_count": 329
 }
