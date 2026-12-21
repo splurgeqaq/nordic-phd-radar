@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:55:07Z",
+  "updated_at": "2026-12-21T14:48:22Z",
   "phase": "Phase 3 (19 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -14,14 +14,14 @@
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 26
+      "count": 25
     },
     {
       "id": "track3",
       "short_name": "具身智能 / 机器人 / 自主系统",
       "name": "方向三：具身智能、机器人控制与自主系统",
       "icon": "🤖",
-      "count": 24
+      "count": 25
     },
     {
       "id": "track4",
@@ -50,43 +50,43 @@
       "name": "Chalmers",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 38,
+      "total_phd": 37,
       "matched_any": 18
     },
     {
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 48,
+      "total_phd": 49,
       "matched_any": 7
     },
     {
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 60,
-      "matched_any": 1
+      "total_phd": 40,
+      "matched_any": 0
     },
     {
       "name": "Linköping (LiU)",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 8,
+      "total_phd": 9,
       "matched_any": 4
     },
     {
       "name": "Umeå",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 9,
+      "total_phd": 8,
       "matched_any": 1
     },
     {
       "name": "Luleå (LTU)",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 12,
-      "matched_any": 6
+      "total_phd": 15,
+      "matched_any": 8
     },
     {
       "name": "Karolinska (KI)",
@@ -127,15 +127,15 @@
       "name": "Tampere (TAU)",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 7,
+      "total_phd": 6,
       "matched_any": 1
     },
     {
       "name": "Turku (UTU)",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 5,
-      "matched_any": 5
+      "total_phd": 4,
+      "matched_any": 4
     },
     {
       "name": "LUT",
@@ -173,7 +173,7 @@
       "matched_any": 0
     }
   ],
-  "total_count": 329,
+  "total_count": 310,
   "matched_any_count": 136,
   "track1_count": 39,
   "positions": [
@@ -1323,6 +1323,87 @@
       }
     },
     {
+      "id": "ltu-eb59d4607e",
+      "title": "PhD Student in Robotics and Artificial Intelligence",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6514-2026",
+      "deadline": "2027-01-11",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10849",
+      "source": "LTU (ReachMee)",
+      "summary": "Robotics and artificial intelligence aim to develop novel robotic systems that are characterised by advanced autonomy for improving the ability of robots to interact with the surrounding environment and humans during the execution of specific tasks. Project description The vision of RAI is aiming in closing the gap from theory to real life, while the team has a strong expertise in field robotics. Specific...",
+      "tracks": {
+        "track1": {
+          "score": 45,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track2": {
+          "score": 25,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track3": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "robotics",
+            "perception",
+            "autonomy",
+            "artificial intelligence"
+          ]
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track5": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track3"
+      ],
+      "best_track": "track3",
+      "best_score": 85,
+      "track1_score": 45,
+      "is_track1": false,
+      "matched_keywords": [
+        "robotics",
+        "perception",
+        "autonomy",
+        "artificial intelligence"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-21",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究机器人与人工智能，开发提升机器人高级自主性与人机/环境交互能力的系统。",
+        "fit_reason": "结合申请人的机器人学论文经验与嵌入式Linux底层经验，匹配度较高。",
+        "risk_alert": "需注意课题具体侧重（控制/视觉/感知）是否要求强动力学与控制理论。",
+        "model": "gemini-3.5-flash"
+      }
+    },
+    {
       "id": "ltu-b99ccc7482",
       "title": "PhD Student in Robotics and Artificial Intelligence",
       "university": "Luleå University of Technology (LTU)",
@@ -1644,6 +1725,91 @@
         "fit_reason": "高度契合具身智能与机器人控制方向。",
         "risk_alert": "偏向机器人本体及高级自主交互，软硬件联调挑战大。",
         "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-ee7e30c562",
+      "title": "PhD Student in Robotics and Artificial Intelligence",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6528-2026",
+      "deadline": "2027-01-15",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10868",
+      "source": "LTU (ReachMee)",
+      "summary": "Robotics and artificial intelligence aim to develop novel robotic systems that are characterised by advanced autonomy for improving the ability of robots to interact with the surrounding environment and humans during the execution of specific tasks. Project description You will join the RAI team and contribute to the development of next-generation soft robotic systems that can adapt to complex environments and...",
+      "tracks": {
+        "track1": {
+          "score": 45,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track2": {
+          "score": 25,
+          "matched": false,
+          "keywords": [
+            "artificial intelligence"
+          ]
+        },
+        "track3": {
+          "score": 85,
+          "matched": true,
+          "keywords": [
+            "embodied intelligence",
+            "robotics",
+            "robot",
+            "autonomy",
+            "artificial intelligence"
+          ]
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": [
+            "simulation",
+            "artificial intelligence"
+          ]
+        },
+        "track5": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track3"
+      ],
+      "best_track": "track3",
+      "best_score": 85,
+      "track1_score": 45,
+      "is_track1": false,
+      "matched_keywords": [
+        "embodied intelligence",
+        "robotics",
+        "robot",
+        "autonomy",
+        "artificial intelligence",
+        "simulation"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-21",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究具有高级自主能力的全新机器人系统，改善其与环境及人类的交互。",
+        "fit_reason": "申请人具备医疗机器人论文背景与嵌入式底层联调经验，契合机器人自主交互。",
+        "risk_alert": "需提升在机器人控制算法、具身感知或Sim2Real领域的软硬件综合实操能力。",
+        "model": "gemini-3.5-flash"
       }
     },
     {
@@ -4320,75 +4486,6 @@
       }
     },
     {
-      "id": "lund-46ae87d4a9",
-      "title": "Doctoral student in Traffic Safety focusing on Autonomous Vehicles and Pedestrian Safety",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Faculty of Engineering, Dept. of Technology and Society",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:995122/",
-      "source": "Lund (Varbi)",
-      "summary": "of the workplace The Department of Technology and Society at the Faculty of Engineering (LTH) conducts largely policy-oriented and applied research that aims to better understand and contribute to solving various societal challenges. One of the divisions at the department is Transport and Roads, which offers an international research environment with expertise in traffic safety, railway, road technology, and...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 75,
-          "matched": true,
-          "keywords": [
-            "autonomous vehicles"
-          ]
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track3"
-      ],
-      "best_track": "track3",
-      "best_score": 75,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "autonomous vehicles"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "聚焦自动驾驶汽车与行人安全的交通安全博士研究。",
-        "fit_reason": "契合具身智能与自主系统应用背景。",
-        "risk_alert": "偏交通工程与安全政策应用，算法与系统创新空间可能有限。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "lund-3137ed2a39",
       "title": "Doktorand i industriell elektroteknik med inriktning mot hybrida drivsystem för flygande farkoster",
       "university": "Lund University",
@@ -5286,6 +5383,7 @@
       "posted_date": null,
       "url": "https://lu.varbi.com/en/what:job/jobID:987542/",
       "source": "Lund (Varbi)",
+      "summary": "AI-based protein design for generating programmable protein–semiconductor two-dimensional metamaterials. The focus of the project is to utilize de novo designed proteins as nanoscale construction systems for semiconductor materials. The research combines AI-driven protein design, protein self-assembly, semiconductor nanotechnology, and solid-state physics to develop new approaches to semiconductor nanofabrication....",
       "tracks": {
         "track1": {
           "score": 20,
@@ -5330,7 +5428,6 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials Lund University",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -6973,71 +7070,6 @@
         "zh_summary": "运用微分几何与计算数学研究几何流体力学及偏微分方程。",
         "fit_reason": "计算建模与数学基础可支撑几何流体力学的计算实现。",
         "risk_alert": "偏向纯应用数学与微分几何理论，缺乏AI系统与软件工程元素。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "tampere-fa57280ce0",
-      "title": "Väitöskirjatutkija / Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
-      "university": "Tampere University",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Tampere",
-      "department": "Tampere University",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "summary": "of your previous research experience a research idea related to the themes of the project and your doctoral research interests Master's degree certificate and transcript of records, or documentation demonstrating completion of the degree. Enquiries For further information about the position please contact the project PI Heini Saarimäki, PhD ( heini.saarimaki@tuni.fi ) Application period starts: 2026-11-30 15:30...",
-      "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3242&lang=en",
-      "source": "Tampere (LAURA)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 60,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track2"
-      ],
-      "best_track": "track2",
-      "best_score": 70,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-17",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "坦佩雷大学孤独症与神经特征关联研究方向的博士研究员岗位。",
-        "fit_reason": "契合神经信号处理、生物医学信号分析及脑科学计算背景。",
-        "risk_alert": "偏向心理学与神经认知科学，计算与AI建模的比重可能不足。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -9977,69 +10009,6 @@
       }
     },
     {
-      "id": "lund-7153d3dca8",
-      "title": "Doctoral student in Traffic Safety focusing on Pedestrian and Cyclist Interactions in Shared Spaces",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Faculty of Engineering, Dept. of Technology and Society",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:995137/",
-      "source": "Lund (Varbi)",
-      "summary": "of the workplace The Department of Technology and Society at the Faculty of Engineering (LTH) conducts largely policy-oriented and applied research that aims to better understand and contribute to solving various societal challenges. One of the divisions at the department is Transport and Roads, which offers an international research environment with expertise in traffic safety, railway, road technology, and...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 45,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 45,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "专注于共享空间中行人和骑行者交互的交通安全博士生岗位。",
-        "fit_reason": "涉及自主系统与人类行为交互，与智能交通和交互有一定关联",
-        "risk_alert": "偏向交通规划与政策研究，缺乏机器人算法或具体系的 AI 研发",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "tampere-63e4a23bae",
       "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites) / Väitöskirjatutkija (Kuitulujitettujen komposiittien moniskaalainen testaus ja simulointi)",
       "university": "Tampere University",
@@ -10962,69 +10931,6 @@
       }
     },
     {
-      "id": "lund-88eccf91fa",
-      "title": "Doctoral Student in TAM metabolism",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Laboratory Medicine",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:995102/",
-      "source": "Lund (Varbi)",
-      "summary": "of the workplace The research group, led by Senior Lecturer Charlotte Rolny, conducts experimental and translational research on brain tumors and tumor dissemination. The group is part of Lund University Cancer Centre at Medicon Village and belongs to the Unit of Translational Cancer Research at the Department of Laboratory Medicine. The group studies how the tumor microenvironment influences cancer progression and...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 35,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 35,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "脑肿瘤及肿瘤播散转化医学与实验研究的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "helsinki-b7bc20258f",
       "title": "Doctoral researcher in political science",
       "university": "University of Helsinki",
@@ -11145,142 +11051,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "树木生态生理学或生物地球化学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-bdbd47e721",
-      "title": "Doctoral student in Cognitive Science within the project IRIS",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Philosophy, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987616/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 30,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Cognitive Science within the project IRIS Lund University, Department of Philosophy, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "IRIS项目框架下的认知科学博士生岗位。",
-        "fit_reason": "申请人具有计算机背景，可尝试认知科学中的计算建模方向。",
-        "risk_alert": "偏向心理学与哲学范畴，缺乏认知科学核心理论背景。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "utu-003af1bddb",
-      "title": "Doctoral researcher or Project researcher in Computational Soft Matter",
-      "university": "University of Turku (UTU)",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Turku",
-      "department": "Department of Mechanical and Materials Engineering",
-      "deadline": "2026-12-21",
-      "posted_date": "2026-11-26",
-      "summary": "The University of Turku is a world-class multidisciplinary research university that offers interesting challenges and a unique vantage point to national and international research and education.\n\nWe are currently looking for\n\none doctoral researcher/project researcher in the field of soft matter modelling to join the Computational Soft Matter group lead by...",
-      "url": "https://ats.talentadore.com/apply/doctoral-researcher-or-project-researcher-in-computational-soft-matter/ZLnGJN",
-      "source": "UTU (TalentAdore)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "high-performance computing"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 30,
-          "matched": false,
-          "keywords": [
-            "simulation",
-            "computational",
-            "high-performance computing"
-          ]
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 30,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "simulation",
-        "computational",
-        "high-performance computing"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "通常 4 年全职",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-11-26",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "图尔库大学机械与材料工程系招聘计算软物质领域的博士或项目研究员。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -12337,78 +12107,6 @@
       }
     },
     {
-      "id": "chalmers-4cbfb82531",
-      "title": "Doctoral student in the Foundations of Cryptography",
-      "university": "Chalmers University of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "department": "20260387",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15017",
-      "source": "Chalmers (ReachMee)",
-      "summary": "corresponding to 20 percent of working hours Contract terms The Doctoral student positions are fully funded from start. The position is a fixed-term appointment of four years, with the possibility to teach up to 20%, which extends the position up to five years. A starting salary of 35,725 SEK per month (valid from May 1, 2026). Doctoral studies require physical presence throughout the entire study period. A valid...",
-      "tracks": {
-        "track1": {
-          "score": 20,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "embedded"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "embedded"
-          ]
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "software"
-          ]
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 20,
-      "track1_score": 20,
-      "is_track1": false,
-      "matched_keywords": [
-        "embedded",
-        "software"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4-year",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "专注于密码学基础理论研究的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "lund-125f4c65b4",
       "title": "Doctoral student in Biochemistry",
       "university": "Lund University",
@@ -13040,6 +12738,69 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "ltu-8ae5f81747",
+      "title": "PhD student in Energy Engineering – Model-based scenario analysis to support young people’s futures thinking",
+      "university": "Luleå University of Technology (LTU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Luleå",
+      "department": "6401-2026",
+      "deadline": "2027-02-01",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10855",
+      "source": "LTU (ReachMee)",
+      "summary": "Energy Engineering concerns the development of technologies and processes in order to build a sustainable energy supply. The research focuses on bioenergy technologies and energy efficiency in industry and society. Project description You will be part of an interdisciplinary project that brings together energy systems analysis, energy humanities and critical design to explore alternative energy futures and...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 20,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 20,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-21",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "能源工程博士：基于情景模型分析支持青年人群的未来思维与决策研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash"
       }
     },
     {
@@ -14086,6 +13847,69 @@
       }
     },
     {
+      "id": "liu-8af9cafe19",
+      "title": "PhD student in sustainable systems: mobilising urban and peri-urban organic resources for biogas production",
+      "university": "Linköping University (LiU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Linköping",
+      "department": "IEI-2026-00889",
+      "deadline": "2027-02-01",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789&job_id=30462",
+      "source": "LiU (ReachMee)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 15,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 15,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "5-year",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "summary": "PhD student in sustainable systems: mobilising urban and peri-urban organic resources for biogas production Linkoping Reference number IEI-2026-00889 We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By...",
+      "first_seen": "2026-12-21",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "评估与调动城乡有机资源用于沼气生产的可持续系统工程研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash"
+      }
+    },
+    {
       "id": "chalmers-8cb3dcc941",
       "title": "Doctoral student in organic photocatalysis for PFAS destruction",
       "university": "Chalmers University of Technology",
@@ -14669,8 +14493,8 @@
       }
     },
     {
-      "id": "helsinki-6d41be5c3e",
-      "title": "Doctoral Researcher in Economics 1 1",
+      "id": "helsinki-adad974183",
+      "title": "Doctoral Researcher in Economics",
       "university": "University of Helsinki",
       "country": "芬兰",
       "country_code": "FI",
@@ -14678,7 +14502,7 @@
       "department": "University of Helsinki",
       "deadline": "2026-12-18",
       "posted_date": null,
-      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Economics-1-1/1380573757/",
+      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Economics/1380573757/",
       "source": "Helsinki (SuccessFactors)",
       "summary": "may also include teaching and other duties up to 5% of your annual working hours. The employment contract will be subject to a probationary period of six months. We will offer you: • The opportunity to work in an international multidisciplinary research community • High-quality research infrastructure and support • Occupational health services and other comprehensive staff benefits • A competitive salary The salary...",
       "tracks": {
@@ -14716,19 +14540,19 @@
       "matched_keywords": [],
       "contract_type": "salaried_employment",
       "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "原文提及：€2,600（参考：芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant））",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
       "duration": "通常 4 年全职",
       "ects_warning": false,
       "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": true,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-21",
       "classified_by": "gemini",
       "ai_analysis": {
-        "zh_summary": "经济学领域的博士研究岗位。",
+        "zh_summary": "赫尔辛基大学经济学博士岗位，从事经济学相关领域研究与教学辅助。",
         "fit_reason": "",
         "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.5-flash"
       }
     },
     {
@@ -14796,1081 +14620,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "转录分子生物学方向的博士研究人员岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-19943de681",
-      "title": "Doctoral student in Theoretical Philosophy",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Philosophy, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986205/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Theoretical Philosophy Login and apply Lund University, Department of Philosophy, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition....",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "理论哲学方向的博士生研究岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-04448fce4d",
-      "title": "Doctoral student in Film Studies",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986577/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Film Studies Login and apply Lund University, Centre for Languages and Literature, HT Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition....",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "电影研究方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-4ef6ba2ad5",
-      "title": "Doctoral student in Scandinavian Languages",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986669/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Scandinavian Languages Lund University, Centre for Languages and Literature, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "斯堪的纳维亚语言方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-ffaf85cc6f",
-      "title": "Doctoral student in French Studies with a specialisation in Language Didactics, in French Studies with a specialisation in Linguistics or in Italian Studies with a specialisation in Linguistics",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986687/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in French Studies with a specialisation in Language Didactics, in French Studies with a specialisation in Linguistics or in Italian Studies with a specialisation in Linguistics Lund University, Centre for Languages and Literature, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "法语语言教学法、语言学或意大利语语言学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-7ec0fed400",
-      "title": "Doctoral student in English Language and Linguistics",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986697/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in English Language and Linguistics Lund University, Centre for Languages and Literature, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "英语语言与语言学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-cd447adbef",
-      "title": "Doctoral student in Semitic Languages",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986725/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Semitic Languages Lund University, Centre for Languages and Literature, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "闪米特语言学博士生岗位，研究古代或现代闪米特语族相关语言与文学。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-27e78d745d",
-      "title": "Doctoral student in General Linguistics, Phonetics, Japanese, Cognitive Semiotics or Rhetoric",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Languages and Literature, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986731/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in General Linguistics, Phonetics, Japanese, Cognitive Semiotics or Rhetoric Lund University, Centre for Languages and Literature, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "普通语言学、语音学、日语、认知符号学或修辞学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-5f3d418ddc",
-      "title": "Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Theology and Religious Studies, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986946/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies Lund University, Centre for Theology and Religious Studies, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "系统神学或全球基督教与宗教间关系博士岗位，聚焦多元社会的政治神学。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-a9908f7c2d",
-      "title": "Doctoral student in Information Studies",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Arts and Cultural Sciences, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986951/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Information Studies Lund University, Department of Arts and Cultural Sciences, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "信息学（Information Studies）方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-8fd7a3d458",
-      "title": "Doctoral student in Book History",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Arts and Cultural Sciences, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:986960/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Book History Lund University, Department of Arts and Cultural Sciences, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "书籍史（Book History）方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-17a0ff1754",
-      "title": "Doctoral student in Ethnology",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Arts and Cultural Sciences, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987600/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Ethnology Lund University, Department of Arts and Cultural Sciences, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "民族学（Ethnology）方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-5ba4353c29",
-      "title": "Doctoral student in Historical Archeology",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Archeology and Ancient History, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987607/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Historical Archeology Lund University, Department of Archeology and Ancient History, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "历史考古学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-7dc7308549",
-      "title": "Doctoral student in East and Southeast Asian Studies with a Specialisation in Korean and/or Japanese Studies",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of History, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987613/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in East and Southeast Asian Studies with a Specialisation in Korean and/or Japanese Studies Lund University, Department of History, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "东亚与东南亚研究博士生岗位，专门研究韩国和/或日本。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-f634247f57",
-      "title": "Doctoral student in history",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of History, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987627/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in history Lund University, Department of History, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "历史学方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-5879e122fe",
-      "title": "Doctoral student in Church History",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Centre for Theology and Religious Studies, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987629/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral student in Church History Lund University, Centre for Theology and Religious Studies, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "教会史方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-6ab9f4fb5f",
-      "title": "Doctoral Student in Educational Sciences specialization in Science Education",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Department of Educational Sciences, HT",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:987634/",
-      "source": "Lund (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doctoral Student in Educational Sciences specialization in Science Education Lund University, Department of Educational Sciences, HT",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "教育科学博士生岗位，专注于科学教育（Science Education）。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "ume-94bd9ff258",
-      "title": "PhD-student",
-      "university": "Umeå University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Umeå",
-      "department": "Umeå University, Faculty Office of Medicine",
-      "deadline": "2026-12-20",
-      "posted_date": null,
-      "url": "https://umu.varbi.com/en/what:job/jobID:995824/",
-      "source": "Umeå (Varbi)",
-      "summary": "of work About the position Eligibility requirements Other qualifications Application A complete application must include: 1. A cover letter summarizing your qualifications, scientific interests and motives for applying (max two pages) 2. CV 3. Diplomas of bachelor and Master level degrees 4. Bachelor/Master theses work/other relevant publications 5. Other merits of relevance for the position 6. Contact information...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "biomedical"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "biomedical"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-17",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "未明确具体方向的医学与生命科学领域通用博士生招聘岗位。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -16123,69 +14872,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "生物学方向博士生，研究港湾鼠海豚生态学",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-27dee2cd13",
-      "title": "Doctoral student in product policies and circular economy",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University",
-      "deadline": "2026-12-25",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:997539/",
-      "source": "Lund (Varbi)",
-      "summary": "The doctoral student will support research in several ongoing research projects related to policies supporting the transition to a circular economy. The focus of the research will relate to product policy and law, including policies that support product design for longer life, right-to-repair, the phase-out (exnovation) of unsustainable products, policies that support new products and materials, and policies to...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "循环经济与产品政策方向的博士研究",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -17202,6 +15888,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "专注于盐沼碳储存的地理学博士生",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "lund-27dee2cd13",
+      "title": "Doctoral student in product policies and circular economy",
+      "university": "Lund University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Lund",
+      "department": "Lund University",
+      "deadline": "2027-01-07",
+      "posted_date": null,
+      "url": "https://lu.varbi.com/en/what:job/jobID:997539/",
+      "source": "Lund (Varbi)",
+      "summary": "The doctoral student will support research in several ongoing research projects related to policies supporting the transition to a circular economy. The focus of the research will relate to product policy and law, including policies that support product design for longer life, right-to-repair, the phase-out (exnovation) of unsustainable products, policies that support new products and materials, and policies to...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "4 years",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-05",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "循环经济与产品政策方向的博士研究",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -19010,17 +17759,16 @@
     },
     {
       "id": "ume-f703b19f0a",
-      "title": "PhD-student",
+      "title": "Doktorand i idrottspsykologi mot att skapa förutsättningar för kvinnors karriärrörlighet till tränarpositioner på elitnivå",
       "university": "Umeå University",
       "country": "瑞典",
       "country_code": "SE",
       "city": "Umeå",
-      "department": "Umeå University, Faculty of Social Sciences",
+      "department": "Umeå universitet, Samhällsvetenskaplig fakultet",
       "deadline": "2027-01-22",
       "posted_date": null,
       "url": "https://umu.varbi.com/en/what:job/jobID:999519/",
       "source": "Umeå (Varbi)",
-      "summary": "of work About the position Eligibility requirements Other qualifications Application A complete application must include: 1. A cover letter summarizing your qualifications, scientific interests and motives for applying (max two pages) 2. CV 3. Diplomas of bachelor and Master level degrees 4. Bachelor/Master theses work/other relevant publications 5. Other merits of relevance for the position 6. Contact information...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -19062,6 +17810,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
+      "summary": "Doktorand i idrottspsykologi mot att skapa förutsättningar för kvinnors karriärrörlighet till tränarpositioner på elitnivå Logga in och sök jobbet Umeå universitet, Samhällsvetenskaplig fakultet Umeå universitet är ett av Sveriges största lärosäten med över 41 500 studenter och cirka 4 600 anställda. Vid universitetet finns en mångfald av utbildningar av hög kvalitet och världsledande forskning...",
       "first_seen": "2026-12-17",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -19286,7 +18035,6 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:988424/",
       "source": "Uppsala (Varbi)",
-      "summary": "The doctoral studies program spans four years and is funded through doctoral employment. Doctoral candidates are expected to pursue their education in the doctoral studies program on a full-time basis and actively participate in departmental activities. Teaching or other duties at the department, equivalent to a maximum of 20 percent, may be assigned. The duration of the employment is extended proportionally....",
       "tracks": {
         "track1": {
           "score": 0,
@@ -19328,6 +18076,7 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
+      "summary": "PhD in Political Science (at least three positions) Uppsala University,Department of Government",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -19853,6 +18602,7 @@
       "posted_date": null,
       "url": "https://lu.varbi.com/en/what:job/jobID:978489/",
       "source": "Lund (Varbi)",
+      "summary": "This doctoral project investigates how Islamic ethical principles influence legal and governance reforms in Uzbekistan and Kazakhstan. The doctoral candidate will examine whether religiously informed governance practices and legal strategies strengthen accountability, public trust, and institutional effectiveness, or whether they primarily serve as tools of political legitimation. The project engages with emerging...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -19889,12 +18639,11 @@
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
       "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "duration": "3 years",
       "ects_warning": false,
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "PhD in Sociology of Law – Islamic Ethics and Governance in Central Asia Lund University",
+      "proposal_required": true,
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -19916,6 +18665,7 @@
       "posted_date": null,
       "url": "https://lu.varbi.com/en/what:job/jobID:980150/",
       "source": "Lund (Varbi)",
+      "summary": "This doctoral project explores how women in Tunisia, Lebanon, and Uzbekistan use both Islamic and secular legal frameworks to claim rights, challenge discrimination, and expand access to justice. The doctoral candidate will analyse legal mobilisation, constitutional reform, and women’s agency as drivers of social and political transformation in post-imperial Islamic societies. To read more about the MINARET project...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -19952,12 +18702,11 @@
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
       "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "duration": "3 years",
       "ects_warning": false,
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "PhD in Sociology of Law – Women's Legal Agency in Central Asia and MENA Lund University",
+      "proposal_required": true,
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -19979,6 +18728,7 @@
       "posted_date": null,
       "url": "https://lu.varbi.com/en/what:job/jobID:980246/",
       "source": "Lund (Varbi)",
+      "summary": "This doctoral project investigates how governments in Uzbekistan and Egypt mobilise religious narratives to justify security policies and governance strategies. The doctoral candidate will analyse how religion becomes embedded within state security frameworks and assess the implications of these processes for citizenship, constitutional legitimacy, and state-society relations in hybrid political regimes. To read...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -20015,12 +18765,11 @@
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
       "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "duration": "3 years",
       "ects_warning": false,
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "PhD in Sociology of Law – Securitisation of Religion in Hybrid Regimes Lund University",
+      "proposal_required": true,
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -20042,6 +18791,7 @@
       "posted_date": null,
       "url": "https://lu.varbi.com/en/what:job/jobID:980250/",
       "source": "Lund (Varbi)",
+      "summary": "This doctoral project investigates how civil Islam, legal mobilisation, and faith-based movements contribute to non-coercive governance and constitutional participation in Tunisia, Indonesia, and Uzbekistan. The doctoral candidate will examine how religious values can support democratic engagement, strengthen social trust, and foster peaceful political transformation. The project aims to advance understanding of...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -20078,12 +18828,11 @@
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
       "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "duration": "3 years",
       "ects_warning": false,
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "PhD in Sociology of Law – Civil Islam and Non-Coercive Governance Lund University",
+      "proposal_required": true,
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -20469,6 +19218,69 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "uppsala-6ee9c995fc",
+      "title": "PhD student in Chemistry with specialisation in Organic Chemistry",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Department of Chemistry for Life Sciences",
+      "deadline": "2027-02-01",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:1004539/",
+      "source": "Uppsala (Varbi)",
+      "summary": "The PhD student will join the newly established research group of Andrew Docker in the Department of Chemistry for Life Sciences at Uppsala University. We are interested in exploiting the distinctive bonding, reactivity and non-covalent interactions of heavier main-group elements in a range of areas, including supramolecular chemistry and molecular recognition, catalysis, and dynamic combinatorial chemistry. The...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-21",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "有机化学博士：研究重主族元素的特殊化学键合、反应性及非共价相互作用。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash"
       }
     },
     {
@@ -22253,5 +21065,5 @@
       }
     }
   ],
-  "ai_classified_count": 329
+  "ai_classified_count": 310
 }

@@ -6659,5 +6659,105 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "ltu-ee7e30c562": {
+    "id": "ltu-ee7e30c562",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 45,
+      "track2": 25,
+      "track3": 85,
+      "track4": 20,
+      "track5": 10
+    },
+    "zh_summary": "研究具有高级自主能力的全新机器人系统，改善其与环境及人类的交互。",
+    "fit_reason": "申请人具备医疗机器人论文背景与嵌入式底层联调经验，契合机器人自主交互。",
+    "risk_alert": "需提升在机器人控制算法、具身感知或Sim2Real领域的软硬件综合实操能力。",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "ltu-eb59d4607e": {
+    "id": "ltu-eb59d4607e",
+    "matched_tracks": [
+      "track3"
+    ],
+    "scores": {
+      "track1": 45,
+      "track2": 25,
+      "track3": 85,
+      "track4": 20,
+      "track5": 10
+    },
+    "zh_summary": "研究机器人与人工智能，开发提升机器人高级自主性与人机/环境交互能力的系统。",
+    "fit_reason": "结合申请人的机器人学论文经验与嵌入式Linux底层经验，匹配度较高。",
+    "risk_alert": "需注意课题具体侧重（控制/视觉/感知）是否要求强动力学与控制理论。",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "helsinki-adad974183": {
+    "id": "helsinki-adad974183",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "赫尔辛基大学经济学博士岗位，从事经济学相关领域研究与教学辅助。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "liu-8af9cafe19": {
+    "id": "liu-8af9cafe19",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 15,
+      "track5": 0
+    },
+    "zh_summary": "评估与调动城乡有机资源用于沼气生产的可持续系统工程研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "ltu-8ae5f81747": {
+    "id": "ltu-8ae5f81747",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "能源工程博士：基于情景模型分析支持青年人群的未来思维与决策研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "uppsala-6ee9c995fc": {
+    "id": "uppsala-6ee9c995fc",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "有机化学博士：研究重主族元素的特殊化学键合、反应性及非共价相互作用。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
   }
 }
