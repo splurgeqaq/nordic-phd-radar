@@ -6759,5 +6759,141 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash",
     "_schema": 2
+  },
+  "chalmers-ae349408eb": {
+    "id": "chalmers-ae349408eb",
+    "matched_tracks": [
+      "track2",
+      "track4"
+    ],
+    "scores": {
+      "track1": 20,
+      "track2": 85,
+      "track3": 10,
+      "track4": 80,
+      "track5": 10
+    },
+    "zh_summary": "研究生物信息学与机器学习在生物医学数据分析中的应用。",
+    "fit_reason": "契合申请人的计算背景及医疗大模型/生物医学交叉的研究经验。",
+    "risk_alert": "生物信息学领域偏向基因组学，缺乏生物学背景可能需要恶补专业知识。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-6517297674": {
+    "id": "dtu-6517297674",
+    "matched_tracks": [
+      "track4"
+    ],
+    "scores": {
+      "track1": 40,
+      "track2": 10,
+      "track3": 10,
+      "track4": 80,
+      "track5": 30
+    },
+    "zh_summary": "聚焦数据中心集群的电网碳强度预测、不确定性量化与柔性建模。",
+    "fit_reason": "契合申请人的系统分析、统计建模及大规模数据处理能力。",
+    "risk_alert": "侧重电力系统与随机微分方程建模，算法与电力机理结合深度要求高。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "chalmers-5cca38d3af": {
+    "id": "chalmers-5cca38d3af",
+    "matched_tracks": [
+      "track3",
+      "track4"
+    ],
+    "scores": {
+      "track1": 30,
+      "track2": 10,
+      "track3": 85,
+      "track4": 75,
+      "track5": 10
+    },
+    "zh_summary": "研究道路与越野重型电动车辆动力学，结合强化学习与AI智能体方法。",
+    "fit_reason": "契合申请人的嵌入式控制与强化学习在机器人/自动驾驶方向的结合点。",
+    "risk_alert": "重型车辆动力学建模需要较强的经典控制工程理论基础。",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "oulu-2e2c573767": {
+    "id": "oulu-2e2c573767",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "奥卢大学冶金工程系工艺冶金方向的博士生岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "ume-7250fbb43e": {
+    "id": "ume-7250fbb43e",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "于默奥大学医学院的综合性博士生通用招聘岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-b5193e42c6": {
+    "id": "lund-b5193e42c6",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 10,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "隆德大学量子传感器理论方向的物理学博士生岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-3d66421a45": {
+    "id": "uppsala-3d66421a45",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 10,
+      "track2": 0,
+      "track3": 10,
+      "track4": 40,
+      "track5": 20
+    },
+    "zh_summary": "研究工业工程与管理中的能源系统需求灵活性与韧性。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "lund-f0c2ac1599": {
+    "id": "lund-f0c2ac1599",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 20
+    },
+    "zh_summary": "聚焦瑞典应急系统信息共享的风险与安全博士生岗位。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }
