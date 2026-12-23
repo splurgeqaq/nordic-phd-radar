@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Nordic PhD Radar — Multi-University Collector (Adapter Architecture)
-Collects live PhD positions from 19 flagship Nordic STEM universities across
-Sweden, Finland, Denmark, and Norway using reusable ATS adapters:
+Collects live PhD positions from 21 flagship Nordic STEM universities across
+Sweden, Finland, Denmark, Norway, and Iceland using reusable ATS adapters:
   - Varbi adapter:        KTH, Uppsala, Lund, Umeå, Karolinska (KI), Oulu
   - ReachMee adapter:     Chalmers, Linköping (LiU), Luleå (LTU), Gothenburg (GU)
   - TalentAdore adapter:  University of Turku (UTU), LUT University
@@ -10,7 +10,8 @@ Sweden, Finland, Denmark, and Norway using reusable ATS adapters:
   - Jobbnorge adapter:    NTNU, University of Oslo (UiO)
   - Oracle API adapter:   DTU
   - SuccessFactors:       University of Helsinki
-  - Drupal / Embedded:    Aalto University, Aarhus University
+  - 50skills JSON API:    Reykjavik University (RU)
+  - Drupal / Embedded:    Aalto University, Aarhus University, University of Iceland (HÍ)
 
 Zero external dependencies (Python 3.10+ stdlib only).
 Outputs structured JSON to docs/data/positions.json.
@@ -252,9 +253,17 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
         contract_note = "瑞典 Doktorand 正式雇员合同（计入永居与社保）"
     elif country == "NO":
         contract_note = "挪威 Stipendiat 正式雇员合同（计入永居与社保）"
+    elif country == "IS":
+        if re.search(r"\b(grant|stipend|without salary|unpaid)\b", combined_lower) and not re.search(
+            r"\b(salary|salaried|employment contract|employed|funded|full[- ]time)\b", combined_lower
+        ):
+            contract_type = "scholarship_or_grant"
+            contract_note = "疑似奖学金/Grant 型岗位，需核实是否属于雇员合同与专家工签资格"
+        else:
+            contract_note = "冰岛带薪博士岗位（确认受雇合同后可办专家工签，毕业满 3 年可转永居）"
 
     salary_match = re.search(
-        r"((?:NOK|SEK|DKK|EUR|€)\s?\d[\d\s,.]{2,12}(?:\s?[-–]\s?(?:NOK|SEK|DKK|EUR|€)?\s?\d[\d\s,.]{2,12})?(?:\s*(?:per\s+(?:month|year)|/\s*(?:month|year)|gross|annually|monthly))?)",
+        r"((?:NOK|SEK|DKK|ISK|EUR|€)\s?\d[\d\s,.]{2,12}(?:\s?[-–]\s?(?:NOK|SEK|DKK|ISK|EUR|€)?\s?\d[\d\s,.]{2,12})?(?:\s*(?:per\s+(?:month|year)|/\s*(?:month|year)|gross|annually|monthly))?)",
         full_text,
         re.IGNORECASE,
     )
@@ -276,6 +285,7 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
             "NO": "通常 3–4 年（4 年含 25% 教学）",
             "DK": "通常 3 年全职",
             "FI": "通常 4 年全职",
+            "IS": "通常 3–4 年全职",
         }[country]
 
     ects_patterns = [
@@ -294,7 +304,7 @@ def analyze_position(pos: dict[str, Any], full_text: str) -> dict[str, Any]:
     ects_warning = len(ects_hits) > 0
     if ects_warning:
         ects_note = f"原文提及 {', '.join(dict.fromkeys(ects_hits)[:2])} —— 1年制授课硕需核实学分/论文折算资格"
-    elif country in ("NO", "DK", "SE"):
+    elif country in ("NO", "DK", "SE", "IS"):
         ects_note = "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规"
     else:
         ects_note = "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明"
@@ -964,7 +974,161 @@ def collect_talentadore(
 
 
 # ---------------------------------------------------------------------------
-# Registry of 19 Nordic STEM Universities
+# Adapter 9: University of Iceland (HÍ — Drupal Vacancies + Accordion)
+# ---------------------------------------------------------------------------
+
+
+def collect_university_of_iceland() -> list[dict[str, Any]]:
+    list_url = "https://english.hi.is/about-ui/working-ui/vacancies"
+    html = fetch_url(list_url, timeout=18)
+    results: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    # Narrow to the vacancies section when present
+    sec_m = re.search(r'paragraph--vacancies[^>]*>(.*?)(?:block-socialsharingblock|$)', html, flags=re.S | re.I)
+    scope = sec_m.group(1) if sec_m else html
+
+    # Each vacancy is wrapped in <div id="..."> <div class="text"><div class="starf ...">...<qz-accordion>...</qz-accordion></div>
+    blocks = re.findall(
+        r'<div\s+id="([^"]+)"[^>]*>\s*<div\s+class="text">\s*<div\s+class="starf[^"]*">(.*?)</qz-accordion>',
+        scope,
+        flags=re.S | re.I,
+    )
+    for anchor_id, block in blocks:
+        m_h2 = re.search(r"<h2[^>]*>\s*(?:<a[^>]+href=[\"']([^\"']+)[\"'][^>]*>)?(.*?)(?:</a>)?\s*</h2>", block, flags=re.S | re.I)
+        if not m_h2:
+            continue
+        title = strip_html(m_h2.group(2))
+        if not is_phd_title(title):
+            continue
+
+        # Link directly to the English job card anchor on english.hi.is (contains full English description + Apply link)
+        job_url = f"{list_url}#{anchor_id}"
+        if job_url in seen:
+            continue
+        seen.add(job_url)
+
+        m_lead = re.search(r"</h2>\s*(.*?)</div>\s*</div>", block, flags=re.S | re.I)
+        lead_summary = strip_html(m_lead.group(1)) if m_lead else ""
+        full_text = strip_html(block)
+
+        dl_m = re.search(
+            r"Application\s+deadline\s+is\s+(\d{1,2}\.\d{1,2}\.\d{4}|\d{4}-\d{2}-\d{2}|\d{1,2}\s+[A-Za-z]+\s+\d{4})",
+            full_text,
+            flags=re.I,
+        )
+        deadline = normalize_date(dl_m.group(1)) if dl_m else None
+
+        dept = "University of Iceland"
+        dept_m = re.search(
+            r"\b((?:Faculty|Department|School|Institute)\s+of\s+[A-Z][A-Za-z&,\s-]{2,60}?)(?:\s+at\s+the\s+University|[.,;])",
+            full_text,
+        )
+        if dept_m:
+            dept = dept_m.group(1).strip()
+
+        summary = lead_summary
+        if summary and len(summary) > 380:
+            summary = summary[:380].rsplit(" ", 1)[0] + "..."
+
+        pos = {
+            "id": make_id("hi", job_url),
+            "title": title,
+            "university": "University of Iceland (HÍ)",
+            "country": COUNTRY_NAMES["IS"]["zh"],
+            "country_code": "IS",
+            "city": "Reykjavík",
+            "department": dept,
+            "deadline": deadline,
+            "posted_date": None,
+            "summary": summary,
+            "url": job_url,
+            "source": "University of Iceland 官网",
+        }
+        results.append(analyze_position(pos, full_text or title))
+
+    return results
+
+
+# ---------------------------------------------------------------------------
+# Reusable Adapter 10: 50skills Static Jobs JSON API (Reykjavik University)
+# ---------------------------------------------------------------------------
+
+
+def collect_50skills(
+    uni_name: str,
+    short_source: str,
+    country_code: str,
+    company_slug: str,
+    default_city: str,
+) -> list[dict[str, Any]]:
+    api_url = f"https://static-jobs-api.50skills.app/public/{company_slug.lower()}/jobs.json"
+    raw = fetch_url(api_url, headers={"Accept": "application/json"}, timeout=18)
+    jobs = json.loads(raw)
+    if not isinstance(jobs, list):
+        return []
+
+    results: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for it in jobs:
+        if not isinstance(it, dict):
+            continue
+        langs = it.get("languages") or []
+        lang_obj = next((x for x in langs if isinstance(x, dict) and x.get("language") == "en"), None)
+        if not lang_obj and langs and isinstance(langs[0], dict):
+            lang_obj = langs[0]
+        if not lang_obj:
+            continue
+
+        title = (lang_obj.get("title") or "").strip()
+        if not is_phd_title(title):
+            continue
+
+        job_url = (it.get("url") or "").strip()
+        if not job_url and it.get("id"):
+            job_url = f"https://jobs.50skills.com/{company_slug.lower()}/{it['id']}"
+        if not job_url or job_url in seen:
+            continue
+        seen.add(job_url)
+
+        short_desc = strip_html(lang_obj.get("shortDescription") or "")
+        full_text = strip_html(lang_obj.get("description") or "") or short_desc
+        summary = short_desc
+        if not summary and full_text:
+            summary = full_text[:360].rsplit(" ", 1)[0] + ("..." if len(full_text) > 360 else "")
+
+        deadline = normalize_date(it.get("deadline"))
+        if not deadline and full_text:
+            dl_m = re.search(
+                r"(?:application\s+deadline|deadline\s+is|apply\s+(?:no\s+later\s+than|by|before))[^0-9A-Za-z]{0,25}(\d{1,2}\s+[A-Za-z]+\s+\d{4}|[A-Za-z]+\s+\d{1,2},?\s+\d{4}|\d{1,2}\.\d{1,2}\.\d{4}|\d{4}-\d{2}-\d{2})",
+                full_text,
+                flags=re.I,
+            )
+            if dl_m:
+                deadline = normalize_date(dl_m.group(1))
+
+        pos = {
+            "id": make_id(short_source, job_url),
+            "title": title,
+            "university": uni_name,
+            "country": COUNTRY_NAMES[country_code]["zh"],
+            "country_code": country_code,
+            "city": default_city,
+            "department": (it.get("category") or "").strip() or uni_name,
+            "deadline": deadline,
+            "posted_date": None,
+            "summary": summary,
+            "url": job_url,
+            "source": f"{short_source} (50skills)",
+        }
+        results.append(analyze_position(pos, full_text or title))
+
+    return results
+
+
+# ---------------------------------------------------------------------------
+# Registry of 21 Nordic STEM Universities
 # ---------------------------------------------------------------------------
 
 
@@ -1124,6 +1288,19 @@ def build_registry() -> list[tuple[str, str, Any]]:
                 "Oslo",
             ),
         ),
+        # Iceland (2)
+        ("Iceland (HÍ)", "Iceland", collect_university_of_iceland),
+        (
+            "Reykjavik (RU)",
+            "Iceland",
+            lambda: collect_50skills(
+                "Reykjavik University (RU)",
+                "RU",
+                "IS",
+                "ru",
+                "Reykjavík",
+            ),
+        ),
     ]
 
 
@@ -1205,7 +1382,7 @@ def main() -> int:
 
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "phase": "Phase 3 (19 Nordic Universities · 5 Tracks)",
+        "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
         "tracks_meta": tracks_meta,
         "sources": source_stats,
         "total_count": len(positions),

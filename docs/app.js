@@ -5,6 +5,7 @@ const FLAGS = {
   FI: "🇫🇮",
   DK: "🇩🇰",
   NO: "🇳🇴",
+  IS: "🇮🇸",
 };
 
 const TRACK_LABELS = {
