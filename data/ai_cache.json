@@ -6895,5 +6895,120 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
     "_schema": 2
+  },
+  "dtu-7b673511cb": {
+    "id": "dtu-7b673511cb",
+    "matched_tracks": [
+      "track1",
+      "track3"
+    ],
+    "scores": {
+      "track1": 85,
+      "track2": 0,
+      "track3": 75,
+      "track4": 50,
+      "track5": 0
+    },
+    "zh_summary": "在 DSP 和驱动器上开发运行机器学习算法，优化电机系统对电网的柔性响应。",
+    "fit_reason": "匹配申请人的嵌入式系统开发经验与 ML 背景，利于开展软硬件协同部署。",
+    "risk_alert": "需要补充电机控制与电力系统领域的专业背景知识。",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "chalmers-4c8f9b2e57": {
+    "id": "chalmers-4c8f9b2e57",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "氮化物核燃料操作特性研究，涵盖反应堆动力学仿真与分离制备工艺优化。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "ru-800ed9fceb": {
+    "id": "ru-800ed9fceb",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "设计与开发加密货币金融素养指数，属于商学与金融领域研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "uppsala-89c451969c": {
+    "id": "uppsala-89c451969c",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "聚合物固态电池领域的化学研究，聚焦电池能量密度与可持续性提升。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "ltu-7979b72225": {
+    "id": "ltu-7979b72225",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 15,
+      "track5": 0
+    },
+    "zh_summary": "机械元件与摩擦学领域的机械部件性能、寿命及能效分析与优化。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "hi-c9fe1da082": {
+    "id": "hi-c9fe1da082",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 10,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "面向宇宙微波背景观测的低温微波工程与观测宇宙学研究。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
+  },
+  "uio-c01ca34c7f": {
+    "id": "uio-c01ca34c7f",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "法学领域的博士研究项目。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash",
+    "_schema": 2
   }
 }
