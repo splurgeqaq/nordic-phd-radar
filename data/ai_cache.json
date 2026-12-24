@@ -7010,5 +7010,21 @@
     "risk_alert": "",
     "_model": "gemini-3.5-flash",
     "_schema": 2
+  },
+  "ntnu-ffdba23c00": {
+    "id": "ntnu-ffdba23c00",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "该岗位研究方向为社会工作，属于纯人文社科领域。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   }
 }

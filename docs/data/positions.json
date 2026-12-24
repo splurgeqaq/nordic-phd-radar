@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:30:55Z",
+  "updated_at": "2026-12-24T13:37:53Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -14,7 +14,7 @@
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 26
+      "count": 25
     },
     {
       "id": "track3",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 65
+      "count": 64
     },
     {
       "id": "track5",
@@ -50,14 +50,14 @@
       "name": "Chalmers",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 40,
+      "total_phd": 39,
       "matched_any": 19
     },
     {
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 51,
+      "total_phd": 49,
       "matched_any": 7
     },
     {
@@ -162,7 +162,7 @@
       "name": "NTNU",
       "country": "Norway",
       "status": "ok",
-      "total_phd": 41,
+      "total_phd": 42,
       "matched_any": 2
     },
     {
@@ -187,8 +187,8 @@
       "matched_any": 0
     }
   ],
-  "total_count": 317,
-  "matched_any_count": 136,
+  "total_count": 315,
+  "matched_any_count": 135,
   "track1_count": 38,
   "positions": [
     {
@@ -8230,76 +8230,6 @@
       }
     },
     {
-      "id": "chalmers-f46194ec7f",
-      "title": "Doctoral student in Glycemic Variability, Cardiometabolic Health and Personalized Nutrition",
-      "university": "Chalmers University of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "department": "20260566",
-      "deadline": "2026-12-23",
-      "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15216",
-      "source": "Chalmers (ReachMee)",
-      "summary": "corresponding to 20 percent of working hours Analyse biomedical and nutritional data from conducted human intervention and cohort studies Co-ordinate a new human intervention study in collaboration with a multi-diciplinary team the aim to model the role of dietary features on glycemic and metabolic responses in healthy and prediabetic individuals. Analyze and compile scientific data and write papers and present at...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 65,
-          "matched": true,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 60,
-          "matched": true,
-          "keywords": [
-            "computational"
-          ]
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track2",
-        "track4"
-      ],
-      "best_track": "track2",
-      "best_score": 65,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "computational"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4-year",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "分析生物医学与营养数据并建立血糖变异性个性化模型的博士生岗位。",
-        "fit_reason": "契合医疗健康数据分析与建模方向，可应用数据科学背景。",
-        "risk_alert": "偏向营养学与临床队列研究，需补充一定的生物医学领域知识。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "kth-bf90cd1156",
       "title": "Doctoral student in Organizational Implications of Artificial Intelligence",
       "university": "KTH Royal Institute of Technology",
@@ -10059,132 +9989,6 @@
         "zh_summary": "研究面向6G的宽带高能效FR3频段前端放大器设计。",
         "fit_reason": "",
         "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uppsala-92a890d416",
-      "title": "Doktorand inom området medicinsk psykologi",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala universitet, Institutionen för kvinnors och barns hälsa",
-      "deadline": "2026-12-23",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:992923/",
-      "source": "Uppsala (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 40,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Doktorand inom området medicinsk psykologi Logga in och sök jobbet Uppsala universitet, Institutionen för kvinnors och barns hälsa Vill du arbeta med forskning, med stöd av kompetenta och trevliga kollegor i en internationell miljö? Vill du ha en arbetsgivare som satsar på ett hållbart medarbetarskap och erbjuder trygga, förmånliga arbetsvillkor? Välkommen att söka anställning som doktorand på...",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "医学心理学领域的博士生岗位，研究妇女与儿童健康相关心理学。",
-        "fit_reason": "若涉及数字医疗心理干预评估，可利用数据分析背景。",
-        "risk_alert": "属于纯临床医学与心理学范畴，缺乏医学/心理专业背景。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uppsala-e6673aaa72",
-      "title": "PhD student in Chemistry with a specialisation in Anodeless Sodium-ion Batteries",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Department of Chemistry - Ångström Laboratory",
-      "deadline": "2026-12-23",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:989218/",
-      "source": "Uppsala (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 40,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "PhD student in Chemistry with a specialisation in Anodeless Sodium-ion Batteries Uppsala University, Department of Chemistry - Ångström Laboratory",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "化学系无阳极钠离子电池方向的博士生岗位。",
-        "fit_reason": "若涉及电池电化学仿真与建模，可应用计算背景。",
-        "risk_alert": "属于电化学与材料合成湿实验，违反边界条件。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -12357,6 +12161,7 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:996879/",
       "source": "Uppsala (Varbi)",
+      "summary": "This PhD project focuses on side reactions at electrode–electrolyte interfaces in high-energy solid-state batteries. The aim is to understand how gas evolution relates to degradation and to develop strategies for more stable interfaces and longer battery lifetime. You will further develop and apply online electrochemical mass spectrometry (OEMS) for quantitative gas analysis during battery operation (operando). The...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -12398,7 +12203,6 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "PhD student in operando gas analysis for solid-state batteries Uppsala universitet, Department of Chemistry - Ångström Laboratory",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -18253,6 +18057,69 @@
       }
     },
     {
+      "id": "ntnu-ffdba23c00",
+      "title": "Stipendiat i sosialt arbeid",
+      "university": "NTNU (Norwegian Univ. of Science & Tech.)",
+      "country": "挪威",
+      "country_code": "NO",
+      "city": "Trondheim",
+      "department": "Department of Social Work",
+      "deadline": "2027-01-24",
+      "posted_date": null,
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/314205/stipendiat-i-sosialt-arbeid",
+      "source": "NTNU (Jobbnorge)",
+      "summary": "Job title: Stipendiat i sosialt arbeid (314205), Employer: NTNU - Norwegian University of Science and Technology, Deadline: Sunday, January 24, 2027",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "挪威 Stipendiat 正式雇员合同（计入永居与社保）",
+      "salary_info": "挪威 Stipendiat 国家标准起薪（通常约 NOK 532,200+/年，税前，挪威最高）",
+      "duration": "通常 3–4 年（4 年含 25% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-24",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "该岗位研究方向为社会工作，属于纯人文社科领域。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "utu-2c13b3c083",
       "title": "Fully Funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE",
       "university": "University of Turku (UTU)",
@@ -20354,69 +20221,6 @@
       }
     },
     {
-      "id": "gu-74a75fa30a",
-      "title": "Doctoral student in Peace and Development Research with a focus on war preparedness in a changing security environment",
-      "university": "University of Gothenburg (GU)",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Gothenburg",
-      "department": "University of Gothenburg (GU)",
-      "deadline": "2027-02-17",
-      "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42260",
-      "source": "GU (ReachMee)",
-      "summary": "The purpose of undertaking doctoral studies is to acquire the knowledge and skills necessary for conducting independent research within the field of Peace and Development Research. The knowledge and skills that are acquired during the studies should be applicable to postdoctoral research or other professional work. The position is salaried and covers four years (full-time equivalent, fixed term), beginning in...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-18",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "哥德堡大学和平与发展研究博士生岗位，聚焦战争准备状态。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "gu-1cdff1744e",
       "title": "Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime",
       "university": "University of Gothenburg (GU)",
@@ -20474,6 +20278,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "哥德堡大学和平与发展研究博士生岗位，聚焦跨国犯罪中的人权。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "gu-74a75fa30a",
+      "title": "Doctoral student in Peace and Development Research with a focus on war preparedness in a changing security environment",
+      "university": "University of Gothenburg (GU)",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Gothenburg",
+      "department": "University of Gothenburg (GU)",
+      "deadline": "2027-02-17",
+      "posted_date": null,
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42260",
+      "source": "GU (ReachMee)",
+      "summary": "The purpose of undertaking doctoral studies is to acquire the knowledge and skills necessary for conducting independent research within the field of Peace and Development Research. The knowledge and skills that are acquired during the studies should be applicable to postdoctoral research or other professional work. The position is salaried and covers four years (full-time equivalent, fixed term), beginning in...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-18",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "哥德堡大学和平与发展研究博士生岗位，聚焦战争准备状态。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -21574,5 +21441,5 @@
       }
     }
   ],
-  "ai_classified_count": 317
+  "ai_classified_count": 315
 }
