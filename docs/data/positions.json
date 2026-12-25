@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:37:53Z",
+  "updated_at": "2026-12-25T13:28:56Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -7,7 +7,7 @@
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 38
+      "count": 39
     },
     {
       "id": "track2",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 64
+      "count": 63
     },
     {
       "id": "track5",
@@ -43,8 +43,8 @@
       "name": "KTH",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 37,
-      "matched_any": 7
+      "total_phd": 32,
+      "matched_any": 6
     },
     {
       "name": "Chalmers",
@@ -64,7 +64,7 @@
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 39,
+      "total_phd": 38,
       "matched_any": 0
     },
     {
@@ -148,8 +148,8 @@
       "name": "DTU",
       "country": "Denmark",
       "status": "ok",
-      "total_phd": 17,
-      "matched_any": 4
+      "total_phd": 19,
+      "matched_any": 6
     },
     {
       "name": "Aarhus (AU)",
@@ -187,9 +187,9 @@
       "matched_any": 0
     }
   ],
-  "total_count": 315,
-  "matched_any_count": 135,
-  "track1_count": 38,
+  "total_count": 311,
+  "matched_any_count": 134,
+  "track1_count": 39,
   "positions": [
     {
       "id": "gu-fe76e81227",
@@ -4244,6 +4244,75 @@
       }
     },
     {
+      "id": "dtu-7700158cdc",
+      "title": "PhD scholarship in T Cell Immunoinformatics - DTU Health Tech",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUHealth Tech",
+      "deadline": "2027-01-29",
+      "posted_date": "2026-11-30",
+      "summary": "PhD position within model development for MHC antigen presentation and antigen target prediction in live-stock animals",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8718",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 80,
+          "matched": true,
+          "keywords": [
+            "immunoinformatics"
+          ]
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 50,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2"
+      ],
+      "best_track": "track2",
+      "best_score": 80,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "immunoinformatics"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-30",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "开展家畜MHC抗原呈递与抗原靶点预测的模型开发研究。",
+        "fit_reason": "契合计算生物与生医信息建模背景。",
+        "risk_alert": "免疫学与生物信息学 domain knowledge 要求高。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ntnu-c816d94986",
       "title": "PhD Candidate in Advancing Corrosion Science Through AI and High-Throughput Experimentation",
       "university": "NTNU (Norwegian Univ. of Science & Tech.)",
@@ -4662,207 +4731,6 @@
         "zh_summary": "利用人工智能与机器学习研究脑胶质瘤的细胞异质性。",
         "fit_reason": "与申请人医疗机器人及AI背景高度切合。",
         "risk_alert": "生物医学领域专业知识要求较高，需弥补医学背景。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-09a9ad8458",
-      "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Architecture and Built Environment",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/992477?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Geodesy and Geoinformatics Monitoring railway drainage systems is essential for ensuring track stability, preventing flooding, and maintaining infrastructure safety. This project aims to develop AI-based methods for automated inspection using multi-modal sensor technologies, including mobile laser scanning (LiDAR) and low-cost AI cameras. The research will focus on extracting geometric and...",
-      "tracks": {
-        "track1": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 75,
-          "matched": true,
-          "keywords": [
-            "multi-sensor"
-          ]
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track3",
-        "track1"
-      ],
-      "best_track": "track3",
-      "best_score": 75,
-      "track1_score": 70,
-      "is_track1": true,
-      "matched_keywords": [
-        "multi-sensor"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "开发基于多模态传感器数据的AI铁路基础设施自动监测方法。",
-        "fit_reason": "契合嵌入式系统及边缘智能感知应用背景。",
-        "risk_alert": "领域偏向土木工程基础设施监测，AI方法创新性可能受限。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-0cdd8e1001",
-      "title": "Doctoral student in Optical Pooled Screening of mutation driven signaling",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/991358?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Biotechnology We are looking for a highly motivated PhD student to join a research project at the intersection of spatial proteomics, genome engineering, advanced microscopy and artificial intelligence. The project aims to understand how genetic mutations alter the spatial organization of proteins within cells and how these changes affect cellular signalling and function. The project will...",
-      "tracks": {
-        "track1": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 75,
-          "matched": true,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 65,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track2",
-        "track4"
-      ],
-      "best_track": "track2",
-      "best_score": 75,
-      "track1_score": 40,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "结合空间蛋白质组学、基因工程、先进显微镜与人工智能的生物技术博士生岗位。",
-        "fit_reason": "完美契合 AI × 生医工交叉方向，可发挥医疗 AI 与影像/计算背景。",
-        "risk_alert": "需处理生物多组学数据与实验成像，生物学背景相对薄弱。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-4a5d40bb73",
-      "title": "Doctoral student (licentiate) in compound climate risks and adaptation",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Architecture and Built Environment",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/991900?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Environmental Engineering We seek an applicant for CASCADES, a Formas-funded project with KTH, Karolinska Institutet and Örebro University. KTH’s work focuses on using AI and large datasets on floods, heatwaves and droughts, integrating these with air pollution data, and developing metrics for simultaneous and sequential exposures, as well as prolonged conditions that amplify the effects of...",
-      "tracks": {
-        "track1": {
-          "score": 45,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 75,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 75,
-      "track1_score": 45,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "利用人工智能和大数据集研究复合气候风险与适应的博士生岗位（CASCADES项目）。",
-        "fit_reason": "高度契合大规模数据处理与 AI 空间/时序建模能力。",
-        "risk_alert": "核心领域为气候科学与环境工程，对气象灾害机理要求较高。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -6064,6 +5932,77 @@
       }
     },
     {
+      "id": "dtu-5378c0c0da",
+      "title": "PhD scholarship in Trustworthy and Cyber-Resilient Grid Intelligence for Digital Energy Systems - DTU Wind",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUWind",
+      "deadline": "2027-01-15",
+      "posted_date": "2026-12-04",
+      "summary": "A fully funded 3-year PhD at DTU Wind and Energy Systems. Develop trustworthy, cyber-resilient grid intelligence for power grids and renewable energy systems, and validate the methods through simulation, real-time platforms, and industrially relevant cases.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8753",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 70,
+          "matched": true,
+          "keywords": []
+        },
+        "track4": {
+          "score": 70,
+          "matched": true,
+          "keywords": [
+            "simulation"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track1",
+        "track3",
+        "track4"
+      ],
+      "best_track": "track1",
+      "best_score": 75,
+      "track1_score": 75,
+      "is_track1": true,
+      "matched_keywords": [
+        "simulation"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "3-year",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-04",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "开发可信、具备网络韧性的电网智能与数字能源系统仿真验证的博士生岗位。",
+        "fit_reason": "高度契合分布式系统、实时仿真平台验证与嵌入式控制背景。",
+        "risk_alert": "领域限定于电力与可再生能源智能电网，需补充电力系统基础知识。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ltu-5c89bd0c84",
       "title": "PhD Student in computational modeling of chemical PFAS destruction",
       "university": "Luleå University of Technology (LTU)",
@@ -7189,71 +7128,6 @@
         "zh_summary": "运用微分几何与计算数学研究几何流体力学及偏微分方程。",
         "fit_reason": "计算建模与数学基础可支撑几何流体力学的计算实现。",
         "risk_alert": "偏向纯应用数学与微分几何理论，缺乏AI系统与软件工程元素。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-23bdecc5e4",
-      "title": "Doctoral student (licentiate)in AI-Driven Sustainable Spatial Planning",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "Kungliga Tekniska högskolan,",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/991843?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Environmental Engineering We are seeking an applicant who wants to develop and apply AI-based methods for sustainable spatial planning and climate-neutral cities. You will combine research on urban development, climate impacts and nature-based solutions with the development of digital decision-support tools for practical planning. The project is part of AI-Driven Sustainable Spatial Planning ,...",
-      "tracks": {
-        "track1": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 70,
-      "track1_score": 40,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "利用人工智能方法进行可持续空间规划与气候中和城市研究的博士生岗位。",
-        "fit_reason": "契合城市大数据分析、机器学习及计算建模方向。",
-        "risk_alert": "偏向环境工程与城市规划领域，缺乏环境科学专业背景。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -8697,6 +8571,76 @@
       }
     },
     {
+      "id": "dtu-4ecb5f6ac8",
+      "title": "PhD scholarship in AI Supported Modelling of Product Architecture and Configurator for Logistics Services - DTU Construct",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUConstruct",
+      "deadline": "2027-01-16",
+      "posted_date": "2026-12-03",
+      "summary": "Want to explore how AI can support the development of smarter configurators for global logistics? Join this PhD project and work with DTU, DSV and Aalto University at the intersection of AI, engineering design and industrial innovation.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8750",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 60,
+          "matched": true,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 65,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 50,
+          "matched": false,
+          "keywords": [
+            "product architecture"
+          ]
+        }
+      },
+      "matched_tracks": [
+        "track4",
+        "track1"
+      ],
+      "best_track": "track4",
+      "best_score": 65,
+      "track1_score": 60,
+      "is_track1": true,
+      "matched_keywords": [
+        "product architecture"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-03",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "研究支持全球物流服务架构与配置器的AI建模方法。",
+        "fit_reason": "契合数据驱动建模与AI系统应用背景。",
+        "risk_alert": "偏向工业工程与物流管理，CS技术深度可能不足。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "chalmers-ea7bd8f22b",
       "title": "Doctoral student in cross-scale laws for reducing greenhouse gas emissions of buildings and neighbourhoods",
       "university": "Chalmers University of Technology",
@@ -9987,132 +9931,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究面向6G的宽带高能效FR3频段前端放大器设计。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-391fa46229",
-      "title": "Doctoral student in applied nuclear physics",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Engineering Sciences",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/993033?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Physics We are recruiting a doctoral student to work on a new project in the field of applied nuclear physics / detector physics. The project is funded by the Swedish Radiation Safety Authority (SSM) and focuses on preparedness for various scenarios involving the potential dispersal of large quantities of radioactive material. Specifically, the research concerns the use of UAVs (such as drones)...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 40,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "应用核物理与探测器物理方向的博士生岗位。",
-        "fit_reason": "若涉及探测器信号采集与嵌入式读出，可利用EE背景。",
-        "risk_alert": "属于纯核物理与辐射探测实验，与主线 AI/系统差距过大。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-203ccc41e7",
-      "title": "PhD scholarship in remote sensing of the Antarctic ice structure - DTU Space",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUSpace",
-      "deadline": "2026-12-24",
-      "posted_date": "2026-12-09",
-      "summary": "The stability of the Antarctic ice shelves is influenced by their internal structure, e.g. liquid and refrozen melt water. This PhD project shall characterize ice structure by developing, validating and applying advanced 3D imaging techniques to radar data from ESA’s Earth Explorer 7 mission.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8798",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 10,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 40,
-      "track1_score": 10,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-09",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "开发三维成像技术处理雷达数据，以表征南极冰架内部结构及融水特征。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -11636,6 +11454,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "结合器官芯片技术与核磁共振波谱进行代谢监测的跨学科研究。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "dtu-2ebdb17dce",
+      "title": "PhD scholarship in Strength, Microstructure, Heat Transfer and Corrosion in a 2-Metal AM Component (MultiMAM DC-3) - DTU Construct",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUConstruct",
+      "deadline": "2027-02-05",
+      "posted_date": "2026-12-02",
+      "summary": "Join DTU and the European MultiMAM Doctoral Network to develop next-generation large-scale multi-material 3D printing (MMAM). You will. quantify the potential in MMAM for development of advanced cooling components by addressing the underexplored area of heat transfer and corrosion in multilayered MMAM parts.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8740",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 10,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 30,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-02",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "DTU关于多金属3D打印中强度与热传导研究的博士生奖学金",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -14667,132 +14548,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "转录分子生物学方向的博士研究人员岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-954358516a",
-      "title": "Doctoral student in organometallic chemistry",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University",
-      "deadline": "2026-12-24",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:994294/",
-      "source": "Lund (Varbi)",
-      "summary": "of the research environment We are seeking a doctoral student in organometallic chemistry at the Department of Chemistry, Lund University. Ola Wendt’s research group is part of the Centre for Analysis and Synthesis (CAS), an established research environment with expertise in organic, inorganic and organometallic chemistry. The group conducts research in transition-metal organometallic chemistry, with particular...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "有机金属化学方向的博士生职位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-e47125e4fa",
-      "title": "PhD scholarship in Microstructural Evolution of Tungsten as First Wall Material - DTU Construct",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUConstruct",
-      "deadline": "2026-12-24",
-      "posted_date": "2026-12-10",
-      "summary": "Tungsten is used for plasma-facing components of ITER and future fusion reactors. During operation its microstructure alters causing degradation of mechanical properties. Goal is assessing the evolution induced by electromagnetic waves, in particular microwaves used for heating running astray.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8809",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-10",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究聚变反应堆第一壁材料钨的微观结构演变及电磁波影响。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -21441,5 +21196,5 @@
       }
     }
   ],
-  "ai_classified_count": 315
+  "ai_classified_count": 311
 }
