@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:28:56Z",
+  "updated_at": "2026-12-26T12:46:50Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -14,7 +14,7 @@
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 25
+      "count": 26
     },
     {
       "id": "track3",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 63
+      "count": 64
     },
     {
       "id": "track5",
@@ -64,7 +64,7 @@
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 38,
+      "total_phd": 37,
       "matched_any": 0
     },
     {
@@ -187,8 +187,8 @@
       "matched_any": 0
     }
   ],
-  "total_count": 311,
-  "matched_any_count": 134,
+  "total_count": 310,
+  "matched_any_count": 135,
   "track1_count": 39,
   "positions": [
     {
@@ -4731,6 +4731,72 @@
         "zh_summary": "利用人工智能与机器学习研究脑胶质瘤的细胞异质性。",
         "fit_reason": "与申请人医疗机器人及AI背景高度切合。",
         "risk_alert": "生物医学领域专业知识要求较高，需弥补医学背景。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "dtu-f22c9df7df",
+      "title": "PhD scholarship in Light-Field Microscopy for 3D Reconstruction of Zooplankton in Water Column - DTU Electro",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUElectro",
+      "deadline": "2026-12-30",
+      "posted_date": "2026-11-30",
+      "summary": "DTU Electro is looking for a candidate for a PhD-position on 3D imaging techniques to be used for underwater mapping of microorganisms in the sea. Specifically, the project aim is to develop Light-Field Microscopy for 3D mapping of e.g. Zooplankton in a water column, using both information of shape, spectral albedo and fluorescence.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8720",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 40,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 75,
+          "matched": true,
+          "keywords": []
+        },
+        "track3": {
+          "score": 30,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 65,
+          "matched": true,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track2",
+        "track4"
+      ],
+      "best_track": "track2",
+      "best_score": 75,
+      "track1_score": 40,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-30",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "开发光场显微镜技术用于水下浮游生物的三维重建与成像",
+        "fit_reason": "契合图像处理与计算成像背景，切入海洋生医与计算光学仿真。",
+        "risk_alert": "偏向水下光学实验与显微成像装置联调，CS背景需熟悉光学原理。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -11779,69 +11845,6 @@
       }
     },
     {
-      "id": "dtu-7318cfafbe",
-      "title": "PhD scholarship in Alternative supplementary cementitious materials: coupled reactions in concrete - DTU Sustain",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUSustain",
-      "deadline": "2026-12-25",
-      "posted_date": "2026-12-11",
-      "summary": "Do you want to help develop more sustainable construction materials? In this PhD project, you’ll investigate how industrial residues can be used in cement blends and deepen our basic understanding of the reactions that shape their performance.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8818",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 20,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 20,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-11",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究混凝土中替代性补充胶凝材料的耦合反应（可持续建筑材料）。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "ntnu-f21a71f61f",
       "title": "PhD Candidate in Controlled turbulence–acoustic interactions in hydrogen flames",
       "university": "NTNU (Norwegian Univ. of Science & Tech.)",
@@ -14548,69 +14551,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "转录分子生物学方向的博士研究人员岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-07a17468a1",
-      "title": "Doctoral student in biology",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University",
-      "deadline": "2026-12-25",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:997435/",
-      "source": "Lund (Varbi)",
-      "summary": "of the workplace The research is conducted within the Department of Biology, Division of Functional Ecology, where a harbour porpoise ecology research group constitutes the immediate scientific environment. The division comprises approximately 65 staff members with broad and diverse expertise spanning a wide range of research fields. The international research group, comprised of the core supervising team at Lund...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "生物学方向博士生，研究港湾鼠海豚生态学",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -21196,5 +21136,5 @@
       }
     }
   ],
-  "ai_classified_count": 311
+  "ai_classified_count": 310
 }
