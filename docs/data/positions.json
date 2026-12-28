@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:58:10Z",
+  "updated_at": "2026-12-28T16:06:44Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -106,14 +106,14 @@
       "name": "Aalto",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 7,
+      "total_phd": 8,
       "matched_any": 2
     },
     {
       "name": "Helsinki",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 6,
+      "total_phd": 5,
       "matched_any": 0
     },
     {
@@ -14487,76 +14487,6 @@
       }
     },
     {
-      "id": "helsinki-eadfe007bd",
-      "title": "Doctoral Researcher in Molecular Biology of Transcription",
-      "university": "University of Helsinki",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Helsinki",
-      "department": "University of Helsinki",
-      "deadline": "2026-12-19",
-      "posted_date": null,
-      "url": "https://jobs.helsinki.fi/job/Helsinki-Doctoral-Researcher-in-Molecular-Biology-of-Transcription/1378063457/",
-      "source": "Helsinki (SuccessFactors)",
-      "summary": "Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "linux"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "bioinformatics"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "linux",
-        "bioinformatics"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "转录分子生物学方向的博士研究人员岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "kth-78344a09f5",
       "title": "Doctoral students in the processing and characterisation of nitrocellulose",
       "university": "KTH Royal Institute of Technology",
@@ -17746,6 +17676,73 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "微生物学领域的科学研究与分子生物学、基因组学分析。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "aalto-2c50589121",
+      "title": "Doctoral Researcher in Experimental Ultracold Quantum Gases",
+      "university": "Aalto University",
+      "country": "芬兰",
+      "country_code": "FI",
+      "city": "Espoo / Helsinki",
+      "department": "Aalto University",
+      "deadline": "2027-01-24",
+      "posted_date": null,
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-experimental-ultracold-quantum-gases-0",
+      "source": "Aalto 官网",
+      "summary": "At the Department of Electronics and Nanoengineering, we develop technologies spanning quantum and nanoscale phenomena, wireless systems, and space. Our research brings together micro- and nanoelectronics, photonics, radio engineering, electromagnetics, and space science and technology. We educate future experts and work closely with industry and international research partners. In this role, you will help us...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": [
+            "wireless"
+          ]
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "wireless"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
+      "salary_info": "芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant）",
+      "duration": "4-year",
+      "ects_warning": false,
+      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-12-28",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "阿尔托大学电子与纳米工程系招收实验超冷量子气体方向博士研究员",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
