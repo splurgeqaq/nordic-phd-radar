@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:06:44Z",
+  "updated_at": "2026-12-29T14:51:17Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -7,7 +7,7 @@
       "short_name": "AI Infra / Edge",
       "name": "方向一：AI Systems / AI Infra / 边缘智能",
       "icon": "⚡",
-      "count": 39
+      "count": 37
     },
     {
       "id": "track2",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 64
+      "count": 62
     },
     {
       "id": "track5",
@@ -43,7 +43,7 @@
       "name": "KTH",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 32,
+      "total_phd": 29,
       "matched_any": 6
     },
     {
@@ -57,14 +57,14 @@
       "name": "Uppsala",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 49,
+      "total_phd": 47,
       "matched_any": 7
     },
     {
       "name": "Lund",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 37,
+      "total_phd": 36,
       "matched_any": 0
     },
     {
@@ -85,7 +85,7 @@
       "name": "Luleå (LTU)",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 16,
+      "total_phd": 15,
       "matched_any": 8
     },
     {
@@ -106,8 +106,8 @@
       "name": "Aalto",
       "country": "Finland",
       "status": "ok",
-      "total_phd": 8,
-      "matched_any": 2
+      "total_phd": 7,
+      "matched_any": 1
     },
     {
       "name": "Helsinki",
@@ -149,7 +149,7 @@
       "country": "Denmark",
       "status": "ok",
       "total_phd": 19,
-      "matched_any": 6
+      "matched_any": 7
     },
     {
       "name": "Aarhus (AU)",
@@ -187,9 +187,9 @@
       "matched_any": 0
     }
   ],
-  "total_count": 310,
-  "matched_any_count": 135,
-  "track1_count": 39,
+  "total_count": 302,
+  "matched_any_count": 132,
+  "track1_count": 37,
   "positions": [
     {
       "id": "gu-fe76e81227",
@@ -600,150 +600,6 @@
         "zh_summary": "研究基于大语言模型的多智能体系统的安全、隐私与弹性（人机交互方向）。",
         "fit_reason": "契合申请人的大模型及系统背景，切入人机交互与可信 AI 领域。",
         "risk_alert": "偏向社会技术学派与安全哲学，需补充人机交互与系统安全性评估经验。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "aalto-a62da8cc5b",
-      "title": "Doctoral Researcher in Physics-Enhanced Machine Learning for Floating Offshore Wind Digital Twins",
-      "university": "Aalto University",
-      "country": "芬兰",
-      "country_code": "FI",
-      "city": "Espoo / Helsinki",
-      "department": "Aalto University",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins",
-      "source": "Aalto 官网",
-      "summary": "At the Department of Energy and Mechanical Engineering, our Marine and Arctic Technology research group studies how ships and offshore structures move and are loaded in waves, wind and ice. We combine machine learning and data-driven methods with hydrodynamic theory, numerical simulation and model-scale experiments. In this role, you will help us build digital twins that track the wave-induced motions, mooring...",
-      "tracks": {
-        "track1": {
-          "score": 20,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track3": {
-          "score": 40,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track4": {
-          "score": 85,
-          "matched": true,
-          "keywords": [
-            "digital twins",
-            "simulation",
-            "machine learning"
-          ]
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 85,
-      "track1_score": 20,
-      "is_track1": false,
-      "matched_keywords": [
-        "digital twins",
-        "simulation",
-        "machine learning"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "芬兰大学带薪雇员岗位（签约前仍建议确认属于 employment contract / A 签）",
-      "salary_info": "原文提及：EUR 3,000 per month（参考：芬兰大学博士雇员薪资（通常约 €2,400–3,300/月，税前，需确认是雇员合同而非 grant））",
-      "duration": "通常 4 年全职",
-      "ects_warning": false,
-      "ects_note": "未见 120 ECTS 硬性限制；建议附上 CUHK 硕士论文英文证明",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "结合物理增强机器学习与水动力学理论开发海上浮动风机数字孪生。",
-        "fit_reason": "科学计算与AI4Science背景契合数字孪生及仿真建模方向。",
-        "risk_alert": "强依赖海洋工程流体力学理论，与传统CS/EE主线有一定跨度。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-db6b87e3a9",
-      "title": "Doctoral student in quantum error correction",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/993259?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Computer Science Fault-tolerant quantum computers need classical decoders that keep pace with quantum measurements. This PhD will develop new decoding algorithms for quantum error correction and fast implementations on graphics processing units (GPUs) and high-performance computing (HPC) systems. Building on the group’s work on message-passing decoders, you will investigate sparse graph...",
-      "tracks": {
-        "track1": {
-          "score": 85,
-          "matched": true,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track1"
-      ],
-      "best_track": "track1",
-      "best_score": 85,
-      "track1_score": 85,
-      "is_track1": true,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究量子纠错解码算法及在GPU等硬件上的高性能实现",
-        "fit_reason": "契合高性能计算与GPU加速背景，可无缝切入加速器与系统实现。",
-        "risk_alert": "量子物理领域背景知识需要额外补充。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -6069,6 +5925,75 @@
       }
     },
     {
+      "id": "dtu-f24620bd6d",
+      "title": "PhD scholarship in Massively Parallel Atomic-Scale Simulations - DTU Physics",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUPhysics",
+      "deadline": "2027-01-17",
+      "posted_date": "2026-11-26",
+      "summary": "Be the new PhD student at DTU Physics and become an expert in simulating how the atoms in a metal collectively form line defects in the crystal lattice, and how these defects interact and self-organize into cell structures, determining the hardness and toughness of the metal.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8690",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 75,
+          "matched": true,
+          "keywords": [
+            "massively parallel"
+          ]
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [
+        "track4"
+      ],
+      "best_track": "track4",
+      "best_score": 75,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [
+        "massively parallel"
+      ],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-26",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "通过大规模并行原子级仿真研究金属晶体缺陷与材料韧性。",
+        "fit_reason": "契合高性能计算（HPC）与大规模并行仿真背景。",
+        "risk_alert": "物理与材料科学属性极强，缺乏凝聚态物理基础。",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "ltu-5c89bd0c84",
       "title": "PhD Student in computational modeling of chemical PFAS destruction",
       "university": "Luleå University of Technology (LTU)",
@@ -7194,147 +7119,6 @@
         "zh_summary": "运用微分几何与计算数学研究几何流体力学及偏微分方程。",
         "fit_reason": "计算建模与数学基础可支撑几何流体力学的计算实现。",
         "risk_alert": "偏向纯应用数学与微分几何理论，缺乏AI系统与软件工程元素。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "kth-fc09d49846",
-      "title": "Doctoral student in quantum machine learning",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/993221?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Computer Science Quantum interference can reinforce some outcomes and suppress others. This project explores how this mechanism can support machine learning. You will develop quantum neural networks that learn by controlling quantum phases and, through them, constructive and destructive interference. You will design models and training methods, study interpretability, robustness and...",
-      "tracks": {
-        "track1": {
-          "score": 70,
-          "matched": true,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track4": {
-          "score": 60,
-          "matched": true,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track5": {
-          "score": 50,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track1",
-        "track4"
-      ],
-      "best_track": "track1",
-      "best_score": 70,
-      "track1_score": 70,
-      "is_track1": true,
-      "matched_keywords": [
-        "machine learning"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究量子机器学习，开发基于量子相控的量子神经网络。",
-        "fit_reason": "契合前沿AI算法与计算模型研究背景。",
-        "risk_alert": "强依赖量子计算物理底子，纯CS背景存在理论缺口。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "ltu-d2414deeaf",
-      "title": "Two PhD Students in Atmospheric science",
-      "university": "Luleå University of Technology (LTU)",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Luleå",
-      "department": "5868-2026",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10714",
-      "source": "LTU (ReachMee)",
-      "summary": "Atmospheric science deals with research on the atmosphere of Earth and other planets by modelling along with development and use of instruments for remote sensing and in situ observations. Special focus is on the atmosphere's dynamical, chemical, and physical processes, as well as better weather and climate predictions. Project description Both PhD projects address the evolution of volatile-rich surfaces on...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 70,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 70,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-17",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "大气科学领域的行星大气动力学、化学与物理过程建模与遥感观测。",
-        "fit_reason": "符合科学计算与数值模拟背景，可参与大气模型开发。",
-        "risk_alert": "强烈的地球与大气物理背景要求，偏离计算机主线。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -12753,7 +12537,8 @@
           "matched": false,
           "keywords": [
             "machine learning",
-            "deep learning"
+            "deep learning",
+            "artificial intelligence"
           ]
         },
         "track2": {
@@ -12761,7 +12546,8 @@
           "matched": false,
           "keywords": [
             "machine learning",
-            "deep learning"
+            "deep learning",
+            "artificial intelligence"
           ]
         },
         "track3": {
@@ -12770,7 +12556,8 @@
           "keywords": [
             "autonomous systems",
             "machine learning",
-            "deep learning"
+            "deep learning",
+            "artificial intelligence"
           ]
         },
         "track4": {
@@ -12778,7 +12565,8 @@
           "matched": false,
           "keywords": [
             "machine learning",
-            "deep learning"
+            "deep learning",
+            "artificial intelligence"
           ]
         },
         "track5": {
@@ -12797,7 +12585,8 @@
       "matched_keywords": [
         "autonomous systems",
         "machine learning",
-        "deep learning"
+        "deep learning",
+        "artificial intelligence"
       ],
       "contract_type": "salaried_employment",
       "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
@@ -13067,73 +12856,6 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "功能性癌症基因组学研究方向的博士生岗位。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uppsala-c2488ec699",
-      "title": "Double PhD degree in speciation genomics",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Disciplinary Domain of Science and Technology, Faculty of Biology, Department of Ecology and Genetics",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:998038/",
-      "source": "Uppsala (Varbi)",
-      "summary": "of the PhD project Understanding the establishment of reproductive barriers between incipient species is what ultimately allows us to understand the origin of new species and the generation of species diversity on Earth. This makes speciation a central evolutionary process, where recent climate-changes and human-induced biodiversity loss aggravate the importance of speciation research. Reproductive barriers can...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "genomics"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 15,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 15,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "genomics"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-07",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究物种形成基因组学与生殖隔离机制的双博士学位项目。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -14484,258 +14206,6 @@
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash"
-      }
-    },
-    {
-      "id": "kth-78344a09f5",
-      "title": "Doctoral students in the processing and characterisation of nitrocellulose",
-      "university": "KTH Royal Institute of Technology",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Stockholm",
-      "department": "KTH Royal Institute of Technology, School of Engineering Sciences in Chemistry, Biotechnology and Health",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://www.kth.se/lediga-jobb/992780?l=en",
-      "source": "KTH (Varbi)",
-      "summary": "Third-cycle subject: Chemical Science and Engineering Would you like to advance our understanding of nitrocellulose and help strengthen Sweden’s expertise in this field? We are recruiting doctoral students to the Svenskt Krut competence centre at KTH, where academia, government agencies and industry collaborate to strengthen Sweden’s capabilities in nitrocellulose (NC). As a doctoral student, you will investigate...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "硝化纤维素加工与表征方向的化工博士生",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "lund-393208f5fc",
-      "title": "Doctoral student in algebra",
-      "university": "Lund University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Lund",
-      "department": "Lund University, Faculty of Science, Centre for Mathematical Sciences",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://lu.varbi.com/en/what:job/jobID:990028/",
-      "source": "Lund (Varbi)",
-      "summary": "of the workplace The position will be based in the Division of Mathematics at the Centre for Mathematical Sciences. The Centre for Mathematical Sciences is a joint department of the Faculty of Engineering (LTH) and the Faculty of Science (N) at Lund University, bringing together all mathematical sciences. The Division of Mathematics (N) unites leading experts in areas such as Algebra and Algebraic Topology, as well...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "4 years",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": true,
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "数学系代数方向的博士生职位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-ad8ab65317",
-      "title": "PhD scholarship in electrochemistry for sustainable chemical production – DTU Chemistry",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTU",
-      "deadline": "2026-12-28",
-      "posted_date": "2026-12-08",
-      "summary": "DTU Chemistry at the Technical University of Denmark is seeking a highly motivated candidate for a PhD scholarship in electrocatalysis, using abundant molecules as building blocks for sustainable chemical synthesis.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8775",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-08",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "可持续化学合成电催化方向的博士生奖学金",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "uppsala-8574d953dd",
-      "title": "Two PhD positions in Sociology of Education",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Department of Education",
-      "deadline": "2026-12-28",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:901743/",
-      "source": "Uppsala (Varbi)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "summary": "Two PhD positions in Sociology of Education Uppsala University, Department of Education",
-      "first_seen": "2026-12-05",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "教育社会学方向的两个博士生职位",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
       }
     },
     {
@@ -16729,6 +16199,7 @@
       "posted_date": null,
       "url": "https://uu.varbi.com/en/what:job/jobID:981833/",
       "source": "Uppsala (Varbi)",
+      "summary": "As a doctoral student, you will primarily devote your time to your own studies and research. The position is full-time for four years, with the possibility of extension for up to one additional year through departmental duties, such as teaching. You can read more about the PhD programme on the Department of Economics’ website . Requirements To be eligible for admission to doctoral studies in Economics at Uppsala...",
       "tracks": {
         "track1": {
           "score": 0,
@@ -16770,7 +16241,6 @@
       "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
       "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
       "proposal_required": false,
-      "summary": "Doctoral Student in Economics Uppsala University, Department of Economics",
       "first_seen": "2026-12-05",
       "classified_by": "gemini",
       "ai_analysis": {
@@ -21133,5 +20603,5 @@
       }
     }
   ],
-  "ai_classified_count": 310
+  "ai_classified_count": 302
 }
