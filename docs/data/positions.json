@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:51:17Z",
+  "updated_at": "2026-12-30T13:58:57Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -78,7 +78,7 @@
       "name": "Umeå",
       "country": "Sweden",
       "status": "ok",
-      "total_phd": 9,
+      "total_phd": 8,
       "matched_any": 1
     },
     {
@@ -187,7 +187,7 @@
       "matched_any": 0
     }
   ],
-  "total_count": 302,
+  "total_count": 301,
   "matched_any_count": 132,
   "track1_count": 37,
   "positions": [
@@ -14209,73 +14209,6 @@
       }
     },
     {
-      "id": "ume-a3e2ca1aec",
-      "title": "PhD position in Medical Science with orientation towards Molecular Biology",
-      "university": "Umeå University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Umeå",
-      "department": "Umeå University, Faculty Office of Medicine",
-      "deadline": "2026-12-29",
-      "posted_date": null,
-      "url": "https://umu.varbi.com/en/what:job/jobID:997232/",
-      "source": "Umeå (Varbi)",
-      "summary": "of tasks The PhD student will aim to discover and study the function of new small proteins (microproteins) involved in innate immune responses and host-pathogen interactions. A person who is employed as a PhD student shall primarily devote his-/or herself to his/her own education. The project and research environment will give the dedicated student the opportunity to train as a first-class researcher. Eligibility...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "medical"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "medical"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-17",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究参与先天免疫反应和宿主病原体相互作用的新型微小蛋白质功能。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "uppsala-e49e8f030b",
       "title": "PhD position in Experimental Medical Immunology",
       "university": "Uppsala University",
@@ -20603,5 +20536,5 @@
       }
     }
   ],
-  "ai_classified_count": 302
+  "ai_classified_count": 301
 }
