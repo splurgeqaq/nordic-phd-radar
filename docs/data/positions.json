@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:58:57Z",
+  "updated_at": "2026-12-31T14:14:26Z",
   "phase": "Phase 3 (21 Nordic Universities · 5 Tracks)",
   "tracks_meta": [
     {
@@ -14,7 +14,7 @@
       "short_name": "医疗 / 生医工 / 计算生物",
       "name": "方向二：AI × 医疗健康、生医工（BME）与计算生物",
       "icon": "🩺",
-      "count": 26
+      "count": 25
     },
     {
       "id": "track3",
@@ -28,7 +28,7 @@
       "short_name": "科学计算 / AI4Science / 数字孪生",
       "name": "方向四：科学计算 / AI4Science / 数字孪生",
       "icon": "🔬",
-      "count": 62
+      "count": 60
     },
     {
       "id": "track5",
@@ -149,7 +149,7 @@
       "country": "Denmark",
       "status": "ok",
       "total_phd": 19,
-      "matched_any": 7
+      "matched_any": 6
     },
     {
       "name": "Aarhus (AU)",
@@ -188,7 +188,7 @@
     }
   ],
   "total_count": 301,
-  "matched_any_count": 132,
+  "matched_any_count": 130,
   "track1_count": 37,
   "positions": [
     {
@@ -600,83 +600,6 @@
         "zh_summary": "研究基于大语言模型的多智能体系统的安全、隐私与弹性（人机交互方向）。",
         "fit_reason": "契合申请人的大模型及系统背景，切入人机交互与可信 AI 领域。",
         "risk_alert": "偏向社会技术学派与安全哲学，需补充人机交互与系统安全性评估经验。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-d9c929b671",
-      "title": "PhD scholarship in Development of a Multi-Scale Reduced-Order Model for Agglomeration of Biologically Derived Powders Across Spray Drying and Fluid Bed Processes - DTU Chemical Engineering",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUChemical Engineering",
-      "deadline": "2026-12-30",
-      "posted_date": "2026-12-14",
-      "summary": "Join an exciting PhD project developing a digital twin for powder agglomeration in spray drying and fluid bed processes. Combine CFD, particle modelling and machine learning to predict powder properties, optimize processes and enable more efficient industrial scale-up.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8832",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "machine learning"
-          ]
-        },
-        "track4": {
-          "score": 85,
-          "matched": true,
-          "keywords": [
-            "digital twin",
-            "machine learning"
-          ]
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track4"
-      ],
-      "best_track": "track4",
-      "best_score": 85,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "digital twin",
-        "machine learning"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-14",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "结合计算流体力学、粒子建模与机器学习开发粉末喷雾干燥数字孪生。",
-        "fit_reason": "高度契合申请人的计算建模与机器学习背景。",
-        "risk_alert": "领域偏化工与过程工程，需补充相关物理仿真知识。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -4587,72 +4510,6 @@
         "zh_summary": "利用人工智能与机器学习研究脑胶质瘤的细胞异质性。",
         "fit_reason": "与申请人医疗机器人及AI背景高度切合。",
         "risk_alert": "生物医学领域专业知识要求较高，需弥补医学背景。",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
-      "id": "dtu-f22c9df7df",
-      "title": "PhD scholarship in Light-Field Microscopy for 3D Reconstruction of Zooplankton in Water Column - DTU Electro",
-      "university": "Technical University of Denmark (DTU)",
-      "country": "丹麦",
-      "country_code": "DK",
-      "city": "Kgs. Lyngby, Denmark",
-      "department": "DTUElectro",
-      "deadline": "2026-12-30",
-      "posted_date": "2026-11-30",
-      "summary": "DTU Electro is looking for a candidate for a PhD-position on 3D imaging techniques to be used for underwater mapping of microorganisms in the sea. Specifically, the project aim is to develop Light-Field Microscopy for 3D mapping of e.g. Zooplankton in a water column, using both information of shape, spectral albedo and fluorescence.",
-      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8720",
-      "source": "DTU (Oracle API)",
-      "tracks": {
-        "track1": {
-          "score": 40,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 75,
-          "matched": true,
-          "keywords": []
-        },
-        "track3": {
-          "score": 30,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 65,
-          "matched": true,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [
-        "track2",
-        "track4"
-      ],
-      "best_track": "track2",
-      "best_score": 75,
-      "track1_score": 40,
-      "is_track1": false,
-      "matched_keywords": [],
-      "contract_type": "salaried_employment",
-      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
-      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
-      "duration": "通常 3 年全职",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-11-30",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "开发光场显微镜技术用于水下浮游生物的三维重建与成像",
-        "fit_reason": "契合图像处理与计算成像背景，切入海洋生医与计算光学仿真。",
-        "risk_alert": "偏向水下光学实验与显微成像装置联调，CS背景需熟悉光学原理。",
         "model": "gemini-3.5-flash-lite"
       }
     },
@@ -14209,73 +14066,6 @@
       }
     },
     {
-      "id": "uppsala-e49e8f030b",
-      "title": "PhD position in Experimental Medical Immunology",
-      "university": "Uppsala University",
-      "country": "瑞典",
-      "country_code": "SE",
-      "city": "Uppsala",
-      "department": "Uppsala University, Department of Medical Biochemistry and Microbiology",
-      "deadline": "2026-12-30",
-      "posted_date": null,
-      "url": "https://uu.varbi.com/en/what:job/jobID:1000850/",
-      "source": "Uppsala (Varbi)",
-      "summary": "The research project has two focus areas. The first is to elucidate the mechanisms by which mast cells and their precursors (mast cell progenitors) contribute to the development of asthma and other inflammatory diseases. The second is to investigate whether circulating mast cell progenitors and mast cell-related mediators can be used as biomarkers of disease activity, allergen exposure, and treatment response in...",
-      "tracks": {
-        "track1": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track2": {
-          "score": 0,
-          "matched": false,
-          "keywords": [
-            "medical"
-          ]
-        },
-        "track3": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track4": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        },
-        "track5": {
-          "score": 0,
-          "matched": false,
-          "keywords": []
-        }
-      },
-      "matched_tracks": [],
-      "best_track": null,
-      "best_score": 0,
-      "track1_score": 0,
-      "is_track1": false,
-      "matched_keywords": [
-        "medical"
-      ],
-      "contract_type": "salaried_employment",
-      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
-      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
-      "duration": "通常 4–5 年（含至多 20% 教学）",
-      "ects_warning": false,
-      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
-      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
-      "proposal_required": false,
-      "first_seen": "2026-12-15",
-      "classified_by": "gemini",
-      "ai_analysis": {
-        "zh_summary": "研究肥大细胞及其前体在哮喘等炎症性疾病中作用的实验医学免疫学。",
-        "fit_reason": "",
-        "risk_alert": "",
-        "model": "gemini-3.5-flash-lite"
-      }
-    },
-    {
       "id": "kth-a9a40e8d22",
       "title": "Doctoral student in Fibre and polymer science",
       "university": "KTH Royal Institute of Technology",
@@ -14522,6 +14312,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "研究船舶防污涂料的海洋清洗、耐久性与防火保护性能测试。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "dtu-ca70ade71e",
+      "title": "PhD scholarship in Twisted Oxide Membranes and Emergent Interface Coupling - DTU Energy",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUEnergy",
+      "deadline": "2026-12-31",
+      "posted_date": "2026-11-26",
+      "summary": "Build oxide membranes with two twisted interfaces and find out if they act independently or create new collective phenomena. Hands-on PLD growth, membrane stacking and a research stay at the University of Minnesota. Funded by the Villum Investigator grant EUREKA.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8691",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-26",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "扭曲氧化物薄膜与突发界面耦合研究的博士生",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"
@@ -15546,6 +15399,69 @@
       }
     },
     {
+      "id": "uppsala-f00cac126a",
+      "title": "PhD student in Digital and Data-Driven Approaches for Sustainable, Circular, and Flexible Renovation of Building Stocks",
+      "university": "Uppsala University",
+      "country": "瑞典",
+      "country_code": "SE",
+      "city": "Uppsala",
+      "department": "Uppsala University, Department of Civil and Industrial Engineering",
+      "deadline": "2027-01-11",
+      "posted_date": null,
+      "url": "https://uu.varbi.com/en/what:job/jobID:1006563/",
+      "source": "Uppsala (Varbi)",
+      "summary": "Achieving climate neutrality requires both a substantial reduction in energy use and a transition from fossil-based to fossil-free energy systems. The building stock accounts for a significant share of total energy use and associated greenhouse gas emissions in Europe. In response to this challenge, the revised European Energy Performance of Buildings Directive (EPBD) requires all European Member States to develop...",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "瑞典 Doktorand 正式雇员合同（计入永居与社保）",
+      "salary_info": "瑞典 Doktorand 集体协议薪资（通常约 SEK 32,000–38,000/月，税前，含社保与养老金）",
+      "duration": "通常 4–5 年（含至多 20% 教学）",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": true,
+      "first_seen": "2026-12-31",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "利用数字化与数据驱动方法推动建筑资产可持续、循环和灵活改造。",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
       "id": "uppsala-7ee5580dd8",
       "title": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
       "university": "Uppsala University",
@@ -16052,6 +15968,69 @@
       "classified_by": "gemini",
       "ai_analysis": {
         "zh_summary": "经济学（Economics）博士生岗位",
+        "fit_reason": "",
+        "risk_alert": "",
+        "model": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "dtu-2d61f339ae",
+      "title": "PhD scholarship in Data-Driven Circular Manufacturing and Digital Product Passports - DTU Construct",
+      "university": "Technical University of Denmark (DTU)",
+      "country": "丹麦",
+      "country_code": "DK",
+      "city": "Kgs. Lyngby, Denmark",
+      "department": "DTUConstruct",
+      "deadline": "2027-01-15",
+      "posted_date": "2026-11-25",
+      "summary": "Join DTU Construct as a PhD in data-driven circular manufacturing. Working with manufacturers such as Grundfos, you will advance circularity and sustainability assessment and develop digital product passports that improve remanufacturing and end-of-life value retention.",
+      "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8681",
+      "source": "DTU (Oracle API)",
+      "tracks": {
+        "track1": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track2": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track3": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track4": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        },
+        "track5": {
+          "score": 0,
+          "matched": false,
+          "keywords": []
+        }
+      },
+      "matched_tracks": [],
+      "best_track": null,
+      "best_score": 0,
+      "track1_score": 0,
+      "is_track1": false,
+      "matched_keywords": [],
+      "contract_type": "salaried_employment",
+      "contract_note": "丹麦高校博士虽常称 PhD fellowship/scholarship，但属于 AC 工会正式带薪雇员合同（含养老金）",
+      "salary_info": "丹麦 AC 工会博士标准薪资（通常约 DKK 30,000–36,000/月 + 约 17% 养老金，税前）",
+      "duration": "通常 3 年全职",
+      "ects_warning": false,
+      "ects_note": "原文未硬性写出 120 ECTS，但北欧高校普遍默认 2 年硕等效，建议发邮件确认 4+1（含硕士论文）是否合规",
+      "english_requirement": "要求流利英文听说读写（未注明具体分数线，港中文全英授课可咨询是否豁免雅思）",
+      "proposal_required": false,
+      "first_seen": "2026-11-25",
+      "classified_by": "gemini",
+      "ai_analysis": {
+        "zh_summary": "开展数据驱动的循环制造与数字产品护照研究以提升再制造价值。",
         "fit_reason": "",
         "risk_alert": "",
         "model": "gemini-3.5-flash-lite"

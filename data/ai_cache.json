@@ -2692,13 +2692,15 @@
     "scores": {
       "track1": 0,
       "track2": 0,
-      "track3": 30,
-      "track4": 0
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "数据驱动循环制造与数字产品护照博士项目",
+    "zh_summary": "开展数据驱动的循环制造与数字产品护照研究以提升再制造价值。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "uppsala-f6a6be0347": {
     "id": "uppsala-f6a6be0347",
@@ -7038,6 +7040,22 @@
       "track5": 0
     },
     "zh_summary": "阿尔托大学电子与纳米工程系招收实验超冷量子气体方向博士研究员",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-f00cac126a": {
+    "id": "uppsala-f00cac126a",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "利用数字化与数据驱动方法推动建筑资产可持续、循环和灵活改造。",
     "fit_reason": "",
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
