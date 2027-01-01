@@ -2589,14 +2589,16 @@
     "matched_tracks": [],
     "scores": {
       "track1": 0,
-      "track2": 0,
+      "track2": 15,
       "track3": 0,
-      "track4": 0
+      "track4": 0,
+      "track5": 0
     },
-    "zh_summary": "恶性脑肿瘤治疗刺激触发纳米粒子与T细胞疗法博士项目",
+    "zh_summary": "开发用于恶性脑瘤治疗的刺激触发型纳米粒子与T细胞疗法。",
     "fit_reason": "",
     "risk_alert": "",
-    "_model": "gemini-3.5-flash-lite"
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
   },
   "kth-82981ee8bf": {
     "id": "kth-82981ee8bf",
@@ -7056,6 +7058,86 @@
       "track5": 0
     },
     "zh_summary": "利用数字化与数据驱动方法推动建筑资产可持续、循环和灵活改造。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-2083171878": {
+    "id": "dtu-2083171878",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究高性能透平机械精密多材料叶轮的磨料流抛光工艺方法。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-a374b1b1a4": {
+    "id": "dtu-a374b1b1a4",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "开发金属、陶瓷及多材料叶轮的确定性后处理工艺路线。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "dtu-7efee99529": {
+    "id": "dtu-7efee99529",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "量子科学与技术方向的博士生项目，支持自主提出研究构想。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "uppsala-eb1d7d34c1": {
+    "id": "uppsala-eb1d7d34c1",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 0,
+      "track5": 0
+    },
+    "zh_summary": "研究钙钛矿太阳能电池接触层的物理化学过程及光驱动生物甲烷转化。",
+    "fit_reason": "",
+    "risk_alert": "",
+    "_model": "gemini-3.5-flash-lite",
+    "_schema": 2
+  },
+  "gu-c90b221857": {
+    "id": "gu-c90b221857",
+    "matched_tracks": [],
+    "scores": {
+      "track1": 0,
+      "track2": 0,
+      "track3": 0,
+      "track4": 20,
+      "track5": 0
+    },
+    "zh_summary": "研究极端紫外光驱动的等离子体加速器及激光与等离子体相互作用。",
     "fit_reason": "",
     "risk_alert": "",
     "_model": "gemini-3.5-flash-lite",
